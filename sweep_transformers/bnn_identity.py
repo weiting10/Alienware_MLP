@@ -258,7 +258,12 @@ def distance_check(X, arch, binary, meta, out):
     and the typical RMS distance between two single repetitions of the same setting (noise)."""
     batches = [m["batch"] for m in meta]
     run_ms = [float(m.get("run_ms") or "nan") for m in meta]
-    mean_w = [float(m.get("mean_run_w") or "nan") - float(m.get("idle_w") or "nan") for m in meta]
+    # average watts above idle while the run lasts, from the (idle-subtracted) trace itself;
+    # the manifest's idle_w is often empty because the driver samples sparsely when idle
+    pre_s, grid_ms = float(meta[0]["pre_s"]), float(meta[0]["grid_ms"])
+    n_idle = int(round(pre_s * 1000 / grid_ms))
+    mean_w = [float(np.mean(X[i, n_idle:n_idle + max(1, int(round(r / grid_ms)))])) if r == r else float("nan")
+              for i, r in enumerate(run_ms)]
     rows = []
     for a in ARCHS:
         for b in sorted({batches[i] for i in range(len(X)) if arch[i] == a}, key=int):
