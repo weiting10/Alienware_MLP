@@ -1,0 +1,13 @@
+label: model_type   split: random   dataset: all_models_v2.csv
+train 1862 / validation 397 / test 405 traces
+best epoch 15 of 27
+training/validation filter: peak >= 20 W above idle (36 traces dropped: bnn 1, cnn 5, mlp 14, transformer 16); test set not filtered
+
+TEST ACCURACY: 85.7%
+balanced accuracy (mean recall over classes): 74.1%
+
+class                          precision  recall     f1  test traces
+bnn                                 0.40    0.68   0.51           28
+cnn                                 0.84    0.66   0.74          106
+mlp                                 0.48    0.65   0.55           20
+transformer                         0.99    0.98   0.98          251
