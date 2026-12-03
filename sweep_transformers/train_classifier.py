@@ -14,6 +14,10 @@ Usage:
     python train_classifier.py --csv all_models.csv                 # reuse a built CSV
     python train_classifier.py --csv all_models.csv --label family  # other label columns
     python train_classifier.py --csv all_models.csv --split by-model
+    python train_classifier.py --csv all_models.csv --train-min-rise 20   # train only on traces that
+                                                                          # rise >= 20 W above idle
+    python train_classifier.py --csv all_models.csv --train-min-rise 20 --train-per-class min
+                                          # same number of training traces for every class
 
 Outputs (in --out, default results_<label>_<split>/):
     confusion_matrix.png       counts and row-normalised percentages on the test set
@@ -239,6 +243,12 @@ def main():
     p.add_argument("--lr", type=float, default=1e-3)
     p.add_argument("--no-class-weights", action="store_true",
                    help="don't weight the loss by class size (by default rare classes count more)")
+    p.add_argument("--train-min-rise", type=float, default=0,
+                   help="drop training/validation traces whose peak is less than this many watts above idle "
+                        "(0 = keep all); the test set is never filtered")
+    p.add_argument("--train-per-class", default=None,
+                   help="keep at most this many training traces per class (a number, or 'min' = the size of "
+                        "the smallest class); validation is capped the same way; the test set is untouched")
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
     p.add_argument("--out", default=None, help="results folder (default: results_<label>_<split>)")
@@ -260,7 +270,9 @@ def main():
         csv_path = args.csv
     X, labels, meta = load_csv(csv_path, args.label)
     pre_s, grid_ms = float(meta[0]["pre_s"]), float(meta[0]["grid_ms"])
-    X = preprocess(X, int(round(pre_s * 1000 / grid_ms)))
+    n_idle = int(round(pre_s * 1000 / grid_ms))
+    X = preprocess(X, n_idle)
+    rise = X[:, n_idle:].max(axis=1)     # peak watts above the idle level, after the run starts
     classes = sorted(set(labels))
     if len(classes) < 2:
         sys.exit(f"only one class ({classes}) in '{args.label}'; need at least two to train")
@@ -275,6 +287,49 @@ def main():
     else:
         tr, va, te = split_by_model(labels, [m["model"] for m in meta], args.fractions, args.seed)
     print(f"split ({args.split}): train {len(tr)}, validation {len(va)}, test {len(te)}")
+    filter_note = ""
+    if args.train_min_rise > 0:
+        # split first, then filter: the test set stays exactly the same as without the filter
+        keep = lambda idx: [i for i in idx if rise[i] >= args.train_min_rise]
+        dropped = [i for i in tr + va if rise[i] < args.train_min_rise]
+        tr, va = keep(tr), keep(va)
+        print(f"dropped {len(dropped)} training/validation traces that rise less than "
+              f"{args.train_min_rise:g} W above idle:")
+        for c in classes:
+            print(f"  {c:30s} {sum(labels[i] == c for i in dropped)}")
+        print(f"now: train {len(tr)}, validation {len(va)}, test {len(te)} (test not filtered)")
+    if args.train_per_class:
+        # equal training data per class: randomly keep the same number of traces from each class
+        rng = random.Random(args.seed + 1)
+
+        def cap(idx, n_or_min):
+            by = {c: [i for i in idx if labels[i] == c] for c in classes}
+            n = min(len(v) for v in by.values()) if n_or_min == "min" else int(n_or_min)
+            kept = []
+            for c in classes:
+                v = by[c][:]
+                rng.shuffle(v)
+                if len(v) < n:
+                    print(f"  note: only {len(v)} {c} traces available (fewer than {n}); keeping all")
+                kept += v[:n]
+            rng.shuffle(kept)
+            return kept, n
+
+        if args.train_per_class == "min":
+            tr, n_tr = cap(tr, "min")
+            va, n_va = cap(va, "min")
+        else:
+            n = int(args.train_per_class)
+            tr, n_tr = cap(tr, n)
+            va, n_va = cap(va, max(1, round(n * args.fractions[1] / args.fractions[0])))
+        per = lambda idx: ", ".join(f"{c} {sum(labels[i] == c for i in idx)}" for c in classes)
+        print(f"equal classes: train {len(tr)} ({per(tr)}), validation {len(va)} ({per(va)}), test {len(te)}")
+        filter_note = ((filter_note + "\n") if filter_note else "") + \
+            f"training capped per class ({args.train_per_class}): train {per(tr)}; validation {per(va)}"
+        filter_note = (f"training/validation filter: peak >= {args.train_min_rise:g} W above idle "
+                       f"({len(dropped)} traces dropped: " +
+                       ", ".join(f"{c} {sum(labels[i] == c for i in dropped)}" for c in classes) +
+                       "); test set not filtered")
     if not va or not te:
         sys.exit("validation or test set is empty: too few traces (or networks) per class")
 
@@ -320,6 +375,7 @@ def main():
     lines = [f"label: {args.label}   split: {args.split}   dataset: {csv_path}",
              f"train {len(tr)} / validation {len(va)} / test {len(te)} traces",
              f"best epoch {min(hist, key=lambda h: h['val_loss'])['epoch']} of {len(hist)}",
+             *([filter_note] if filter_note else []),
              f"\nTEST ACCURACY: {test_acc * 100:.1f}%",
              f"balanced accuracy (mean recall over classes): "
              f"{np.mean([m[i, i] / m[i].sum() for i in range(len(classes)) if m[i].sum()]) * 100:.1f}%\n",
@@ -344,10 +400,10 @@ def main():
         w.writerows(hist)
     with open(out / "test_predictions.csv", "w", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["trace_id", "model", "true", "predicted", "correct"])
+        w.writerow(["trace_id", "model", "true", "predicted", "correct", "rise_w"])
         for k, i in enumerate(te):
             w.writerow([meta[i].get("trace_id", ""), meta[i].get("model", ""), classes[y[i]],
-                        classes[pred[k]], y[i] == pred[k]])
+                        classes[pred[k]], y[i] == pred[k], f"{rise[i]:.1f}"])
     torch.save({"state_dict": model.state_dict(), "classes": classes, "scale": scale,
                 "label": args.label, "n_points": X.shape[1]}, out / "model.pt")
     print(f"\nsaved confusion_matrix.png, training_curves.png, report.txt, test_predictions.csv, "
