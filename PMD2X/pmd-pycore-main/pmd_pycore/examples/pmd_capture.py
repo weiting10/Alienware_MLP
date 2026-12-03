@@ -6,7 +6,10 @@ in the hot loop), then decodes, prints timing stats and writes a wide CSV.
 
 Usage:
     python pmd_capture.py                    # run until Ctrl+C
+    python pmd_capture.py --duration 30      # capture for 30 seconds
+    python pmd_capture.py --duration 5m      # capture for 5 minutes (s, m, h)
     python pmd_capture.py --samples 5000     # fixed-length capture
+    python pmd_capture.py --samples 5000 --duration 10   # whichever comes first
     python pmd_capture.py --depth 2          # experimental: 2 requests in flight
     python pmd_capture.py --port COM5 --out run1.csv
 
@@ -15,8 +18,11 @@ importable as pmd_pycore.core.pmd2. If you keep it elsewhere, adjust the import.
 """
 
 import argparse
+import _thread
 import csv
+import math
 import statistics
+import threading
 import time
 
 import serial
@@ -35,10 +41,29 @@ from pmd_pycore.core.pmd2 import (
 )
 
 
+def parse_duration(text):
+    """Convert '30', '30s', '5m' or '1.5h' into seconds."""
+    units = {"s": 1, "m": 60, "h": 3600}
+    value = text.strip().lower()
+    scale = 1
+    if value and value[-1] in units:
+        scale = units[value[-1]]
+        value = value[:-1]
+    try:
+        seconds = float(value) * scale
+    except ValueError:
+        raise argparse.ArgumentTypeError(f"invalid duration: {text!r}")
+    if not math.isfinite(seconds) or seconds <= 0:
+        raise argparse.ArgumentTypeError("duration must be a positive number")
+    return seconds
+
+
 def parse_args():
     p = argparse.ArgumentParser(description="High-rate PMD2/PMD2X capture")
     p.add_argument("--samples", type=int, default=0,
-                   help="number of samples to capture; 0 = run until Ctrl+C (default)")
+                   help="number of samples to capture; 0 = no sample limit (default)")
+    p.add_argument("--duration", type=parse_duration, default=None,
+                   help="how long to capture, e.g. 30, 30s, 5m, 1h (default: no time limit)")
     p.add_argument("--depth", type=int, default=1,
                    help="requests kept in flight (1 = classic; 2 = experimental pipelining)")
     p.add_argument("--timeout", type=float, default=0.05,
@@ -87,6 +112,29 @@ def open_port(port, timeout):
     time.sleep(0.1)          # let the device's unsolicited welcome push land
     ser.reset_input_buffer()
     return ser
+
+
+def timed_capture(ser, product_id, max_samples, duration, depth):
+    """Run capture_pmd2_raw, stopping it after `duration` seconds if given.
+
+    The time limit is delivered as a simulated Ctrl+C, so the hot loop needs
+    no extra clock checks and there are no gaps in the data.
+    """
+    timer = None
+    if duration is not None:
+        timer = threading.Timer(duration, _thread.interrupt_main)
+        timer.daemon = True
+        timer.start()
+    try:
+        return capture_pmd2_raw(
+            ser,
+            product_id,
+            max_samples=max_samples,
+            depth=depth,
+        )
+    finally:
+        if timer is not None:
+            timer.cancel()
 
 
 def report_timing(frames, stamps, failures):
@@ -161,15 +209,22 @@ def main():
         print(f"Device Info: {info}\n")
         product_id = info["ProductId"]
 
+        limits = []
         if args.samples > 0:
-            print(f"Capturing {args.samples} samples (depth={args.depth})...")
+            limits.append(f"{args.samples} samples")
+        if args.duration is not None:
+            limits.append(f"{args.duration:g} s")
+        if limits:
+            target = " or ".join(limits)
+            print(f"Capturing for {target} (depth={args.depth}, Ctrl+C stops early)...")
         else:
             print(f"Capturing until Ctrl+C (depth={args.depth})...")
 
-        frames, stamps, failures = capture_pmd2_raw(
+        frames, stamps, failures = timed_capture(
             ser,
             product_id,
-            max_samples=args.samples or None,
+            max_samples=args.samples if args.samples > 0 else None,
+            duration=args.duration,
             depth=args.depth,
         )
     finally:
