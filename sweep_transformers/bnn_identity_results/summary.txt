@@ -1,0 +1,54 @@
+Is a binarized network more like its own architecture or like BNNs in general?
+480 traces; seeds [0, 1, 2, 3, 4]; training device cuda
+
+Round 'vggnet7': hidden = binarized vggnet7, 60 traces x 5 seeds
+  sanity accuracy on normal held-out traces: 49.4% (seeds 48, 59, 55, 35, 50)
+  hidden traces predicted as:
+    vggnet7   80.3%  (+/- 23.0 across seeds)  <- its own architecture
+    lenet5     0.0%  (+/- 0.0 across seeds)
+    mlp        0.0%  (+/- 0.0 across seeds)
+    bnn       19.7%  (+/- 23.0 across seeds)  <- BNN class
+  verdict: binarized vggnet7 looks most like its OWN architecture
+  by batch size (share predicted as own architecture / bnn): b1: 84/16, b4: 72/28, b16: 60/40, b64: 72/28, b256: 94/6, b1024: 100/0
+
+Round 'lenet5': hidden = binarized lenet5, 60 traces x 5 seeds
+  sanity accuracy on normal held-out traces: 46.4% (seeds 52, 44, 39, 45, 52)
+  hidden traces predicted as:
+    vggnet7   16.7%  (+/- 8.0 across seeds)
+    lenet5    49.3%  (+/- 25.4 across seeds)  <- its own architecture
+    mlp       18.3%  (+/- 27.6 across seeds)
+    bnn       15.7%  (+/- 7.0 across seeds)  <- BNN class
+  verdict: binarized lenet5 looks most like neither (no majority); largest other architecture: mlp
+  by batch size (share predicted as own architecture / bnn): b1: 76/4, b4: 80/0, b16: 78/2, b64: 58/20, b256: 0/68, b1024: 4/0
+
+Round 'mlp': hidden = binarized mlp, 120 traces x 5 seeds
+  sanity accuracy on normal held-out traces: 51.7% (seeds 57, 50, 57, 47, 48)
+  hidden traces predicted as:
+    vggnet7    7.8%  (+/- 2.7 across seeds)
+    lenet5    37.7%  (+/- 2.2 across seeds)
+    mlp        9.0%  (+/- 1.2 across seeds)  <- its own architecture
+    bnn       45.5%  (+/- 4.8 across seeds)  <- BNN class
+  verdict: binarized mlp looks most like neither (no majority); largest other architecture: lenet5
+  by batch size (share predicted as own architecture / bnn): b1: 0/48, b4: 0/47, b16: 0/48, b64: 0/45, b256: 7/42, b1024: 47/43
+
+Distance check (no training): float vs binarized average trace, per batch size
+  ratio = (float-vs-binary distance) / (repetition noise); ~1 = no visible difference
+  arch     batch float vs bin (W) noise (W)  ratio  rise W float/bin  run ms float/bin
+  vggnet7      1             5.57      1.57    3.6     77.4/87.4       1004.7/1027.9  
+  vggnet7      4            10.87      2.69    4.0    124.0/101.7       971.6/977.0   
+  vggnet7     16            30.95      3.46    8.9    188.2/125.5       979.7/970.4   
+  vggnet7     64            44.73      5.07    8.8    259.7/166.9       966.7/965.9   
+  vggnet7    256            34.17      4.60    7.4    242.1/174.8       984.2/981.2   
+  vggnet7   1024            37.71      5.80    6.5    255.2/177.2       996.2/1005.0  
+  lenet5       1             1.24      1.00    1.2     21.1/23.3       1002.0/1022.6  
+  lenet5       4             2.76      1.17    2.4     31.2/27.7       1005.6/1060.8  
+  lenet5      16            14.02      1.45    9.7     70.3/41.4       1004.9/1008.4  
+  lenet5      64            39.51      2.20   17.9    139.7/59.2        979.8/1024.7  
+  lenet5     256            61.33      4.36   14.1    280.0/152.4       969.6/974.3   
+  lenet5    1024            16.40      5.13    3.2    254.2/226.7       992.3/980.7   
+  mlp          1             8.75     12.46    0.7     92.1/77.7        999.2/986.9   
+  mlp          4            17.94     15.29    1.2    118.1/81.9        997.6/1003.2  
+  mlp         16            22.23     14.92    1.5    129.1/84.1        999.5/994.6   
+  mlp         64            49.14     15.85    3.1    197.3/97.9        994.0/989.8   
+  mlp        256            81.32     16.67    4.9    300.4/132.5       993.1/992.7   
+  mlp       1024            56.32     11.10    5.1    332.5/214.9       984.8/991.2   

@@ -346,12 +346,24 @@ def run(args, make_specs):
                     if wl != last_wl:
                         one_pass()                      # warm-up (not recorded)
                         S.sync(device)
-                        # Time a single pass to decide how many back-to-back passes to record.
-                        t = time.time()
-                        for _ in range(3):
-                            one_pass()
-                        S.sync(device)
-                        pass_s = (time.time() - t) / 3
+                        # Time back-to-back passes (queued the same way as the recording) to decide
+                        # how many to record. Keep doubling the count until the timing loop lasts at
+                        # least 0.2 s: timing only a few passes of a tiny network mostly measures
+                        # Python/launch overhead and overestimates one pass by up to 5x, which made
+                        # "1 s" runs of small networks last only 0.15-0.6 s.
+                        n_cal = 3
+                        while True:
+                            S.sync(device)
+                            t = time.time()
+                            with torch.inference_mode():
+                                for _ in range(n_cal):
+                                    model(x)
+                            S.sync(device)
+                            elapsed = time.time() - t
+                            if elapsed >= 0.2 or n_cal >= 2_000_000:
+                                break
+                            n_cal = n_cal * 2 if elapsed < 0.02 else max(n_cal + 1, int(n_cal * 0.25 / elapsed))
+                        pass_s = elapsed / n_cal
                         if args.repeat_count:
                             passes = args.repeat_count
                         elif args.repeat_ms:
