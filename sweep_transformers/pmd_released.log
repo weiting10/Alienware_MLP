@@ -1,0 +1,8 @@
+nohup: ignoring input
+/home/UR.Rochester.edu/wtan10/Desktop/Alienware_MLP/.venv/lib64/python3.9/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+note: pmd_released_out already exists, reusing its 4 s window. If you've changed the workload (e.g. more tokens), use a new --out folder so the window is measured again.
+15 models, 1675 traces in total; 1675 already done; 0 to run.
+window: 0.5 s idle before + 4 s after inference start, every 2.5 ms
+estimated time: ~0.0 h (with a 4 s window; model loading time varies)
+nothing to do
