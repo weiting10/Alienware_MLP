@@ -146,6 +146,56 @@ class PowerSampler(threading.Thread):
         self.N.nvmlShutdown()
 
 
+def make_sampler(args, gpu_index):
+    """The power recorder chosen with --sensor: NVML (PowerSampler) or the PMD2X (pmd_sampler.py)."""
+    if getattr(args, "sensor", "nvml") == "pmd2x":
+        from pmd_sampler import PMDSampler
+        s = PMDSampler(gpu_index, port=args.pmd_port, pmd_path=args.pmd_path)
+        print(f"power sensor: PMD2X on {s.port} (HPWR channel, change points only)")
+        return s
+    print("power sensor: NVML (driver sample buffer)")
+    return PowerSampler(gpu_index)
+
+
+def add_sensor_args(p):
+    """--sensor and the PMD2X options, shared by sweep.py and nn_common.py."""
+    s = p.add_argument_group("power sensor")
+    s.add_argument("--sensor", choices=["nvml", "pmd2x"], default="nvml",
+                   help="nvml = the GPU driver's power samples; pmd2x = ElmorLabs PMD2X on the 12VHPWR cable")
+    s.add_argument("--pmd-port", default=None, help="PMD2X serial port, e.g. /dev/ttyACM0 (default: find it)")
+    s.add_argument("--pmd-path", default=str(Path(__file__).resolve().parent.parent / "PMD2X" / "pmd-pycore-main"),
+                   help="folder that contains the pmd_pycore package")
+
+
+def sensor_defaults(args, default_out):
+    """Grid and output folder defaults that depend on the sensor."""
+    pmd = args.sensor == "pmd2x"
+    if args.grid_ms is None:
+        args.grid_ms = 2.5 if pmd else 20.0         # PMD2X measures every ~3.2 ms; 2.5 ms keeps every value
+    return args.out or (("pmd_" if pmd else "") + default_out)
+
+
+def folder_sensor(folder):
+    """Sensor a sweep folder was recorded with (folders from before --sensor existed are NVML)."""
+    tag = Path(folder) / "sensor.txt"
+    return tag.read_text().strip() if tag.exists() else "nvml"
+
+
+def check_sensor_folder(out, sensor):
+    """Refuse to mix sensors in one output folder (traces would not be comparable)."""
+    tag = Path(out) / "sensor.txt"
+    if tag.exists():
+        old = tag.read_text().strip()
+        if old != sensor:
+            raise SystemExit(f"{out} was recorded with --sensor {old}; use a new --out folder for --sensor {sensor}.")
+    elif (Path(out) / "manifest.csv").exists():
+        if sensor != "nvml":                         # folders from before --sensor existed are NVML
+            raise SystemExit(f"{out} holds NVML traces; use a new --out folder for --sensor {sensor}.")
+    else:
+        Path(out).mkdir(parents=True, exist_ok=True)
+        tag.write_text(sensor + "\n")
+
+
 def to_grid(times, watts, start, n_points, step_s):
     """Sample-and-hold resampling: value at each grid time = latest raw sample at or before it."""
     if not times:
@@ -299,8 +349,13 @@ def plot_group(rows, traces, path, args, ymax):
     for k, (row, (t_ms, w, raw_t, raw_w)) in enumerate(zip(rows, traces)):
         c = COLORS[k % len(COLORS)]
         lab = f"repeat {row['repeat']}" if len(rows) > 1 else "power (resampled)"
-        ax.step(t_ms, w, where="post", color=c, lw=1.6, zorder=3, label=lab)
-        ax.plot(raw_t, raw_w, "o", color=c, ms=3.5, zorder=4, label="driver samples" if k == 0 else None)
+        if len(raw_t) > 400:                     # PMD2X: thousands of samples, dots would hide the trace
+            ax.step(raw_t, raw_w, where="post", color=c, lw=0.6, alpha=0.5, zorder=2,
+                    label="PMD2X samples" if k == 0 else None)
+            ax.step(t_ms, w, where="post", color=c, lw=1.0, zorder=3, label=lab)
+        else:
+            ax.step(t_ms, w, where="post", color=c, lw=1.6, zorder=3, label=lab)
+            ax.plot(raw_t, raw_w, "o", color=c, ms=3.5, zorder=4, label="driver samples" if k == 0 else None)
     if r0["idle_w"] != "":
         ax.axhline(float(r0["idle_w"]), color=MUTED, lw=1, ls=(0, (4, 3)), zorder=2,
                    label=f"idle before run ({float(r0['idle_w']):.0f} W)")
@@ -352,13 +407,24 @@ def load_manifest(path):
         return list(csv.DictReader(f))
 
 
-def append_manifest(path, row):
-    new = not path.exists()
+def append_row(path, row, fields):
+    """Append one manifest row. An existing manifest keeps its own columns, so adding a
+    column to the code never shifts the rows of a folder recorded earlier."""
+    if path.exists():
+        with open(path, newline="") as f:
+            fields = next(csv.reader(f), None) or fields
+        new = False
+    else:
+        new = True
     with open(path, "a", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=MANIFEST_FIELDS)
+        w = csv.DictWriter(f, fieldnames=fields)
         if new:
             w.writeheader()
-        w.writerow({k: row.get(k, "") for k in MANIFEST_FIELDS})
+        w.writerow({k: row.get(k, "") for k in fields})
+
+
+def append_manifest(path, row):
+    append_row(path, row, MANIFEST_FIELDS)
 
 
 def specs_for(args):
@@ -442,14 +508,16 @@ def parse_args():
                    help="seconds recorded after the inference starts. 'auto' times the slowest model + "
                         "workload first and uses 1.5x its run time + 0.5 s, rounded up to 0.5 s. "
                         "Use the same number for every dataset you want to combine.")
-    r.add_argument("--grid-ms", type=float, default=20.0,
-                   help="spacing of the resampled trace; points per trace = (pre + window) / grid")
+    r.add_argument("--grid-ms", type=float, default=None,
+                   help="spacing of the resampled trace; points per trace = (pre + window) / grid "
+                        "(default: 20 for nvml, 2.5 for pmd2x)")
     r.add_argument("--repeats", type=int, default=1, help="traces per (model, workload)")
     r.add_argument("--cooldown", type=float, default=2.0, help="idle seconds after each warm-up")
     r.add_argument("--ymax", type=float, default=None,
                    help="y-axis top for every plot (default: 15%% above the GPU's power limit)")
     o = p.add_argument_group("running")
-    o.add_argument("--out", default=None, help="output folder (default: released_out or arch_out)")
+    o.add_argument("--out", default=None,
+                   help="output folder (default: released_out or arch_out; pmd_ in front with --sensor pmd2x)")
     o.add_argument("--device", default="cuda", help="cuda, cuda:1, ... (cpu only for testing)")
     o.add_argument("--seed", type=int, default=0, help="seed for the shuffled run order")
     o.add_argument("--no-shuffle", action="store_true", help="run in list order instead of shuffled")
@@ -460,13 +528,14 @@ def parse_args():
     o.add_argument("--limit", type=int, default=None, help="stop after this many new traces")
     o.add_argument("--dry-run", action="store_true", help="list the runs and estimated time, then exit")
     o.add_argument("--replot", action="store_true", help="redraw all plots from saved traces, then exit")
+    add_sensor_args(p)
     args = p.parse_args()
 
     rel = args.mode == "released"
     args.tokens = args.tokens or ([4, 16, 32, 64, 128] if rel else [64])
     args.input_len = args.input_len or ([16, 32, 64, 128, 256] if rel else [32])
     args.batch = args.batch or ([1, 2, 4, 8, 16] if rel else [1])
-    args.out = args.out or ("released_out" if rel else "arch_out")
+    args.out = sensor_defaults(args, "released_out" if rel else "arch_out")
     if args.pilot:
         args.out += "_pilot"
     args.torch_dtype = {"fp32": torch.float32, "fp16": torch.float16, "bf16": torch.bfloat16}[args.dtype]
@@ -575,10 +644,11 @@ def main():
     device = torch.device(args.device)
     if device.type == "cuda" and not torch.cuda.is_available():
         raise SystemExit("CUDA is not available (pass --device cpu only for testing).")
+    check_sensor_folder(out, args.sensor)
     for sub in ("traces", "raw", "plots"):
         (out / sub).mkdir(parents=True, exist_ok=True)
 
-    sampler = PowerSampler(device.index or 0)
+    sampler = make_sampler(args, device.index or 0)
     sampler.start()
     static = sampler.static_info()
     ymax = args.ymax or round((static.get("power_limit_w") or 0) * 1.15) or 450   # headroom above the limit

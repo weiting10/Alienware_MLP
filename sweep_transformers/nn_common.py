@@ -160,12 +160,7 @@ def measure_window(plan, args, device):
 
 
 def append(path, row):
-    new = not path.exists()
-    with open(path, "a", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=FIELDS)
-        if new:
-            w.writeheader()
-        w.writerow({k: row.get(k, "") for k in FIELDS})
+    S.append_row(path, row, FIELDS)
 
 
 def common_args(description, default_batch, default_out):
@@ -180,7 +175,8 @@ def common_args(description, default_batch, default_out):
                         "so traces can share one CSV")
     w.add_argument("--window", default="auto", help="seconds after the pass starts ('auto' = measure)")
     w.add_argument("--pre", type=float, default=0.5, help="idle seconds recorded before the pass")
-    w.add_argument("--grid-ms", type=float, default=20.0, help="spacing of the resampled trace")
+    w.add_argument("--grid-ms", type=float, default=None,
+                   help="spacing of the resampled trace (default: 20 for nvml, 2.5 for pmd2x)")
     w.add_argument("--repeats", type=int, default=1, help="traces per (network, workload)")
     w.add_argument("--cooldown", type=float, default=2.0, help="idle seconds after each warm-up")
     w.add_argument("--ymax", type=float, default=None, help="plot y-axis top")
@@ -204,6 +200,7 @@ def common_args(description, default_batch, default_out):
                         "recording (e.g. 1000). 0 = a single pass")
     r.add_argument("--repeat-count", type=int, default=0,
                    help="instead of --repeat-ms: run exactly this many back-to-back passes per recording")
+    S.add_sensor_args(p)
     p.set_defaults(default_out=default_out)
     return p
 
@@ -214,7 +211,8 @@ def finish_args(args, mtype):
     if args.repeat_ms and args.repeat_count:
         sys.exit("use either --repeat-ms or --repeat-count, not both")
     repeating = bool(args.repeat_ms or args.repeat_count)
-    args.out = args.out or (args.default_out.replace("_out", "_repeat_out") if repeating else args.default_out)
+    args.out = S.sensor_defaults(args, args.default_out.replace("_out", "_repeat_out") if repeating
+                                 else args.default_out)
     if args.pilot:
         args.out += "_pilot"
     args.torch_dtype = {"fp32": torch.float32, "fp16": torch.float16, "bf16": torch.bfloat16}[args.dtype]
@@ -233,6 +231,9 @@ def run(args, make_specs):
     ref = previous or (S.load_manifest(Path(args.match) / "manifest.csv") if args.match else [])
     if args.match and not previous and not ref:
         sys.exit(f"--match {args.match}: no manifest.csv there")
+    if args.match and not previous and S.folder_sensor(args.match) != args.sensor:
+        sys.exit(f"--match {args.match} was recorded with --sensor {S.folder_sensor(args.match)}, but this run "
+                 f"uses --sensor {args.sensor}; match a folder recorded with the same sensor")
     if ref:
         args.window, args.pre, args.grid_ms = (float(ref[0]["window_s"]), float(ref[0]["pre_s"]),
                                                float(ref[0]["grid_ms"]))
@@ -293,10 +294,11 @@ def run(args, make_specs):
     device = torch.device(args.device)
     if device.type == "cuda" and not torch.cuda.is_available():
         sys.exit("CUDA is not available (pass --device cpu only for testing).")
+    S.check_sensor_folder(out, args.sensor)
     for sub in ("traces", "raw", "plots"):
         (out / sub).mkdir(parents=True, exist_ok=True)
 
-    sampler = S.PowerSampler(device.index or 0)
+    sampler = S.make_sampler(args, device.index or 0)
     sampler.start()
     static = sampler.static_info()
     ymax = args.ymax or round((static.get("power_limit_w") or 0) * 1.15) or 450
