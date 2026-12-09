@@ -1,0 +1,13 @@
+label: model_type   split: random   dataset: pmd_all_models.csv
+train 360 / validation 80 / test 405 traces
+best epoch 44 of 56
+training/validation filter: peak >= 20 W above idle (4 traces dropped: bnn 0, cnn 3, mlp 0, transformer 1); test set not filtered
+
+TEST ACCURACY: 87.2%
+balanced accuracy (mean recall over classes): 76.1%
+
+class                          precision  recall     f1  test traces
+bnn                                 0.32    0.39   0.35           28
+cnn                                 0.84    0.72   0.78          106
+mlp                                 0.61    0.95   0.75           20
+transformer                         0.99    0.98   0.99          251

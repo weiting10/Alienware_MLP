@@ -1,0 +1,12 @@
+label: model_type   split: random   dataset: pmd_all_models.csv
+train 1890 / validation 405 / test 405 traces
+best epoch 55 of 60
+
+TEST ACCURACY: 88.4%
+balanced accuracy (mean recall over classes): 76.4%
+
+class                          precision  recall     f1  test traces
+bnn                                 0.33    0.43   0.38           28
+cnn                                 0.88    0.73   0.79          106
+mlp                                 0.64    0.90   0.75           20
+transformer                         0.99    1.00   1.00          251

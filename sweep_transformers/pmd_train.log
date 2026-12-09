@@ -1,0 +1,343 @@
+nohup: ignoring input
+/home/UR.Rochester.edu/wtan10/Desktop/Alienware_MLP/.venv/lib64/python3.9/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+
+2700 traces x 1800 points, 4 classes in 'model_type':
+  bnn                            185
+  cnn                            710
+  mlp                            130
+  transformer                    1675
+split (random): train 1890, validation 405, test 405
+
+training on cuda ...
+  epoch   1: train loss 1.147 acc  73.1%  |  val loss 1.071 acc  74.6%  *
+  epoch   2: train loss 0.915 acc  78.8%  |  val loss 0.853 acc  78.8%  *
+  epoch   3: train loss 0.817 acc  80.2%  |  val loss 0.839 acc  85.2%  *
+  epoch   4: train loss 0.757 acc  81.6%  |  val loss 0.893 acc  82.2%
+  epoch   5: train loss 0.784 acc  80.7%  |  val loss 0.775 acc  77.3%  *
+  epoch   6: train loss 0.683 acc  84.5%  |  val loss 0.708 acc  79.3%  *
+  epoch   7: train loss 0.740 acc  81.4%  |  val loss 0.782 acc  77.0%
+  epoch   8: train loss 0.679 acc  85.1%  |  val loss 0.878 acc  79.0%
+  epoch   9: train loss 0.665 acc  85.3%  |  val loss 0.691 acc  85.4%  *
+  epoch  10: train loss 0.655 acc  85.4%  |  val loss 0.692 acc  84.2%
+  epoch  11: train loss 0.674 acc  84.3%  |  val loss 1.112 acc  51.6%
+  epoch  12: train loss 0.656 acc  85.7%  |  val loss 0.708 acc  86.9%
+  epoch  13: train loss 0.629 acc  85.8%  |  val loss 0.827 acc  75.6%
+  epoch  14: train loss 0.616 acc  87.0%  |  val loss 0.604 acc  86.4%  *
+  epoch  15: train loss 0.618 acc  85.2%  |  val loss 0.767 acc  86.4%
+  epoch  16: train loss 0.606 acc  86.8%  |  val loss 0.630 acc  85.7%
+  epoch  17: train loss 0.604 acc  87.1%  |  val loss 0.651 acc  84.4%
+  epoch  18: train loss 0.592 acc  86.8%  |  val loss 0.646 acc  81.7%
+  epoch  19: train loss 0.569 acc  87.4%  |  val loss 0.759 acc  78.8%
+  epoch  20: train loss 0.570 acc  86.7%  |  val loss 0.564 acc  87.9%  *
+  epoch  21: train loss 0.560 acc  87.5%  |  val loss 0.547 acc  87.4%  *
+  epoch  22: train loss 0.538 acc  88.3%  |  val loss 0.517 acc  88.4%  *
+  epoch  23: train loss 0.572 acc  86.7%  |  val loss 0.601 acc  83.7%
+  epoch  24: train loss 0.543 acc  88.5%  |  val loss 0.590 acc  90.1%
+  epoch  25: train loss 0.589 acc  86.8%  |  val loss 0.598 acc  83.2%
+  epoch  26: train loss 0.529 acc  88.8%  |  val loss 0.538 acc  85.4%
+  epoch  27: train loss 0.524 acc  88.8%  |  val loss 0.507 acc  88.9%  *
+  epoch  28: train loss 0.515 acc  88.5%  |  val loss 0.545 acc  85.4%
+  epoch  29: train loss 0.518 acc  88.3%  |  val loss 0.535 acc  88.9%
+  epoch  30: train loss 0.563 acc  87.1%  |  val loss 0.648 acc  89.1%
+  epoch  31: train loss 0.565 acc  87.8%  |  val loss 0.580 acc  86.9%
+  epoch  32: train loss 0.575 acc  87.1%  |  val loss 0.538 acc  89.9%
+  epoch  33: train loss 0.512 acc  88.4%  |  val loss 0.505 acc  89.6%  *
+  epoch  34: train loss 0.505 acc  88.6%  |  val loss 0.515 acc  86.9%
+  epoch  35: train loss 0.505 acc  89.6%  |  val loss 0.551 acc  87.7%
+  epoch  36: train loss 0.500 acc  89.1%  |  val loss 0.537 acc  86.9%
+  epoch  37: train loss 0.509 acc  88.9%  |  val loss 0.509 acc  88.1%
+  epoch  38: train loss 0.490 acc  88.6%  |  val loss 0.533 acc  90.1%
+  epoch  39: train loss 0.473 acc  89.4%  |  val loss 0.491 acc  88.4%  *
+  epoch  40: train loss 0.467 acc  90.2%  |  val loss 0.487 acc  88.4%  *
+  epoch  41: train loss 0.460 acc  90.0%  |  val loss 0.495 acc  89.4%
+  epoch  42: train loss 0.485 acc  89.5%  |  val loss 0.481 acc  89.6%  *
+  epoch  43: train loss 0.494 acc  89.5%  |  val loss 0.513 acc  90.4%
+  epoch  44: train loss 0.461 acc  90.2%  |  val loss 0.480 acc  89.9%  *
+  epoch  45: train loss 0.475 acc  89.3%  |  val loss 0.475 acc  88.6%  *
+  epoch  46: train loss 0.485 acc  89.4%  |  val loss 0.493 acc  90.9%
+  epoch  47: train loss 0.459 acc  89.9%  |  val loss 0.486 acc  90.1%
+  epoch  48: train loss 0.463 acc  88.9%  |  val loss 0.482 acc  88.1%
+  epoch  49: train loss 0.463 acc  90.3%  |  val loss 0.508 acc  88.4%
+  epoch  50: train loss 0.477 acc  89.6%  |  val loss 0.531 acc  88.1%
+  epoch  51: train loss 0.450 acc  89.6%  |  val loss 0.489 acc  89.6%
+  epoch  52: train loss 0.433 acc  90.4%  |  val loss 0.525 acc  85.9%
+  epoch  53: train loss 0.473 acc  90.0%  |  val loss 0.506 acc  88.9%
+  epoch  54: train loss 0.439 acc  90.6%  |  val loss 0.489 acc  89.4%
+  epoch  55: train loss 0.461 acc  89.9%  |  val loss 0.466 acc  88.9%  *
+  epoch  56: train loss 0.444 acc  90.3%  |  val loss 0.491 acc  89.4%
+  epoch  57: train loss 0.462 acc  90.2%  |  val loss 0.475 acc  89.9%
+  epoch  58: train loss 0.439 acc  90.6%  |  val loss 0.484 acc  89.1%
+  epoch  59: train loss 0.454 acc  89.9%  |  val loss 0.485 acc  90.1%
+  epoch  60: train loss 0.439 acc  91.1%  |  val loss 0.488 acc  89.4%
+
+label: model_type   split: random   dataset: pmd_all_models.csv
+train 1890 / validation 405 / test 405 traces
+best epoch 55 of 60
+
+TEST ACCURACY: 88.4%
+balanced accuracy (mean recall over classes): 76.4%
+
+class                          precision  recall     f1  test traces
+bnn                                 0.33    0.43   0.38           28
+cnn                                 0.88    0.73   0.79          106
+mlp                                 0.64    0.90   0.75           20
+transformer                         0.99    1.00   1.00          251
+
+saved confusion_matrix.png, training_curves.png, report.txt, test_predictions.csv, history.csv and model.pt in pmd_clf_random/
+/home/UR.Rochester.edu/wtan10/Desktop/Alienware_MLP/.venv/lib64/python3.9/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+
+2700 traces x 1800 points, 4 classes in 'model_type':
+  bnn                            185
+  cnn                            710
+  mlp                            130
+  transformer                    1675
+split (random): train 1890, validation 405, test 405
+dropped 4 training/validation traces that rise less than 20 W above idle:
+  bnn                            0
+  cnn                            3
+  mlp                            0
+  transformer                    1
+now: train 1886, validation 405, test 405 (test not filtered)
+
+training on cuda ...
+  epoch   1: train loss 1.142 acc  72.1%  |  val loss 1.095 acc  66.7%  *
+  epoch   2: train loss 0.873 acc  78.0%  |  val loss 0.960 acc  55.6%  *
+  epoch   3: train loss 0.809 acc  80.4%  |  val loss 0.789 acc  82.2%  *
+  epoch   4: train loss 0.776 acc  80.9%  |  val loss 0.791 acc  75.8%
+  epoch   5: train loss 0.753 acc  81.4%  |  val loss 0.878 acc  83.5%
+  epoch   6: train loss 0.749 acc  82.2%  |  val loss 0.698 acc  85.9%  *
+  epoch   7: train loss 0.690 acc  84.4%  |  val loss 0.914 acc  84.0%
+  epoch   8: train loss 0.670 acc  84.0%  |  val loss 0.675 acc  86.2%  *
+  epoch   9: train loss 0.668 acc  84.2%  |  val loss 0.714 acc  84.0%
+  epoch  10: train loss 0.684 acc  84.7%  |  val loss 0.685 acc  79.5%
+  epoch  11: train loss 0.647 acc  85.6%  |  val loss 0.825 acc  78.8%
+  epoch  12: train loss 0.645 acc  85.4%  |  val loss 0.659 acc  82.7%  *
+  epoch  13: train loss 0.642 acc  85.3%  |  val loss 0.800 acc  76.3%
+  epoch  14: train loss 0.618 acc  86.5%  |  val loss 0.628 acc  83.7%  *
+  epoch  15: train loss 0.646 acc  86.4%  |  val loss 0.734 acc  76.8%
+  epoch  16: train loss 0.606 acc  86.6%  |  val loss 1.395 acc  37.8%
+  epoch  17: train loss 0.599 acc  87.0%  |  val loss 0.614 acc  83.5%  *
+  epoch  18: train loss 0.596 acc  87.4%  |  val loss 0.772 acc  84.9%
+  epoch  19: train loss 0.657 acc  85.8%  |  val loss 1.049 acc  58.0%
+  epoch  20: train loss 0.642 acc  85.0%  |  val loss 0.713 acc  86.7%
+  epoch  21: train loss 0.612 acc  86.7%  |  val loss 0.648 acc  81.5%
+  epoch  22: train loss 0.595 acc  86.2%  |  val loss 0.672 acc  88.1%
+  epoch  23: train loss 0.563 acc  88.1%  |  val loss 0.603 acc  87.9%  *
+  epoch  24: train loss 0.547 acc  88.8%  |  val loss 0.574 acc  88.6%  *
+  epoch  25: train loss 0.557 acc  88.8%  |  val loss 0.563 acc  86.2%  *
+  epoch  26: train loss 0.581 acc  87.9%  |  val loss 0.629 acc  79.3%
+  epoch  27: train loss 0.563 acc  88.1%  |  val loss 0.566 acc  84.9%
+  epoch  28: train loss 0.541 acc  88.9%  |  val loss 0.673 acc  87.4%
+  epoch  29: train loss 0.528 acc  88.3%  |  val loss 0.539 acc  88.4%  *
+  epoch  30: train loss 0.547 acc  88.1%  |  val loss 0.581 acc  83.7%
+  epoch  31: train loss 0.501 acc  88.5%  |  val loss 0.687 acc  90.1%
+  epoch  32: train loss 0.550 acc  89.0%  |  val loss 0.538 acc  89.1%  *
+  epoch  33: train loss 0.494 acc  89.1%  |  val loss 0.847 acc  88.4%
+  epoch  34: train loss 0.570 acc  87.3%  |  val loss 0.635 acc  86.4%
+  epoch  35: train loss 0.539 acc  88.5%  |  val loss 0.589 acc  83.5%
+  epoch  36: train loss 0.514 acc  87.9%  |  val loss 0.549 acc  87.9%
+  epoch  37: train loss 0.519 acc  89.1%  |  val loss 0.660 acc  88.4%
+  epoch  38: train loss 0.501 acc  89.8%  |  val loss 0.504 acc  88.9%  *
+  epoch  39: train loss 0.476 acc  88.5%  |  val loss 0.529 acc  90.4%
+  epoch  40: train loss 0.473 acc  89.9%  |  val loss 0.482 acc  89.1%  *
+  epoch  41: train loss 0.481 acc  89.1%  |  val loss 0.534 acc  87.9%
+  epoch  42: train loss 0.465 acc  89.7%  |  val loss 0.507 acc  88.4%
+  epoch  43: train loss 0.470 acc  90.1%  |  val loss 0.510 acc  88.1%
+  epoch  44: train loss 0.501 acc  87.9%  |  val loss 0.529 acc  85.2%
+  epoch  45: train loss 0.466 acc  89.9%  |  val loss 0.484 acc  89.1%
+  epoch  46: train loss 0.467 acc  90.1%  |  val loss 0.483 acc  89.6%
+  epoch  47: train loss 0.450 acc  90.6%  |  val loss 0.480 acc  88.9%  *
+  epoch  48: train loss 0.481 acc  89.3%  |  val loss 0.542 acc  84.7%
+  epoch  49: train loss 0.450 acc  89.7%  |  val loss 0.467 acc  89.6%  *
+  epoch  50: train loss 0.464 acc  90.1%  |  val loss 0.480 acc  90.9%
+  epoch  51: train loss 0.469 acc  90.1%  |  val loss 0.486 acc  89.4%
+  epoch  52: train loss 0.455 acc  90.0%  |  val loss 0.485 acc  89.4%
+  epoch  53: train loss 0.463 acc  89.4%  |  val loss 0.491 acc  88.6%
+  epoch  54: train loss 0.459 acc  89.6%  |  val loss 0.540 acc  87.2%
+  epoch  55: train loss 0.464 acc  90.4%  |  val loss 0.494 acc  88.9%
+  epoch  56: train loss 0.434 acc  91.3%  |  val loss 0.481 acc  90.6%
+  epoch  57: train loss 0.444 acc  90.6%  |  val loss 0.473 acc  89.4%
+  epoch  58: train loss 0.436 acc  90.3%  |  val loss 0.493 acc  89.4%
+  epoch  59: train loss 0.445 acc  90.3%  |  val loss 0.480 acc  88.9%
+  epoch  60: train loss 0.424 acc  90.5%  |  val loss 0.479 acc  89.1%
+
+label: model_type   split: random   dataset: pmd_all_models.csv
+train 1886 / validation 405 / test 405 traces
+best epoch 49 of 60
+
+TEST ACCURACY: 88.6%
+balanced accuracy (mean recall over classes): 75.6%
+
+class                          precision  recall     f1  test traces
+bnn                                 0.32    0.43   0.37           28
+cnn                                 0.88    0.75   0.81          106
+mlp                                 0.71    0.85   0.77           20
+transformer                         0.99    1.00   0.99          251
+
+saved confusion_matrix.png, training_curves.png, report.txt, test_predictions.csv, history.csv and model.pt in pmd_clf_rise20/
+/home/UR.Rochester.edu/wtan10/Desktop/Alienware_MLP/.venv/lib64/python3.9/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+
+2700 traces x 1800 points, 4 classes in 'model_type':
+  bnn                            185
+  cnn                            710
+  mlp                            130
+  transformer                    1675
+split (random): train 1890, validation 405, test 405
+dropped 4 training/validation traces that rise less than 20 W above idle:
+  bnn                            0
+  cnn                            3
+  mlp                            0
+  transformer                    1
+now: train 1886, validation 405, test 405 (test not filtered)
+equal classes: train 360 (bnn 90, cnn 90, mlp 90, transformer 90), validation 80 (bnn 20, cnn 20, mlp 20, transformer 20), test 405
+
+training on cuda ...
+  epoch   1: train loss 1.313 acc  37.2%  |  val loss 1.354 acc  38.8%  *
+  epoch   2: train loss 1.176 acc  52.2%  |  val loss 1.288 acc  60.0%  *
+  epoch   3: train loss 1.097 acc  59.7%  |  val loss 1.174 acc  46.2%  *
+  epoch   4: train loss 1.011 acc  61.1%  |  val loss 1.066 acc  50.0%  *
+  epoch   5: train loss 0.971 acc  63.9%  |  val loss 0.962 acc  53.8%  *
+  epoch   6: train loss 0.921 acc  61.4%  |  val loss 0.984 acc  51.2%
+  epoch   7: train loss 0.870 acc  66.4%  |  val loss 0.827 acc  66.2%  *
+  epoch   8: train loss 0.804 acc  69.7%  |  val loss 0.829 acc  58.8%
+  epoch   9: train loss 0.800 acc  66.9%  |  val loss 0.730 acc  71.2%  *
+  epoch  10: train loss 0.763 acc  71.1%  |  val loss 0.760 acc  65.0%
+  epoch  11: train loss 0.735 acc  68.3%  |  val loss 0.710 acc  66.2%  *
+  epoch  12: train loss 0.727 acc  66.9%  |  val loss 0.793 acc  61.3%
+  epoch  13: train loss 0.707 acc  67.2%  |  val loss 0.679 acc  71.2%  *
+  epoch  14: train loss 0.690 acc  70.8%  |  val loss 0.670 acc  73.8%  *
+  epoch  15: train loss 0.679 acc  70.0%  |  val loss 0.713 acc  65.0%
+  epoch  16: train loss 0.654 acc  73.9%  |  val loss 0.697 acc  70.0%
+  epoch  17: train loss 0.658 acc  72.2%  |  val loss 1.068 acc  53.8%
+  epoch  18: train loss 0.612 acc  69.2%  |  val loss 0.748 acc  66.2%
+  epoch  19: train loss 0.614 acc  71.4%  |  val loss 0.971 acc  57.5%
+  epoch  20: train loss 0.653 acc  73.3%  |  val loss 0.636 acc  71.2%  *
+  epoch  21: train loss 0.637 acc  72.8%  |  val loss 0.630 acc  70.0%  *
+  epoch  22: train loss 0.610 acc  73.1%  |  val loss 0.555 acc  73.8%  *
+  epoch  23: train loss 0.589 acc  73.3%  |  val loss 0.614 acc  70.0%
+  epoch  24: train loss 0.580 acc  75.8%  |  val loss 0.524 acc  83.8%  *
+  epoch  25: train loss 0.568 acc  72.5%  |  val loss 0.543 acc  71.2%
+  epoch  26: train loss 0.586 acc  72.5%  |  val loss 0.512 acc  81.2%  *
+  epoch  27: train loss 0.566 acc  74.7%  |  val loss 0.490 acc  78.8%  *
+  epoch  28: train loss 0.577 acc  75.6%  |  val loss 0.506 acc  76.2%
+  epoch  29: train loss 0.594 acc  74.7%  |  val loss 0.569 acc  77.5%
+  epoch  30: train loss 0.568 acc  75.3%  |  val loss 0.514 acc  72.5%
+  epoch  31: train loss 0.559 acc  76.4%  |  val loss 0.567 acc  81.2%
+  epoch  32: train loss 0.520 acc  79.2%  |  val loss 0.515 acc  77.5%
+  epoch  33: train loss 0.536 acc  75.8%  |  val loss 0.475 acc  81.2%  *
+  epoch  34: train loss 0.525 acc  78.1%  |  val loss 0.465 acc  85.0%  *
+  epoch  35: train loss 0.522 acc  78.3%  |  val loss 0.483 acc  77.5%
+  epoch  36: train loss 0.526 acc  78.3%  |  val loss 0.477 acc  80.0%
+  epoch  37: train loss 0.544 acc  77.2%  |  val loss 0.518 acc  78.8%
+  epoch  38: train loss 0.503 acc  78.6%  |  val loss 0.484 acc  76.2%
+  epoch  39: train loss 0.541 acc  74.2%  |  val loss 0.485 acc  78.8%
+  epoch  40: train loss 0.509 acc  77.5%  |  val loss 0.469 acc  85.0%
+  epoch  41: train loss 0.514 acc  79.7%  |  val loss 0.456 acc  85.0%  *
+  epoch  42: train loss 0.499 acc  78.1%  |  val loss 0.462 acc  81.2%
+  epoch  43: train loss 0.489 acc  79.2%  |  val loss 0.437 acc  82.5%  *
+  epoch  44: train loss 0.492 acc  78.9%  |  val loss 0.430 acc  82.5%  *
+  epoch  45: train loss 0.486 acc  81.1%  |  val loss 0.435 acc  85.0%
+  epoch  46: train loss 0.500 acc  79.4%  |  val loss 0.443 acc  83.8%
+  epoch  47: train loss 0.493 acc  80.8%  |  val loss 0.446 acc  86.2%
+  epoch  48: train loss 0.532 acc  77.2%  |  val loss 0.465 acc  78.8%
+  epoch  49: train loss 0.508 acc  76.1%  |  val loss 0.448 acc  81.2%
+  epoch  50: train loss 0.515 acc  77.5%  |  val loss 0.449 acc  81.2%
+  epoch  51: train loss 0.484 acc  81.4%  |  val loss 0.448 acc  87.5%
+  epoch  52: train loss 0.498 acc  80.0%  |  val loss 0.437 acc  86.2%
+  epoch  53: train loss 0.497 acc  79.7%  |  val loss 0.432 acc  83.8%
+  epoch  54: train loss 0.485 acc  81.7%  |  val loss 0.433 acc  82.5%
+  epoch  55: train loss 0.521 acc  76.9%  |  val loss 0.434 acc  82.5%
+  epoch  56: train loss 0.478 acc  80.0%  |  val loss 0.430 acc  85.0%
+  stopping: no validation improvement for 12 epochs
+
+label: model_type   split: random   dataset: pmd_all_models.csv
+train 360 / validation 80 / test 405 traces
+best epoch 44 of 56
+training/validation filter: peak >= 20 W above idle (4 traces dropped: bnn 0, cnn 3, mlp 0, transformer 1); test set not filtered
+
+TEST ACCURACY: 87.2%
+balanced accuracy (mean recall over classes): 76.1%
+
+class                          precision  recall     f1  test traces
+bnn                                 0.32    0.39   0.35           28
+cnn                                 0.84    0.72   0.78          106
+mlp                                 0.61    0.95   0.75           20
+transformer                         0.99    0.98   0.99          251
+
+saved confusion_matrix.png, training_curves.png, report.txt, test_predictions.csv, history.csv and model.pt in pmd_clf_rise20_equal/
+/home/UR.Rochester.edu/wtan10/Desktop/Alienware_MLP/.venv/lib64/python3.9/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+
+2515 traces x 1800 points, 3 classes in 'model_type':
+  cnn                            710
+  mlp                            130
+  transformer                    1675
+split (random): train 1761, validation 377, test 377
+dropped 5 training/validation traces that rise less than 20 W above idle:
+  cnn                            3
+  mlp                            0
+  transformer                    2
+now: train 1757, validation 376, test 377 (test not filtered)
+equal classes: train 270 (cnn 90, mlp 90, transformer 90), validation 60 (cnn 20, mlp 20, transformer 20), test 377
+
+training on cuda ...
+  epoch   1: train loss 1.018 acc  57.4%  |  val loss 1.056 acc  58.3%  *
+  epoch   2: train loss 0.888 acc  75.6%  |  val loss 0.982 acc  58.3%  *
+  epoch   3: train loss 0.763 acc  77.4%  |  val loss 0.866 acc  66.7%  *
+  epoch   4: train loss 0.669 acc  78.5%  |  val loss 0.768 acc  66.7%  *
+  epoch   5: train loss 0.605 acc  81.9%  |  val loss 0.714 acc  66.7%  *
+  epoch   6: train loss 0.534 acc  83.0%  |  val loss 0.642 acc  68.3%  *
+  epoch   7: train loss 0.511 acc  84.1%  |  val loss 0.764 acc  56.7%
+  epoch   8: train loss 0.459 acc  84.1%  |  val loss 0.806 acc  53.3%
+  epoch   9: train loss 0.423 acc  86.7%  |  val loss 0.760 acc  56.7%
+  epoch  10: train loss 0.462 acc  82.2%  |  val loss 0.578 acc  71.7%  *
+  epoch  11: train loss 0.385 acc  86.3%  |  val loss 0.646 acc  73.3%
+  epoch  12: train loss 0.375 acc  88.5%  |  val loss 0.519 acc  78.3%  *
+  epoch  13: train loss 0.358 acc  88.1%  |  val loss 0.516 acc  80.0%  *
+  epoch  14: train loss 0.351 acc  87.8%  |  val loss 0.752 acc  66.7%
+  epoch  15: train loss 0.315 acc  88.5%  |  val loss 0.340 acc  90.0%  *
+  epoch  16: train loss 0.358 acc  85.9%  |  val loss 0.616 acc  76.7%
+  epoch  17: train loss 0.324 acc  85.6%  |  val loss 0.330 acc  90.0%  *
+  epoch  18: train loss 0.309 acc  88.5%  |  val loss 0.214 acc  91.7%  *
+  epoch  19: train loss 0.309 acc  90.0%  |  val loss 0.209 acc  95.0%  *
+  epoch  20: train loss 0.276 acc  90.7%  |  val loss 0.209 acc  93.3%
+  epoch  21: train loss 0.299 acc  88.1%  |  val loss 0.267 acc  93.3%
+  epoch  22: train loss 0.295 acc  88.9%  |  val loss 0.156 acc  95.0%  *
+  epoch  23: train loss 0.306 acc  88.1%  |  val loss 0.161 acc  95.0%
+  epoch  24: train loss 0.319 acc  87.8%  |  val loss 1.175 acc  50.0%
+  epoch  25: train loss 0.306 acc  88.9%  |  val loss 0.339 acc  85.0%
+  epoch  26: train loss 0.280 acc  90.0%  |  val loss 0.222 acc  90.0%
+  epoch  27: train loss 0.269 acc  90.7%  |  val loss 0.349 acc  90.0%
+  epoch  28: train loss 0.248 acc  89.6%  |  val loss 0.256 acc  93.3%
+  epoch  29: train loss 0.232 acc  92.2%  |  val loss 0.140 acc  95.0%  *
+  epoch  30: train loss 0.245 acc  90.0%  |  val loss 0.153 acc  93.3%
+  epoch  31: train loss 0.218 acc  92.2%  |  val loss 0.240 acc  93.3%
+  epoch  32: train loss 0.237 acc  93.3%  |  val loss 0.193 acc  95.0%
+  epoch  33: train loss 0.247 acc  91.5%  |  val loss 0.205 acc  93.3%
+  epoch  34: train loss 0.246 acc  89.6%  |  val loss 0.605 acc  70.0%
+  epoch  35: train loss 0.261 acc  91.1%  |  val loss 0.248 acc  95.0%
+  epoch  36: train loss 0.220 acc  94.1%  |  val loss 0.179 acc  93.3%
+  epoch  37: train loss 0.218 acc  91.9%  |  val loss 0.166 acc  95.0%
+  epoch  38: train loss 0.239 acc  91.1%  |  val loss 0.189 acc  96.7%
+  epoch  39: train loss 0.221 acc  92.6%  |  val loss 0.151 acc  96.7%
+  epoch  40: train loss 0.216 acc  92.6%  |  val loss 0.155 acc  93.3%
+  epoch  41: train loss 0.193 acc  93.3%  |  val loss 0.158 acc  93.3%
+  stopping: no validation improvement for 12 epochs
+
+label: model_type   split: random   dataset: pmd_no_bnn.csv
+train 270 / validation 60 / test 377 traces
+best epoch 29 of 41
+training/validation filter: peak >= 20 W above idle (5 traces dropped: cnn 3, mlp 0, transformer 2); test set not filtered
+
+TEST ACCURACY: 90.7%
+balanced accuracy (mean recall over classes): 91.7%
+
+class                          precision  recall     f1  test traces
+cnn                                 0.85    0.81   0.83          106
+mlp                                 0.51    1.00   0.68           20
+transformer                         1.00    0.94   0.97          251
+
+saved confusion_matrix.png, training_curves.png, report.txt, test_predictions.csv, history.csv and model.pt in pmd_clf_nobnn_rise20_equal/
