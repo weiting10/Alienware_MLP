@@ -1,0 +1,1242 @@
+nohup: ignoring input
+/home/UR.Rochester.edu/wtan10/Desktop/Alienware_MLP/.venv/lib64/python3.9/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+using window 4 s, idle 0.5 s, grid 2.5 ms from pmd_released_out
+mlp: 26 networks, 130 traces in total; 0 already done; 130 to run.
+estimated time: ~0.3 h
+power sensor: PMD2X on /dev/ttyACM0 (HPWR channel, change points only)
+GPU: NVIDIA GeForce RTX 4090  driver 615.71.09  power limit 450.0 W
+window: 4 s after the pass starts -> 1800 points per trace
+[network 1/26] mlp_L4_W2048: 5 traces
+    in       784 b   256:   4535 pass(es) of    0.221 ms =   1003.53 ms, 317 samples during pass, mean 448.06 W
+    in       784 b  1024:   1332 pass(es) of    0.751 ms =   1001.17 ms, 317 samples during pass, mean 422.86 W
+    in       784 b    16:  14579 pass(es) of    0.069 ms =    956.99 ms, 303 samples during pass, mean 258.57 W
+    in       784 b    64:   9492 pass(es) of    0.105 ms =    977.75 ms, 310 samples during pass, mean 364.1 W
+    in       784 b     1:  21319 pass(es) of    0.047 ms =   1034.55 ms, 327 samples during pass, mean 171.58 W
+    5/130 traces, elapsed 0.6 min, about 15 min left
+[network 2/26] mlp_L1_W128: 5 traces
+    in       784 b  1024:  35138 pass(es) of    0.028 ms =    947.67 ms, 300 samples during pass, mean 221.36 W
+    in       784 b     1:  54193 pass(es) of    0.018 ms =   1002.55 ms, 317 samples during pass, mean 85.5 W
+    in       784 b    16:  56207 pass(es) of    0.018 ms =    998.26 ms, 316 samples during pass, mean 90.33 W
+    in       784 b   256:  50388 pass(es) of    0.020 ms =   1009.83 ms, 318 samples during pass, mean 158.98 W
+    in       784 b    64:  49758 pass(es) of    0.020 ms =   1010.39 ms, 320 samples during pass, mean 117.17 W
+    10/130 traces, elapsed 1.2 min, about 14 min left
+[network 3/26] mlp_L16_W1024: 5 traces
+    in       784 b     1:   5344 pass(es) of    0.187 ms =    999.35 ms, 316 samples during pass, mean 134.25 W
+    in       784 b    64:   5067 pass(es) of    0.197 ms =    970.95 ms, 308 samples during pass, mean 268.99 W
+    in       784 b    16:   5777 pass(es) of    0.173 ms =    988.88 ms, 313 samples during pass, mean 180.7 W
+    in       784 b   256:   2106 pass(es) of    0.475 ms =    977.35 ms, 310 samples during pass, mean 340.68 W
+    in       784 b  1024:   1028 pass(es) of    0.973 ms =   1000.89 ms, 318 samples during pass, mean 403.16 W
+    15/130 traces, elapsed 1.8 min, about 14 min left
+[network 4/26] mlp_L8_W1024: 5 traces
+    in       784 b    64:   9976 pass(es) of    0.100 ms =    958.03 ms, 303 samples during pass, mean 265.99 W
+    in       784 b    16:  11207 pass(es) of    0.089 ms =   1010.67 ms, 320 samples during pass, mean 175.52 W
+    in       784 b   256:   4172 pass(es) of    0.240 ms =    973.47 ms, 309 samples during pass, mean 341.06 W
+    in       784 b  1024:   2073 pass(es) of    0.482 ms =    998.15 ms, 316 samples during pass, mean 405.48 W
+    in       784 b     1:  10346 pass(es) of    0.097 ms =   1009.93 ms, 320 samples during pass, mean 126.83 W
+    20/130 traces, elapsed 2.4 min, about 13 min left
+[network 5/26] mlp_L2_W256: 5 traces
+    in       784 b    64:  33231 pass(es) of    0.030 ms =   1004.29 ms, 317 samples during pass, mean 123.54 W
+    in       784 b  1024:  21008 pass(es) of    0.048 ms =    960.51 ms, 304 samples during pass, mean 276.02 W
+    in       784 b    16:  36057 pass(es) of    0.028 ms =   1010.35 ms, 320 samples during pass, mean 91.55 W
+    in       784 b   256:  31568 pass(es) of    0.032 ms =    958.77 ms, 304 samples during pass, mean 187.23 W
+    in       784 b     1:  37439 pass(es) of    0.027 ms =   1003.12 ms, 318 samples during pass, mean 83.53 W
+    25/130 traces, elapsed 3.0 min, about 12 min left
+[network 6/26] mlp_L2_W128: 5 traces
+    in       784 b    16:  37206 pass(es) of    0.027 ms =    998.08 ms, 317 samples during pass, mean 85.48 W
+    in       784 b  1024:  28509 pass(es) of    0.035 ms =    965.41 ms, 306 samples during pass, mean 215.81 W
+    in       784 b   256:  33080 pass(es) of    0.030 ms =    997.70 ms, 316 samples during pass, mean 139.28 W
+    in       784 b     1:  35621 pass(es) of    0.028 ms =    987.33 ms, 313 samples during pass, mean 82.4 W
+    in       784 b    64:  32948 pass(es) of    0.030 ms =    997.06 ms, 316 samples during pass, mean 117.76 W
+    30/130 traces, elapsed 3.6 min, about 12 min left
+[network 7/26] mlp_L2_W512: 5 traces
+    in       784 b     1:  37479 pass(es) of    0.027 ms =   1004.33 ms, 318 samples during pass, mean 87.85 W
+    in       784 b   256:  31445 pass(es) of    0.032 ms =    975.16 ms, 309 samples during pass, mean 287.08 W
+    in       784 b    64:  32835 pass(es) of    0.030 ms =   1006.45 ms, 318 samples during pass, mean 162.7 W
+    in       784 b  1024:  13704 pass(es) of    0.073 ms =    980.80 ms, 311 samples during pass, mean 383.82 W
+    in       784 b    16:  34305 pass(es) of    0.029 ms =   1004.19 ms, 318 samples during pass, mean 108.06 W
+    35/130 traces, elapsed 4.2 min, about 11 min left
+[network 8/26] mlp_L4_W128: 5 traces
+    in       784 b   256:  19838 pass(es) of    0.050 ms =   1002.84 ms, 318 samples during pass, mean 124.85 W
+    in       784 b    64:  19898 pass(es) of    0.050 ms =   1005.16 ms, 319 samples during pass, mean 123.59 W
+    in       784 b    16:  22577 pass(es) of    0.044 ms =   1021.05 ms, 324 samples during pass, mean 84.42 W
+    in       784 b  1024:  19363 pass(es) of    0.052 ms =    948.97 ms, 301 samples during pass, mean 198.73 W
+    in       784 b     1:  22135 pass(es) of    0.045 ms =   1002.20 ms, 318 samples during pass, mean 81.87 W
+    40/130 traces, elapsed 4.8 min, about 11 min left
+[network 9/26] mlp_L16_W512: 5 traces
+    in       784 b  1024:   2176 pass(es) of    0.460 ms =    972.78 ms, 308 samples during pass, mean 364.56 W
+    in       784 b    16:   5984 pass(es) of    0.167 ms =   1033.19 ms, 327 samples during pass, mean 111.33 W
+    in       784 b   256:   5390 pass(es) of    0.186 ms =   1026.86 ms, 325 samples during pass, mean 274.57 W
+    in       784 b    64:   6052 pass(es) of    0.165 ms =   1044.95 ms, 331 samples during pass, mean 174.69 W
+    in       784 b     1:   6683 pass(es) of    0.150 ms =   1027.86 ms, 326 samples during pass, mean 93.56 W
+    45/130 traces, elapsed 5.4 min, about 10 min left
+[network 10/26] mlp_L16_W128: 5 traces
+    in       784 b    16:   6563 pass(es) of    0.152 ms =    980.76 ms, 311 samples during pass, mean 83.36 W
+    in       784 b  1024:   6467 pass(es) of    0.155 ms =    997.28 ms, 316 samples during pass, mean 170.88 W
+    in       784 b   256:   5848 pass(es) of    0.171 ms =   1008.93 ms, 320 samples during pass, mean 110.67 W
+    in       784 b    64:   5815 pass(es) of    0.172 ms =    989.20 ms, 314 samples during pass, mean 122.56 W
+    in       784 b     1:   6538 pass(es) of    0.153 ms =   1005.76 ms, 319 samples during pass, mean 79.63 W
+    50/130 traces, elapsed 5.9 min, about 10 min left
+[network 11/26] mlp_L1_W2048: 5 traces
+    in       784 b   256:  28511 pass(es) of    0.035 ms =    973.57 ms, 308 samples during pass, mean 435.28 W
+    in       784 b     1:  50487 pass(es) of    0.020 ms =   1004.87 ms, 318 samples during pass, mean 119.34 W
+    in       784 b    16:  47739 pass(es) of    0.021 ms =    996.23 ms, 316 samples during pass, mean 163.82 W
+    in       784 b    64:  43001 pass(es) of    0.023 ms =    974.05 ms, 309 samples during pass, mean 255.05 W
+    in       784 b  1024:  10231 pass(es) of    0.098 ms =   1001.55 ms, 318 samples during pass, mean 435.39 W
+    55/130 traces, elapsed 6.5 min, about 9 min left
+[network 12/26] mlp_L1_W512: 5 traces
+    in       784 b    64:  50464 pass(es) of    0.020 ms =   1016.55 ms, 322 samples during pass, mean 157.64 W
+    in       784 b     1:  56797 pass(es) of    0.018 ms =   1005.86 ms, 318 samples during pass, mean 85.54 W
+    in       784 b    16:  53766 pass(es) of    0.019 ms =   1012.24 ms, 321 samples during pass, mean 106.13 W
+    in       784 b   256:  49657 pass(es) of    0.020 ms =   1019.83 ms, 323 samples during pass, mean 273.18 W
+    in       784 b  1024:  22292 pass(es) of    0.045 ms =    989.65 ms, 314 samples during pass, mean 387.35 W
+    60/130 traces, elapsed 7.1 min, about 8 min left
+[network 13/26] mlp_L16_W256: 5 traces
+    in       784 b   256:   5808 pass(es) of    0.172 ms =   1013.35 ms, 321 samples during pass, mean 164.3 W
+    in       784 b  1024:   3596 pass(es) of    0.278 ms =    953.27 ms, 302 samples during pass, mean 223.57 W
+    in       784 b     1:   6546 pass(es) of    0.153 ms =   1016.30 ms, 321 samples during pass, mean 82.34 W
+    in       784 b    16:   6497 pass(es) of    0.154 ms =    988.25 ms, 313 samples during pass, mean 94.06 W
+    in       784 b    64:   5868 pass(es) of    0.170 ms =   1007.00 ms, 319 samples during pass, mean 104.95 W
+    65/130 traces, elapsed 7.7 min, about 8 min left
+[network 14/26] mlp_L1_W1024: 5 traces
+    in       784 b   256:  32654 pass(es) of    0.031 ms =    988.82 ms, 313 samples during pass, mean 305.59 W
+    in       784 b  1024:  17695 pass(es) of    0.057 ms =    985.06 ms, 312 samples during pass, mean 442.42 W
+    in       784 b    16:  52728 pass(es) of    0.019 ms =   1003.53 ms, 318 samples during pass, mean 125.19 W
+    in       784 b    64:  50521 pass(es) of    0.020 ms =   1024.36 ms, 325 samples during pass, mean 201.78 W
+    in       784 b     1:  50739 pass(es) of    0.020 ms =   1004.19 ms, 318 samples during pass, mean 101.31 W
+    70/130 traces, elapsed 8.3 min, about 7 min left
+[network 15/26] mlp_L8_W512: 5 traces
+    in       784 b   256:   9510 pass(es) of    0.105 ms =    948.35 ms, 301 samples during pass, mean 277.58 W
+    in       784 b    64:  10945 pass(es) of    0.091 ms =   1008.42 ms, 320 samples during pass, mean 173.85 W
+    in       784 b  1024:   4137 pass(es) of    0.242 ms =    967.74 ms, 307 samples during pass, mean 371.27 W
+    in       784 b    16:  11155 pass(es) of    0.090 ms =   1005.85 ms, 319 samples during pass, mean 110.66 W
+    in       784 b     1:  12412 pass(es) of    0.081 ms =   1007.32 ms, 319 samples during pass, mean 90.76 W
+    75/130 traces, elapsed 8.9 min, about 7 min left
+[network 16/26] mlp_L4_W256: 5 traces
+    in       784 b  1024:  12529 pass(es) of    0.080 ms =    971.87 ms, 308 samples during pass, mean 254.98 W
+    in       784 b    16:  21689 pass(es) of    0.046 ms =   1003.62 ms, 318 samples during pass, mean 93.03 W
+    in       784 b    64:  19758 pass(es) of    0.051 ms =   1007.66 ms, 319 samples during pass, mean 112.45 W
+    in       784 b   256:  19617 pass(es) of    0.051 ms =   1001.55 ms, 317 samples during pass, mean 178.56 W
+    in       784 b     1:  22277 pass(es) of    0.045 ms =   1010.60 ms, 320 samples during pass, mean 81.9 W
+    80/130 traces, elapsed 9.5 min, about 6 min left
+[network 17/26] mlp_L8_W2048: 5 traces
+    in       784 b    64:   3562 pass(es) of    0.281 ms =    986.16 ms, 313 samples during pass, mean 358.85 W
+    in       784 b   256:   1950 pass(es) of    0.513 ms =   1001.21 ms, 317 samples during pass, mean 448.76 W
+    in       784 b     1:   5847 pass(es) of    0.171 ms =   1004.53 ms, 318 samples during pass, mean 227.29 W
+    in       784 b    16:   4817 pass(es) of    0.208 ms =    989.05 ms, 313 samples during pass, mean 283.23 W
+    in       784 b  1024:    615 pass(es) of    1.626 ms =    998.47 ms, 316 samples during pass, mean 419.51 W
+    85/130 traces, elapsed 10.1 min, about 5 min left
+[network 18/26] mlp_L2_W2048: 5 traces
+    in       784 b     1:  34970 pass(es) of    0.029 ms =    962.19 ms, 305 samples during pass, mean 155.48 W
+    in       784 b   256:  10260 pass(es) of    0.097 ms =    990.16 ms, 314 samples during pass, mean 449.32 W
+    in       784 b    16:  26682 pass(es) of    0.037 ms =    957.54 ms, 303 samples during pass, mean 222.15 W
+    in       784 b    64:  19890 pass(es) of    0.050 ms =    976.77 ms, 309 samples during pass, mean 334.65 W
+    in       784 b  1024:   3159 pass(es) of    0.317 ms =    992.92 ms, 314 samples during pass, mean 414.22 W
+    90/130 traces, elapsed 10.7 min, about 5 min left
+[network 19/26] weiting_mlp_784-250-100-10: 5 traces
+    in       784 b  1024:  20458 pass(es) of    0.049 ms =    968.11 ms, 307 samples during pass, mean 253.3 W
+    in       784 b   256:  33020 pass(es) of    0.030 ms =   1014.49 ms, 322 samples during pass, mean 168.22 W
+    in       784 b    16:  35829 pass(es) of    0.028 ms =   1009.36 ms, 320 samples during pass, mean 91.71 W
+    in       784 b     1:  37365 pass(es) of    0.027 ms =   1008.30 ms, 319 samples during pass, mean 83.52 W
+    in       784 b    64:  32843 pass(es) of    0.030 ms =   1017.87 ms, 323 samples during pass, mean 124.83 W
+    95/130 traces, elapsed 11.3 min, about 4 min left
+[network 20/26] mlp_L8_W128: 5 traces
+    in       784 b    16:  12633 pass(es) of    0.079 ms =   1014.27 ms, 322 samples during pass, mean 83.38 W
+    in       784 b  1024:  12097 pass(es) of    0.083 ms =   1009.36 ms, 320 samples during pass, mean 183.51 W
+    in       784 b     1:  12294 pass(es) of    0.081 ms =   1007.22 ms, 319 samples during pass, mean 81.84 W
+    in       784 b    64:  11000 pass(es) of    0.091 ms =   1005.17 ms, 318 samples during pass, mean 125.04 W
+    in       784 b   256:  10933 pass(es) of    0.091 ms =   1003.10 ms, 317 samples during pass, mean 117.29 W
+    100/130 traces, elapsed 11.9 min, about 4 min left
+[network 21/26] mlp_L8_W256: 5 traces
+    in       784 b    16:  12305 pass(es) of    0.081 ms =   1018.48 ms, 322 samples during pass, mean 92.95 W
+    in       784 b   256:  10959 pass(es) of    0.091 ms =   1002.17 ms, 317 samples during pass, mean 165.98 W
+    in       784 b  1024:   7091 pass(es) of    0.141 ms =    979.49 ms, 310 samples during pass, mean 242.28 W
+    in       784 b    64:  10995 pass(es) of    0.091 ms =    970.76 ms, 308 samples during pass, mean 109.74 W
+    in       784 b     1:  12428 pass(es) of    0.080 ms =   1005.61 ms, 319 samples during pass, mean 83.39 W
+    105/130 traces, elapsed 12.5 min, about 3 min left
+[network 22/26] mlp_L2_W1024: 5 traces
+    in       784 b     1:  32584 pass(es) of    0.031 ms =   1008.29 ms, 319 samples during pass, mean 113.21 W
+    in       784 b  1024:   8449 pass(es) of    0.118 ms =    993.40 ms, 315 samples during pass, mean 432.28 W
+    in       784 b   256:  15763 pass(es) of    0.063 ms =    954.80 ms, 302 samples during pass, mean 316.91 W
+    in       784 b    16:  34079 pass(es) of    0.029 ms =   1010.31 ms, 320 samples during pass, mean 150.73 W
+    in       784 b    64:  32782 pass(es) of    0.031 ms =   1002.56 ms, 317 samples during pass, mean 231.65 W
+    110/130 traces, elapsed 13.1 min, about 2 min left
+[network 23/26] mlp_L1_W256: 5 traces
+    in       784 b    16:  52895 pass(es) of    0.019 ms =   1003.00 ms, 318 samples during pass, mean 91.74 W
+    in       784 b    64:  49946 pass(es) of    0.020 ms =   1009.05 ms, 320 samples during pass, mean 133.71 W
+    in       784 b   256:  50216 pass(es) of    0.020 ms =   1018.74 ms, 322 samples during pass, mean 199.02 W
+    in       784 b  1024:  33377 pass(es) of    0.030 ms =    998.45 ms, 317 samples during pass, mean 313.85 W
+    in       784 b     1:  58284 pass(es) of    0.017 ms =   1039.65 ms, 330 samples during pass, mean 77.23 W
+    115/130 traces, elapsed 13.7 min, about 2 min left
+[network 24/26] mlp_L4_W1024: 5 traces
+    in       784 b    16:  20337 pass(es) of    0.049 ms =   1006.95 ms, 319 samples during pass, mean 166.3 W
+    in       784 b    64:  19617 pass(es) of    0.051 ms =   1010.23 ms, 320 samples during pass, mean 264.35 W
+    in       784 b   256:   8232 pass(es) of    0.121 ms =    969.87 ms, 307 samples during pass, mean 338.8 W
+    in       784 b  1024:   4235 pass(es) of    0.236 ms =   1002.01 ms, 317 samples during pass, mean 417.2 W
+    in       784 b     1:  18788 pass(es) of    0.053 ms =    997.09 ms, 316 samples during pass, mean 120.64 W
+    120/130 traces, elapsed 14.3 min, about 1 min left
+[network 25/26] mlp_L16_W2048: 5 traces
+    in       784 b    64:   1711 pass(es) of    0.584 ms =    975.26 ms, 308 samples during pass, mean 350.42 W
+    in       784 b   256:    958 pass(es) of    1.044 ms =   1004.20 ms, 318 samples during pass, mean 455.45 W
+    in       784 b  1024:    296 pass(es) of    3.379 ms =    996.26 ms, 315 samples during pass, mean 405.86 W
+    in       784 b     1:   2898 pass(es) of    0.345 ms =    994.30 ms, 313 samples during pass, mean 229.22 W
+    in       784 b    16:   2481 pass(es) of    0.403 ms =   1008.73 ms, 320 samples during pass, mean 287.31 W
+    125/130 traces, elapsed 14.9 min, about 1 min left
+[network 26/26] mlp_L4_W512: 5 traces
+    in       784 b    16:  21052 pass(es) of    0.048 ms =   1036.27 ms, 328 samples during pass, mean 113.18 W
+    in       784 b  1024:   7741 pass(es) of    0.129 ms =    974.82 ms, 309 samples during pass, mean 378.03 W
+    in       784 b   256:  17566 pass(es) of    0.057 ms =    957.43 ms, 303 samples during pass, mean 277.88 W
+    in       784 b     1:  22255 pass(es) of    0.045 ms =    992.55 ms, 314 samples during pass, mean 90.64 W
+    in       784 b    64:  19500 pass(es) of    0.051 ms =   1006.48 ms, 319 samples during pass, mean 171.0 W
+    130/130 traces, elapsed 15.5 min, about 0 min left
+
+done: 130 new traces this session; manifest: pmd_mlp_repeat_out/manifest.csv
+/home/UR.Rochester.edu/wtan10/Desktop/Alienware_MLP/.venv/lib64/python3.9/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+using window 4 s, idle 0.5 s, grid 2.5 ms from pmd_released_out
+bnn: 37 networks, 185 traces in total; 0 already done; 185 to run.
+estimated time: ~0.4 h
+power sensor: PMD2X on /dev/ttyACM0 (HPWR channel, change points only)
+GPU: NVIDIA GeForce RTX 4090  driver 615.71.09  power limit 450.0 W
+window: 4 s after the pass starts -> 1800 points per trace
+[network 1/37] bnn_mlp_L1_W128: 5 traces
+    in       784 b    16:  10665 pass(es) of    0.094 ms =   1016.80 ms, 322 samples during pass, mean 84.09 W
+    in       784 b  1024:  10297 pass(es) of    0.097 ms =   1022.70 ms, 324 samples during pass, mean 118.67 W
+    in       784 b     1:  10646 pass(es) of    0.094 ms =   1034.95 ms, 328 samples during pass, mean 81.06 W
+    in       784 b    64:  10068 pass(es) of    0.099 ms =    970.90 ms, 308 samples during pass, mean 91.16 W
+    in       784 b   256:  10051 pass(es) of    0.099 ms =   1027.91 ms, 324 samples during pass, mean 99.17 W
+    5/185 traces, elapsed 0.6 min, about 22 min left
+[network 2/37] bnn_mlp_L8_W2048: 5 traces
+    in       784 b    16:   1079 pass(es) of    0.926 ms =    971.53 ms, 307 samples during pass, mean 205.31 W
+    in       784 b  1024:    399 pass(es) of    2.509 ms =   1004.45 ms, 318 samples during pass, mean 363.0 W
+    in       784 b    64:   1023 pass(es) of    0.978 ms =    979.44 ms, 311 samples during pass, mean 226.81 W
+    in       784 b   256:    770 pass(es) of    1.299 ms =    965.88 ms, 306 samples during pass, mean 272.07 W
+    in       784 b     1:   1197 pass(es) of    0.835 ms =    989.87 ms, 313 samples during pass, mean 203.23 W
+    10/185 traces, elapsed 1.2 min, about 21 min left
+[network 3/37] bnn_mlp_L4_W2048: 5 traces
+    in       784 b    64:   2104 pass(es) of    0.475 ms =    981.51 ms, 311 samples during pass, mean 222.47 W
+    in       784 b     1:   2391 pass(es) of    0.418 ms =    970.07 ms, 307 samples during pass, mean 191.94 W
+    in       784 b    16:   2262 pass(es) of    0.442 ms =    994.43 ms, 315 samples during pass, mean 201.79 W
+    in       784 b   256:   1613 pass(es) of    0.620 ms =    971.86 ms, 308 samples during pass, mean 270.23 W
+    in       784 b  1024:    844 pass(es) of    1.184 ms =   1001.55 ms, 317 samples during pass, mean 360.23 W
+    15/185 traces, elapsed 1.8 min, about 20 min left
+[network 4/37] bnn_mlp_L16_W256: 5 traces
+    in       784 b    16:   1061 pass(es) of    0.942 ms =   1013.42 ms, 321 samples during pass, mean 86.49 W
+    in       784 b  1024:   1057 pass(es) of    0.946 ms =   1010.26 ms, 320 samples during pass, mean 121.45 W
+    in       784 b   256:   1039 pass(es) of    0.963 ms =   1013.02 ms, 321 samples during pass, mean 94.38 W
+    in       784 b     1:   1051 pass(es) of    0.951 ms =    995.19 ms, 315 samples during pass, mean 84.17 W
+    in       784 b    64:   1029 pass(es) of    0.972 ms =   1007.90 ms, 319 samples during pass, mean 86.5 W
+    20/185 traces, elapsed 2.4 min, about 20 min left
+[network 5/37] bnn_mlp_L16_W512: 5 traces
+    in       784 b     1:   1060 pass(es) of    0.943 ms =   1006.95 ms, 318 samples during pass, mean 88.24 W
+    in       784 b   256:   1020 pass(es) of    0.980 ms =   1000.51 ms, 317 samples during pass, mean 121.0 W
+    in       784 b    64:   1018 pass(es) of    0.983 ms =   1005.88 ms, 319 samples during pass, mean 100.51 W
+    in       784 b  1024:    965 pass(es) of    1.036 ms =    979.41 ms, 310 samples during pass, mean 202.85 W
+    in       784 b    16:   1032 pass(es) of    0.969 ms =   1011.16 ms, 321 samples during pass, mean 93.58 W
+    25/185 traces, elapsed 3.0 min, about 19 min left
+[network 6/37] bnn_mlp_L8_W512: 5 traces
+    in       784 b   256:   1869 pass(es) of    0.535 ms =    968.01 ms, 306 samples during pass, mean 117.5 W
+    in       784 b    64:   1959 pass(es) of    0.510 ms =   1006.28 ms, 319 samples during pass, mean 101.65 W
+    in       784 b    16:   1984 pass(es) of    0.504 ms =   1012.91 ms, 321 samples during pass, mean 92.75 W
+    in       784 b  1024:   1886 pass(es) of    0.530 ms =    984.63 ms, 312 samples during pass, mean 206.15 W
+    in       784 b     1:   2008 pass(es) of    0.498 ms =   1013.69 ms, 321 samples during pass, mean 89.71 W
+    30/185 traces, elapsed 3.6 min, about 18 min left
+[network 7/37] bnn_vggnet7_w2: 5 traces
+    in   3x32x32 b  1024:     10 pass(es) of  104.291 ms =   1027.23 ms, 326 samples during pass, mean 248.26 W
+    in   3x32x32 b    16:    472 pass(es) of    2.120 ms =    972.71 ms, 308 samples during pass, mean 243.46 W
+    in   3x32x32 b   256:     38 pass(es) of   26.499 ms =    982.88 ms, 312 samples during pass, mean 241.82 W
+    in   3x32x32 b    64:    161 pass(es) of    6.225 ms =    997.64 ms, 316 samples during pass, mean 243.36 W
+    in   3x32x32 b     1:    994 pass(es) of    1.006 ms =    988.87 ms, 313 samples during pass, mean 234.73 W
+    35/185 traces, elapsed 4.2 min, about 18 min left
+[network 8/37] bnn_vggnet7_w0.25: 5 traces
+    in   3x32x32 b    16:   1709 pass(es) of    0.585 ms =   1006.99 ms, 319 samples during pass, mean 110.4 W
+    in   3x32x32 b  1024:    152 pass(es) of    6.564 ms =    979.37 ms, 310 samples during pass, mean 269.99 W
+    in   3x32x32 b   256:    839 pass(es) of    1.192 ms =    992.94 ms, 314 samples during pass, mean 270.28 W
+    in   3x32x32 b    64:   1730 pass(es) of    0.578 ms =   1000.77 ms, 317 samples during pass, mean 170.87 W
+    in   3x32x32 b     1:   1714 pass(es) of    0.583 ms =   1012.64 ms, 321 samples during pass, mean 91.98 W
+    40/185 traces, elapsed 4.8 min, about 17 min left
+[network 9/37] bnn_mlp_L2_W512: 5 traces
+    in       784 b   256:   6369 pass(es) of    0.157 ms =   1007.83 ms, 319 samples during pass, mean 125.48 W
+    in       784 b     1:   6579 pass(es) of    0.152 ms =   1019.96 ms, 323 samples during pass, mean 90.32 W
+    in       784 b    16:   6424 pass(es) of    0.156 ms =   1009.77 ms, 320 samples during pass, mean 92.84 W
+    in       784 b    64:   6381 pass(es) of    0.157 ms =   1002.22 ms, 318 samples during pass, mean 101.21 W
+    in       784 b  1024:   6257 pass(es) of    0.160 ms =    992.53 ms, 314 samples during pass, mean 214.9 W
+    45/185 traces, elapsed 5.4 min, about 17 min left
+[network 10/37] bnn_mlp_L2_W128: 5 traces
+    in       784 b    64:   6411 pass(es) of    0.156 ms =   1016.31 ms, 322 samples during pass, mean 88.55 W
+    in       784 b     1:   6572 pass(es) of    0.152 ms =   1008.76 ms, 320 samples during pass, mean 80.49 W
+    in       784 b    16:   6178 pass(es) of    0.162 ms =    951.41 ms, 301 samples during pass, mean 84.19 W
+    in       784 b   256:   6505 pass(es) of    0.154 ms =   1004.34 ms, 318 samples during pass, mean 94.01 W
+    in       784 b  1024:   6460 pass(es) of    0.155 ms =    987.07 ms, 312 samples during pass, mean 109.36 W
+    50/185 traces, elapsed 6.0 min, about 16 min left
+[network 11/37] bnn_mlp_L4_W128: 5 traces
+    in       784 b   256:   3772 pass(es) of    0.265 ms =   1017.57 ms, 322 samples during pass, mean 90.9 W
+    in       784 b  1024:   3791 pass(es) of    0.264 ms =   1023.12 ms, 324 samples during pass, mean 103.61 W
+    in       784 b     1:   3764 pass(es) of    0.266 ms =   1000.51 ms, 317 samples during pass, mean 80.55 W
+    in       784 b    16:   3803 pass(es) of    0.263 ms =   1025.75 ms, 325 samples during pass, mean 80.54 W
+    in       784 b    64:   3697 pass(es) of    0.270 ms =   1003.19 ms, 318 samples during pass, mean 88.58 W
+    55/185 traces, elapsed 6.5 min, about 15 min left
+[network 12/37] bnn_mlp_L4_W1024: 5 traces
+    in       784 b   256:   3483 pass(es) of    0.287 ms =    963.53 ms, 305 samples during pass, mean 195.77 W
+    in       784 b  1024:   2202 pass(es) of    0.454 ms =    991.32 ms, 314 samples during pass, mean 282.41 W
+    in       784 b    16:   3593 pass(es) of    0.278 ms =    971.52 ms, 308 samples during pass, mean 122.52 W
+    in       784 b    64:   3750 pass(es) of    0.267 ms =   1018.36 ms, 322 samples during pass, mean 138.41 W
+    in       784 b     1:   3857 pass(es) of    0.259 ms =   1029.35 ms, 326 samples during pass, mean 114.5 W
+    60/185 traces, elapsed 7.1 min, about 15 min left
+[network 13/37] bnn_vggnet7_trained: 5 traces
+    in   3x32x32 b   256:    108 pass(es) of    9.280 ms =    990.17 ms, 313 samples during pass, mean 245.95 W
+    in   3x32x32 b    64:    487 pass(es) of    2.052 ms =    959.08 ms, 304 samples during pass, mean 233.68 W
+    in   3x32x32 b  1024:     26 pass(es) of   39.104 ms =   1024.03 ms, 325 samples during pass, mean 250.1 W
+    in   3x32x32 b    16:   1015 pass(es) of    0.985 ms =    950.81 ms, 302 samples during pass, mean 184.46 W
+    in   3x32x32 b     1:   1716 pass(es) of    0.583 ms =    985.37 ms, 313 samples during pass, mean 144.92 W
+    65/185 traces, elapsed 7.7 min, about 14 min left
+[network 14/37] bnn_mlp_L1_W256: 5 traces
+    in       784 b  1024:  10452 pass(es) of    0.096 ms =   1011.61 ms, 320 samples during pass, mean 156.24 W
+    in       784 b    16:  10344 pass(es) of    0.097 ms =    990.06 ms, 314 samples during pass, mean 87.62 W
+    in       784 b    64:  10263 pass(es) of    0.097 ms =   1017.82 ms, 323 samples during pass, mean 93.92 W
+    in       784 b   256:  10234 pass(es) of    0.098 ms =   1010.97 ms, 320 samples during pass, mean 105.07 W
+    in       784 b     1:  10435 pass(es) of    0.096 ms =   1005.84 ms, 319 samples during pass, mean 86.04 W
+    70/185 traces, elapsed 8.3 min, about 14 min left
+[network 15/37] bnn_lenet5_w4: 5 traces
+    in   1x28x28 b    64:   2000 pass(es) of    0.500 ms =    965.73 ms, 306 samples during pass, mean 219.23 W
+    in   1x28x28 b   256:    684 pass(es) of    1.463 ms =   1009.27 ms, 319 samples during pass, mean 254.48 W
+    in   1x28x28 b     1:   4380 pass(es) of    0.228 ms =    993.64 ms, 315 samples during pass, mean 132.8 W
+    in   1x28x28 b    16:   3306 pass(es) of    0.303 ms =    964.66 ms, 306 samples during pass, mean 163.04 W
+    in   1x28x28 b  1024:    159 pass(es) of    6.273 ms =    993.20 ms, 314 samples during pass, mean 265.57 W
+    75/185 traces, elapsed 8.9 min, about 13 min left
+[network 16/37] bnn_mlp_L16_W1024: 5 traces
+    in       784 b     1:   1102 pass(es) of    0.908 ms =   1037.46 ms, 328 samples during pass, mean 136.62 W
+    in       784 b   256:    873 pass(es) of    1.145 ms =    963.51 ms, 305 samples during pass, mean 204.53 W
+    in       784 b    16:   1045 pass(es) of    0.957 ms =   1003.46 ms, 318 samples during pass, mean 148.1 W
+    in       784 b    64:    976 pass(es) of    1.024 ms =    948.73 ms, 301 samples during pass, mean 161.73 W
+    in       784 b  1024:    525 pass(es) of    1.905 ms =    959.35 ms, 303 samples during pass, mean 283.17 W
+    80/185 traces, elapsed 9.5 min, about 12 min left
+[network 17/37] bnn_mlp_L2_W1024: 5 traces
+    in       784 b  1024:   4319 pass(es) of    0.232 ms =    993.38 ms, 314 samples during pass, mean 282.73 W
+    in       784 b   256:   6557 pass(es) of    0.153 ms =   1007.46 ms, 319 samples during pass, mean 189.06 W
+    in       784 b    16:   6558 pass(es) of    0.152 ms =   1012.92 ms, 320 samples during pass, mean 114.31 W
+    in       784 b     1:   6575 pass(es) of    0.152 ms =   1010.41 ms, 320 samples during pass, mean 108.67 W
+    in       784 b    64:   6486 pass(es) of    0.154 ms =   1001.76 ms, 318 samples during pass, mean 132.41 W
+    85/185 traces, elapsed 10.1 min, about 12 min left
+[network 18/37] bnn_mlp_L1_W1024: 5 traces
+    in       784 b    16:  10421 pass(es) of    0.096 ms =   1008.57 ms, 320 samples during pass, mean 104.41 W
+    in       784 b  1024:   8305 pass(es) of    0.120 ms =    992.03 ms, 314 samples during pass, mean 280.39 W
+    in       784 b     1:  10388 pass(es) of    0.096 ms =   1019.06 ms, 323 samples during pass, mean 99.36 W
+    in       784 b    64:  10301 pass(es) of    0.097 ms =   1006.34 ms, 319 samples during pass, mean 122.01 W
+    in       784 b   256:  10465 pass(es) of    0.096 ms =   1015.77 ms, 321 samples during pass, mean 164.36 W
+    90/185 traces, elapsed 10.7 min, about 11 min left
+[network 19/37] bnn_mlp_L16_W128: 5 traces
+    in       784 b    16:   1074 pass(es) of    0.931 ms =   1003.28 ms, 318 samples during pass, mean 82.61 W
+    in       784 b   256:   1075 pass(es) of    0.930 ms =   1011.69 ms, 320 samples during pass, mean 85.13 W
+    in       784 b  1024:   1070 pass(es) of    0.935 ms =   1014.88 ms, 322 samples during pass, mean 98.03 W
+    in       784 b    64:   1033 pass(es) of    0.968 ms =   1000.96 ms, 316 samples during pass, mean 87.61 W
+    in       784 b     1:   1060 pass(es) of    0.943 ms =   1002.44 ms, 318 samples during pass, mean 79.29 W
+    95/185 traces, elapsed 11.3 min, about 11 min left
+[network 20/37] bnn_lenet5_w3: 5 traces
+    in   1x28x28 b     1:   4360 pass(es) of    0.229 ms =   1014.17 ms, 322 samples during pass, mean 116.85 W
+    in   1x28x28 b  1024:    239 pass(es) of    4.190 ms =    978.49 ms, 310 samples during pass, mean 279.14 W
+    in   1x28x28 b   256:   1129 pass(es) of    0.886 ms =    985.52 ms, 312 samples during pass, mean 281.69 W
+    in   1x28x28 b    16:   3969 pass(es) of    0.252 ms =    962.10 ms, 305 samples during pass, mean 172.93 W
+    in   1x28x28 b    64:   2874 pass(es) of    0.348 ms =   1007.72 ms, 319 samples during pass, mean 202.23 W
+    100/185 traces, elapsed 11.9 min, about 10 min left
+[network 21/37] bnn_mlp_L1_W2048: 5 traces
+    in       784 b    16:  10864 pass(es) of    0.092 ms =   1048.20 ms, 332 samples during pass, mean 132.36 W
+    in       784 b    64:  10336 pass(es) of    0.097 ms =    999.97 ms, 316 samples during pass, mean 161.68 W
+    in       784 b   256:   8477 pass(es) of    0.118 ms =    952.98 ms, 301 samples during pass, mean 208.07 W
+    in       784 b  1024:   5515 pass(es) of    0.181 ms =    985.89 ms, 312 samples during pass, mean 332.71 W
+    in       784 b     1:  10453 pass(es) of    0.096 ms =   1007.95 ms, 318 samples during pass, mean 120.31 W
+    105/185 traces, elapsed 12.5 min, about 10 min left
+[network 22/37] bnn_vggnet7_w1.5: 5 traces
+    in   3x32x32 b    16:    642 pass(es) of    1.557 ms =    978.19 ms, 309 samples during pass, mean 212.51 W
+    in   3x32x32 b    64:    253 pass(es) of    3.960 ms =    958.29 ms, 304 samples during pass, mean 247.09 W
+    in   3x32x32 b   256:     58 pass(es) of   17.230 ms =    994.00 ms, 315 samples during pass, mean 248.27 W
+    in   3x32x32 b  1024:     14 pass(es) of   71.816 ms =    989.87 ms, 314 samples during pass, mean 244.54 W
+    in   3x32x32 b     1:   1296 pass(es) of    0.772 ms =    961.79 ms, 305 samples during pass, mean 191.02 W
+    110/185 traces, elapsed 13.1 min, about 9 min left
+[network 23/37] bnn_mlp_L2_W256: 5 traces
+    in       784 b    64:   6354 pass(es) of    0.157 ms =   1007.73 ms, 319 samples during pass, mean 90.16 W
+    in       784 b   256:   6434 pass(es) of    0.155 ms =   1006.07 ms, 319 samples during pass, mean 104.21 W
+    in       784 b  1024:   6480 pass(es) of    0.154 ms =    996.91 ms, 316 samples during pass, mean 141.38 W
+    in       784 b     1:   6545 pass(es) of    0.153 ms =   1007.70 ms, 320 samples during pass, mean 83.35 W
+    in       784 b    16:   6600 pass(es) of    0.152 ms =   1013.80 ms, 321 samples during pass, mean 87.64 W
+    115/185 traces, elapsed 13.7 min, about 8 min left
+[network 24/37] bnn_mlp_L8_W1024: 5 traces
+    in       784 b    16:   2025 pass(es) of    0.494 ms =   1036.58 ms, 328 samples during pass, mean 130.64 W
+    in       784 b  1024:   1098 pass(es) of    0.911 ms =    995.86 ms, 316 samples during pass, mean 294.11 W
+    in       784 b   256:   1791 pass(es) of    0.558 ms =    979.94 ms, 311 samples during pass, mean 207.48 W
+    in       784 b     1:   2061 pass(es) of    0.485 ms =    994.76 ms, 316 samples during pass, mean 125.38 W
+    in       784 b    64:   2015 pass(es) of    0.496 ms =   1002.56 ms, 318 samples during pass, mean 149.35 W
+    120/185 traces, elapsed 14.3 min, about 8 min left
+[network 25/37] bnn_mlp_L4_W256: 5 traces
+    in       784 b   256:   3705 pass(es) of    0.270 ms =    998.65 ms, 316 samples during pass, mean 98.5 W
+    in       784 b     1:   3815 pass(es) of    0.262 ms =   1012.24 ms, 321 samples during pass, mean 81.73 W
+    in       784 b    64:   3727 pass(es) of    0.268 ms =   1013.78 ms, 321 samples during pass, mean 89.43 W
+    in       784 b  1024:   3791 pass(es) of    0.264 ms =   1013.93 ms, 321 samples during pass, mean 129.55 W
+    in       784 b    16:   3779 pass(es) of    0.265 ms =   1015.61 ms, 322 samples during pass, mean 86.72 W
+    125/185 traces, elapsed 14.9 min, about 7 min left
+[network 26/37] bnn_mlp_L8_W128: 5 traces
+    in       784 b  1024:   2039 pass(es) of    0.490 ms =   1012.39 ms, 320 samples during pass, mean 98.76 W
+    in       784 b     1:   2052 pass(es) of    0.487 ms =   1008.57 ms, 319 samples during pass, mean 79.37 W
+    in       784 b    64:   2014 pass(es) of    0.497 ms =   1017.81 ms, 322 samples during pass, mean 88.25 W
+    in       784 b    16:   2064 pass(es) of    0.484 ms =   1017.80 ms, 322 samples during pass, mean 81.01 W
+    in       784 b   256:   2046 pass(es) of    0.489 ms =   1020.02 ms, 323 samples during pass, mean 87.2 W
+    130/185 traces, elapsed 15.5 min, about 7 min left
+[network 27/37] bnn_mlp_L2_W2048: 5 traces
+    in       784 b    16:   5327 pass(es) of    0.188 ms =    971.72 ms, 308 samples during pass, mean 182.54 W
+    in       784 b  1024:   1907 pass(es) of    0.524 ms =    979.36 ms, 311 samples during pass, mean 346.71 W
+    in       784 b    64:   5037 pass(es) of    0.199 ms =    988.17 ms, 313 samples during pass, mean 210.68 W
+    in       784 b   256:   3761 pass(es) of    0.266 ms =    960.79 ms, 305 samples during pass, mean 255.8 W
+    in       784 b     1:   6285 pass(es) of    0.159 ms =   1024.76 ms, 325 samples during pass, mean 173.23 W
+    135/185 traces, elapsed 16.1 min, about 6 min left
+[network 28/37] bnn_lenet5_trained: 5 traces
+    in   1x28x28 b    16:   4451 pass(es) of    0.225 ms =   1031.40 ms, 327 samples during pass, mean 107.17 W
+    in   1x28x28 b  1024:   1061 pass(es) of    0.943 ms =    968.85 ms, 307 samples during pass, mean 295.19 W
+    in   1x28x28 b   256:   3700 pass(es) of    0.270 ms =    994.38 ms, 315 samples during pass, mean 225.84 W
+    in   1x28x28 b     1:   4348 pass(es) of    0.230 ms =   1011.68 ms, 320 samples during pass, mean 88.86 W
+    in   1x28x28 b    64:   4260 pass(es) of    0.235 ms =    972.75 ms, 308 samples during pass, mean 124.6 W
+    140/185 traces, elapsed 16.7 min, about 5 min left
+[network 29/37] bnn_lenet5_w1: 5 traces
+    in   1x28x28 b   256:   3646 pass(es) of    0.274 ms =    988.51 ms, 313 samples during pass, mean 225.41 W
+    in   1x28x28 b     1:   4375 pass(es) of    0.229 ms =   1005.85 ms, 319 samples during pass, mean 89.84 W
+    in   1x28x28 b    16:   4360 pass(es) of    0.229 ms =    998.37 ms, 316 samples during pass, mean 106.01 W
+    in   1x28x28 b  1024:   1076 pass(es) of    0.930 ms =    980.50 ms, 311 samples during pass, mean 294.33 W
+    in   1x28x28 b    64:   4291 pass(es) of    0.233 ms =   1012.65 ms, 321 samples during pass, mean 124.48 W
+    145/185 traces, elapsed 17.2 min, about 5 min left
+[network 30/37] bnn_lenet5_w5: 5 traces
+    in   1x28x28 b    16:   2892 pass(es) of    0.346 ms =    994.86 ms, 315 samples during pass, mean 203.46 W
+    in   1x28x28 b    64:   1345 pass(es) of    0.744 ms =    976.93 ms, 310 samples during pass, mean 203.89 W
+    in   1x28x28 b  1024:    115 pass(es) of    8.729 ms =    976.43 ms, 309 samples during pass, mean 272.1 W
+    in   1x28x28 b   256:    559 pass(es) of    1.789 ms =    981.63 ms, 311 samples during pass, mean 291.44 W
+    in   1x28x28 b     1:   4339 pass(es) of    0.230 ms =    976.08 ms, 309 samples during pass, mean 158.88 W
+    150/185 traces, elapsed 17.8 min, about 4 min left
+[network 31/37] bnn_mlp_L4_W512: 5 traces
+    in       784 b     1:   3790 pass(es) of    0.264 ms =   1001.20 ms, 317 samples during pass, mean 88.37 W
+    in       784 b    64:   3861 pass(es) of    0.259 ms =   1039.29 ms, 329 samples during pass, mean 104.05 W
+    in       784 b  1024:   3409 pass(es) of    0.293 ms =    959.23 ms, 303 samples during pass, mean 205.65 W
+    in       784 b    16:   3741 pass(es) of    0.267 ms =   1012.24 ms, 321 samples during pass, mean 92.23 W
+    in       784 b   256:   3696 pass(es) of    0.271 ms =    994.95 ms, 315 samples during pass, mean 123.59 W
+    155/185 traces, elapsed 18.4 min, about 4 min left
+[network 32/37] bnn_vggnet7_w0.5: 5 traces
+    in   3x32x32 b  1024:     62 pass(es) of   16.045 ms =    983.37 ms, 312 samples during pass, mean 253.49 W
+    in   3x32x32 b     1:   1689 pass(es) of    0.592 ms =    982.14 ms, 311 samples during pass, mean 103.93 W
+    in   3x32x32 b    64:   1032 pass(es) of    0.969 ms =    989.68 ms, 314 samples during pass, mean 198.24 W
+    in   3x32x32 b    16:   1761 pass(es) of    0.568 ms =   1010.44 ms, 320 samples during pass, mean 159.45 W
+    in   3x32x32 b   256:    318 pass(es) of    3.141 ms =    965.39 ms, 305 samples during pass, mean 245.7 W
+    160/185 traces, elapsed 19.0 min, about 3 min left
+[network 33/37] bnn_vggnet7_w1: 5 traces
+    in   3x32x32 b    64:    510 pass(es) of    1.962 ms =    995.50 ms, 315 samples during pass, mean 242.72 W
+    in   3x32x32 b   256:    107 pass(es) of    9.367 ms =    982.66 ms, 311 samples during pass, mean 241.88 W
+    in   3x32x32 b  1024:     25 pass(es) of   39.675 ms =    983.62 ms, 311 samples during pass, mean 248.49 W
+    in   3x32x32 b    16:   1023 pass(es) of    0.977 ms =    961.05 ms, 304 samples during pass, mean 192.02 W
+    in   3x32x32 b     1:   1752 pass(es) of    0.571 ms =   1006.30 ms, 319 samples during pass, mean 155.37 W
+    165/185 traces, elapsed 19.6 min, about 2 min left
+[network 34/37] bnn_mlp_L8_W256: 5 traces
+    in       784 b   256:   1996 pass(es) of    0.501 ms =   1002.02 ms, 318 samples during pass, mean 99.04 W
+    in       784 b    16:   2032 pass(es) of    0.492 ms =    999.50 ms, 316 samples during pass, mean 85.05 W
+    in       784 b     1:   2141 pass(es) of    0.467 ms =   1049.14 ms, 333 samples during pass, mean 81.91 W
+    in       784 b    64:   2007 pass(es) of    0.498 ms =   1014.54 ms, 321 samples during pass, mean 88.43 W
+    in       784 b  1024:   2051 pass(es) of    0.488 ms =   1001.88 ms, 317 samples during pass, mean 124.39 W
+    170/185 traces, elapsed 20.2 min, about 2 min left
+[network 35/37] bnn_mlp_L1_W512: 5 traces
+    in       784 b   256:  10340 pass(es) of    0.097 ms =   1017.09 ms, 322 samples during pass, mean 123.19 W
+    in       784 b    64:  10296 pass(es) of    0.097 ms =   1009.70 ms, 320 samples during pass, mean 106.92 W
+    in       784 b  1024:  10157 pass(es) of    0.098 ms =    990.70 ms, 314 samples during pass, mean 221.61 W
+    in       784 b     1:  10557 pass(es) of    0.095 ms =   1002.90 ms, 318 samples during pass, mean 88.91 W
+    in       784 b    16:  10343 pass(es) of    0.097 ms =   1000.98 ms, 317 samples during pass, mean 91.89 W
+    175/185 traces, elapsed 20.8 min, about 1 min left
+[network 36/37] bnn_lenet5_w2: 5 traces
+    in   1x28x28 b     1:   4387 pass(es) of    0.228 ms =   1004.11 ms, 318 samples during pass, mean 102.35 W
+    in   1x28x28 b    16:   4009 pass(es) of    0.249 ms =    956.50 ms, 303 samples during pass, mean 115.54 W
+    in   1x28x28 b   256:   1853 pass(es) of    0.540 ms =    990.42 ms, 313 samples during pass, mean 250.79 W
+    in   1x28x28 b    64:   3490 pass(es) of    0.287 ms =    967.57 ms, 307 samples during pass, mean 162.1 W
+    in   1x28x28 b  1024:    442 pass(es) of    2.260 ms =    963.24 ms, 305 samples during pass, mean 281.78 W
+    180/185 traces, elapsed 21.4 min, about 1 min left
+[network 37/37] bnn_mlp_L16_W2048: 5 traces
+    in       784 b    16:    539 pass(es) of    1.856 ms =    982.50 ms, 311 samples during pass, mean 210.21 W
+    in       784 b  1024:    191 pass(es) of    5.240 ms =    994.77 ms, 315 samples during pass, mean 353.91 W
+    in       784 b     1:    586 pass(es) of    1.707 ms =    986.19 ms, 312 samples during pass, mean 205.54 W
+    in       784 b    64:    497 pass(es) of    2.012 ms =    966.45 ms, 306 samples during pass, mean 225.1 W
+    in       784 b   256:    395 pass(es) of    2.532 ms =    991.28 ms, 314 samples during pass, mean 286.17 W
+    185/185 traces, elapsed 22.0 min, about 0 min left
+
+done: 185 new traces this session; manifest: pmd_bnn_repeat_out/manifest.csv
+/home/UR.Rochester.edu/wtan10/Desktop/Alienware_MLP/.venv/lib64/python3.9/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+using window 4 s, idle 0.5 s, grid 2.5 ms from pmd_released_out
+cnn: 30 networks, 710 traces in total; 0 already done; 710 to run.
+estimated time: ~1.5 h
+power sensor: PMD2X on /dev/ttyACM0 (HPWR channel, change points only)
+GPU: NVIDIA GeForce RTX 4090  driver 615.71.09  power limit 450.0 W
+window: 4 s after the pass starts -> 1800 points per trace
+[network 1/30] vgg13_bn: 25 traces
+    in   3x64x64 b    64:    257 pass(es) of    3.890 ms =    968.26 ms, 307 samples during pass, mean 360.37 W
+    in 3x288x288 b    32:     25 pass(es) of   39.256 ms =    989.63 ms, 314 samples during pass, mean 311.78 W
+    in   3x64x64 b    32:    469 pass(es) of    2.132 ms =    995.82 ms, 315 samples during pass, mean 355.58 W
+    in 3x112x112 b     1:   1045 pass(es) of    0.957 ms =    991.65 ms, 314 samples during pass, mean 294.02 W
+    in 3x288x288 b    16:     49 pass(es) of   20.482 ms =    988.77 ms, 313 samples during pass, mean 309.65 W
+    in   3x64x64 b    16:    698 pass(es) of    1.432 ms =    972.93 ms, 308 samples during pass, mean 339.71 W
+    in 3x112x112 b    64:     82 pass(es) of   12.269 ms =    999.64 ms, 316 samples during pass, mean 324.47 W
+    in 3x112x112 b    16:    336 pass(es) of    2.976 ms =    979.02 ms, 310 samples during pass, mean 331.52 W
+    in 3x288x288 b    64:     13 pass(es) of   78.957 ms =   1012.40 ms, 320 samples during pass, mean 316.7 W
+    in 3x288x288 b     4:    195 pass(es) of    5.138 ms =    969.47 ms, 307 samples during pass, mean 303.52 W
+    in   3x64x64 b     4:    983 pass(es) of    1.018 ms =    998.96 ms, 316 samples during pass, mean 295.85 W
+    in 3x224x224 b     4:    343 pass(es) of    2.916 ms =    978.60 ms, 310 samples during pass, mean 332.24 W
+    in 3x224x224 b    32:     41 pass(es) of   24.475 ms =    985.95 ms, 312 samples during pass, mean 310.74 W
+    in 3x160x160 b    16:    166 pass(es) of    6.033 ms =   1001.88 ms, 317 samples during pass, mean 321.22 W
+    in   3x64x64 b     1:   1149 pass(es) of    0.870 ms =    994.38 ms, 315 samples during pass, mean 282.49 W
+    in 3x112x112 b    32:    160 pass(es) of    6.244 ms =    974.23 ms, 308 samples during pass, mean 316.56 W
+    in 3x160x160 b    64:     41 pass(es) of   24.260 ms =   1004.90 ms, 318 samples during pass, mean 312.48 W
+    in 3x224x224 b     1:    767 pass(es) of    1.304 ms =    990.87 ms, 314 samples during pass, mean 306.12 W
+    in 3x224x224 b    16:     81 pass(es) of   12.323 ms =    979.79 ms, 310 samples during pass, mean 308.56 W
+    in 3x112x112 b     4:    740 pass(es) of    1.352 ms =    988.17 ms, 313 samples during pass, mean 300.25 W
+    in 3x288x288 b     1:    593 pass(es) of    1.687 ms =    985.75 ms, 312 samples during pass, mean 304.91 W
+    in 3x224x224 b    64:     21 pass(es) of   47.230 ms =   1000.43 ms, 317 samples during pass, mean 309.53 W
+    in 3x160x160 b     1:    889 pass(es) of    1.125 ms =    992.13 ms, 315 samples during pass, mean 292.88 W
+    in 3x160x160 b    32:     79 pass(es) of   12.586 ms =    975.70 ms, 309 samples during pass, mean 313.96 W
+    in 3x160x160 b     4:    545 pass(es) of    1.835 ms =    990.15 ms, 314 samples during pass, mean 320.71 W
+    25/710 traces, elapsed 3.0 min, about 82 min left
+[network 2/30] resnet50: 25 traces
+    in   3x64x64 b     1:    803 pass(es) of    1.245 ms =   1008.13 ms, 320 samples during pass, mean 124.57 W
+    in   3x64x64 b    32:    391 pass(es) of    2.559 ms =    957.03 ms, 303 samples during pass, mean 213.94 W
+    in 3x112x112 b     1:    783 pass(es) of    1.276 ms =   1009.08 ms, 320 samples during pass, mean 130.77 W
+    in 3x160x160 b    16:    351 pass(es) of    2.851 ms =    986.56 ms, 312 samples during pass, mean 325.94 W
+    in 3x288x288 b    64:     22 pass(es) of   44.578 ms =    983.92 ms, 311 samples during pass, mean 309.2 W
+    in 3x224x224 b     4:    596 pass(es) of    1.677 ms =    981.66 ms, 311 samples during pass, mean 298.42 W
+    in 3x112x112 b    64:    158 pass(es) of    6.313 ms =    967.44 ms, 307 samples during pass, mean 317.38 W
+    in 3x160x160 b     4:    776 pass(es) of    1.289 ms =    998.95 ms, 316 samples during pass, mean 238.33 W
+    in 3x224x224 b     1:    805 pass(es) of    1.242 ms =   1005.04 ms, 319 samples during pass, mean 183.06 W
+    in 3x160x160 b    32:    181 pass(es) of    5.523 ms =    977.25 ms, 310 samples during pass, mean 341.72 W
+    in 3x288x288 b     1:    806 pass(es) of    1.241 ms =   1005.82 ms, 319 samples during pass, mean 216.83 W
+    in   3x64x64 b     4:    820 pass(es) of    1.219 ms =   1005.70 ms, 319 samples during pass, mean 148.03 W
+    in 3x288x288 b     4:    408 pass(es) of    2.453 ms =    981.11 ms, 311 samples during pass, mean 313.66 W
+    in 3x112x112 b    32:    278 pass(es) of    3.593 ms =    957.32 ms, 304 samples during pass, mean 315.14 W
+    in 3x288x288 b    32:     48 pass(es) of   20.834 ms =   1007.44 ms, 319 samples during pass, mean 306.7 W
+    in 3x160x160 b     1:    792 pass(es) of    1.262 ms =    996.66 ms, 316 samples during pass, mean 150.01 W
+    in 3x224x224 b    64:     39 pass(es) of   25.728 ms =    997.09 ms, 316 samples during pass, mean 310.45 W
+    in   3x64x64 b    16:    581 pass(es) of    1.720 ms =    964.76 ms, 306 samples during pass, mean 200.27 W
+    in 3x160x160 b    64:     78 pass(es) of   12.832 ms =    979.22 ms, 310 samples during pass, mean 309.79 W
+    in 3x224x224 b    16:    198 pass(es) of    5.042 ms =    987.19 ms, 312 samples during pass, mean 345.57 W
+    in   3x64x64 b    64:    269 pass(es) of    3.717 ms =    960.84 ms, 305 samples during pass, mean 263.29 W
+    in 3x288x288 b    16:    103 pass(es) of    9.724 ms =    997.13 ms, 316 samples during pass, mean 319.01 W
+    in 3x112x112 b    16:    445 pass(es) of    2.249 ms =    977.52 ms, 309 samples during pass, mean 272.41 W
+    in 3x224x224 b    32:     83 pass(es) of   12.087 ms =    980.51 ms, 311 samples during pass, mean 315.77 W
+    in 3x112x112 b     4:    825 pass(es) of    1.212 ms =   1010.66 ms, 321 samples during pass, mean 198.66 W
+    50/710 traces, elapsed 6.0 min, about 79 min left
+[network 3/30] mobilenet_v3_large: 25 traces
+    in   3x64x64 b    32:    766 pass(es) of    1.306 ms =    985.61 ms, 312 samples during pass, mean 132.85 W
+    in 3x288x288 b    64:     88 pass(es) of   11.399 ms =    999.36 ms, 317 samples during pass, mean 309.78 W
+    in 3x224x224 b     1:    782 pass(es) of    1.279 ms =   1018.96 ms, 322 samples during pass, mean 92.28 W
+    in 3x160x160 b     4:    777 pass(es) of    1.288 ms =   1015.00 ms, 321 samples during pass, mean 108.0 W
+    in 3x112x112 b    32:    765 pass(es) of    1.307 ms =   1008.41 ms, 319 samples during pass, mean 209.18 W
+    in 3x224x224 b     4:    762 pass(es) of    1.312 ms =    982.06 ms, 311 samples during pass, mean 132.35 W
+    in 3x288x288 b     4:    764 pass(es) of    1.309 ms =   1003.64 ms, 318 samples during pass, mean 166.98 W
+    in   3x64x64 b     4:    772 pass(es) of    1.296 ms =    996.07 ms, 315 samples during pass, mean 90.93 W
+    in 3x288x288 b    16:    406 pass(es) of    2.464 ms =    969.80 ms, 308 samples during pass, mean 290.87 W
+    in   3x64x64 b    64:    771 pass(es) of    1.296 ms =    998.83 ms, 316 samples during pass, mean 197.82 W
+    in 3x288x288 b     1:    823 pass(es) of    1.215 ms =   1064.57 ms, 337 samples during pass, mean 98.27 W
+    in 3x224x224 b    16:    659 pass(es) of    1.517 ms =    973.29 ms, 308 samples during pass, mean 271.61 W
+    in   3x64x64 b     1:    786 pass(es) of    1.273 ms =   1016.04 ms, 322 samples during pass, mean 72.05 W
+    in 3x288x288 b    32:    213 pass(es) of    4.691 ms =    994.91 ms, 315 samples during pass, mean 319.0 W
+    in 3x160x160 b    32:    610 pass(es) of    1.639 ms =    984.32 ms, 312 samples during pass, mean 266.05 W
+    in 3x112x112 b     4:    777 pass(es) of    1.288 ms =   1013.37 ms, 321 samples during pass, mean 98.35 W
+    in 3x112x112 b     1:    783 pass(es) of    1.277 ms =   1006.87 ms, 319 samples during pass, mean 76.15 W
+    in 3x112x112 b    64:    525 pass(es) of    1.904 ms =    980.43 ms, 310 samples during pass, mean 269.76 W
+    in 3x112x112 b    16:    768 pass(es) of    1.302 ms =   1027.44 ms, 326 samples during pass, mean 145.46 W
+    in 3x224x224 b    32:    340 pass(es) of    2.941 ms =    968.16 ms, 307 samples during pass, mean 296.29 W
+    in 3x160x160 b     1:    770 pass(es) of    1.299 ms =    994.93 ms, 314 samples during pass, mean 87.01 W
+    in 3x160x160 b    16:    754 pass(es) of    1.326 ms =   1002.93 ms, 317 samples during pass, mean 194.08 W
+    in 3x224x224 b    64:    165 pass(es) of    6.067 ms =    986.42 ms, 313 samples during pass, mean 310.27 W
+    in   3x64x64 b    16:    782 pass(es) of    1.279 ms =   1010.89 ms, 320 samples during pass, mean 108.51 W
+    in 3x160x160 b    64:    320 pass(es) of    3.129 ms =    983.22 ms, 312 samples during pass, mean 291.65 W
+    75/710 traces, elapsed 9.0 min, about 76 min left
+[network 4/30] mobilenet_v3_small: 25 traces
+    in 3x224x224 b    64:    533 pass(es) of    1.875 ms =   1008.34 ms, 320 samples during pass, mean 302.99 W
+    in 3x224x224 b    32:    922 pass(es) of    1.084 ms =   1004.88 ms, 319 samples during pass, mean 267.21 W
+    in 3x160x160 b     4:    948 pass(es) of    1.055 ms =   1004.74 ms, 317 samples during pass, mean 94.08 W
+    in   3x64x64 b    16:    929 pass(es) of    1.077 ms =   1023.35 ms, 324 samples during pass, mean 93.13 W
+    in   3x64x64 b    32:    944 pass(es) of    1.060 ms =   1023.49 ms, 324 samples during pass, mean 103.33 W
+    in   3x64x64 b     1:    951 pass(es) of    1.051 ms =   1005.83 ms, 318 samples during pass, mean 72.8 W
+    in 3x224x224 b     1:    952 pass(es) of    1.051 ms =   1023.47 ms, 324 samples during pass, mean 84.27 W
+    in 3x160x160 b    64:    833 pass(es) of    1.201 ms =    956.32 ms, 303 samples during pass, mean 261.91 W
+    in   3x64x64 b     4:    948 pass(es) of    1.055 ms =   1008.31 ms, 319 samples during pass, mean 82.38 W
+    in 3x112x112 b     1:    937 pass(es) of    1.067 ms =    999.52 ms, 315 samples during pass, mean 72.29 W
+    in 3x160x160 b     1:    887 pass(es) of    1.127 ms =    963.09 ms, 304 samples during pass, mean 77.79 W
+    in 3x288x288 b    64:    309 pass(es) of    3.234 ms =    991.33 ms, 314 samples during pass, mean 323.15 W
+    in 3x288x288 b    32:    659 pass(es) of    1.518 ms =    985.22 ms, 312 samples during pass, mean 293.87 W
+    in   3x64x64 b    64:    979 pass(es) of    1.021 ms =   1052.20 ms, 333 samples during pass, mean 128.97 W
+    in 3x112x112 b    64:    914 pass(es) of    1.094 ms =    985.53 ms, 312 samples during pass, mean 192.87 W
+    in 3x160x160 b    32:    937 pass(es) of    1.068 ms =    965.09 ms, 306 samples during pass, mean 179.17 W
+    in 3x112x112 b     4:    941 pass(es) of    1.062 ms =   1020.08 ms, 323 samples during pass, mean 88.65 W
+    in 3x112x112 b    16:    940 pass(es) of    1.064 ms =   1014.11 ms, 321 samples during pass, mean 107.04 W
+    in 3x288x288 b     1:    945 pass(es) of    1.058 ms =   1008.45 ms, 320 samples during pass, mean 87.36 W
+    in 3x112x112 b    32:    939 pass(es) of    1.065 ms =   1004.67 ms, 319 samples during pass, mean 135.03 W
+    in 3x224x224 b     4:    943 pass(es) of    1.060 ms =    995.84 ms, 316 samples during pass, mean 101.07 W
+    in 3x160x160 b    16:    934 pass(es) of    1.070 ms =   1007.94 ms, 319 samples during pass, mean 120.0 W
+    in 3x288x288 b     4:    945 pass(es) of    1.058 ms =   1010.97 ms, 320 samples during pass, mean 112.91 W
+    in 3x224x224 b    16:    933 pass(es) of    1.072 ms =   1005.34 ms, 318 samples during pass, mean 163.72 W
+    in 3x288x288 b    16:    929 pass(es) of    1.076 ms =    996.78 ms, 315 samples during pass, mean 233.28 W
+    100/710 traces, elapsed 11.9 min, about 73 min left
+[network 5/30] vgg16_bn: 25 traces
+    in 3x224x224 b     4:    285 pass(es) of    3.505 ms =    983.10 ms, 311 samples during pass, mean 327.57 W
+    in 3x224x224 b    16:     68 pass(es) of   14.701 ms =    978.09 ms, 310 samples during pass, mean 306.37 W
+    in   3x64x64 b    64:    225 pass(es) of    4.436 ms =    991.20 ms, 314 samples during pass, mean 370.9 W
+    in 3x224x224 b    32:     35 pass(es) of   28.796 ms =   1002.22 ms, 317 samples during pass, mean 319.0 W
+    in 3x288x288 b     1:    484 pass(es) of    2.065 ms =    973.06 ms, 308 samples during pass, mean 294.81 W
+    in 3x112x112 b     4:    655 pass(es) of    1.526 ms =   1009.80 ms, 320 samples during pass, mean 299.42 W
+    in 3x112x112 b    64:     68 pass(es) of   14.661 ms =    985.49 ms, 312 samples during pass, mean 319.84 W
+    in 3x160x160 b    64:     34 pass(es) of   29.461 ms =    991.15 ms, 314 samples during pass, mean 320.44 W
+    in 3x288x288 b    16:     41 pass(es) of   24.569 ms =    990.89 ms, 314 samples during pass, mean 309.55 W
+    in 3x288x288 b    64:     11 pass(es) of   94.015 ms =   1022.31 ms, 324 samples during pass, mean 322.44 W
+    in 3x288x288 b     4:    162 pass(es) of    6.170 ms =    973.13 ms, 308 samples during pass, mean 304.54 W
+    in 3x224x224 b    64:     18 pass(es) of   56.748 ms =   1020.58 ms, 324 samples during pass, mean 321.98 W
+    in   3x64x64 b    16:    608 pass(es) of    1.646 ms =    980.20 ms, 310 samples during pass, mean 346.82 W
+    in 3x160x160 b    16:    132 pass(es) of    7.552 ms =    949.83 ms, 301 samples during pass, mean 322.63 W
+    in 3x224x224 b     1:    661 pass(es) of    1.513 ms =    988.57 ms, 313 samples during pass, mean 307.61 W
+    in   3x64x64 b     4:    868 pass(es) of    1.152 ms =    982.99 ms, 311 samples during pass, mean 290.63 W
+    in 3x160x160 b    32:     69 pass(es) of   14.596 ms =   1004.82 ms, 318 samples during pass, mean 323.38 W
+    in 3x160x160 b     1:    766 pass(es) of    1.306 ms =    987.80 ms, 312 samples during pass, mean 287.4 W
+    in 3x112x112 b     1:    923 pass(es) of    1.084 ms =    983.93 ms, 311 samples during pass, mean 282.23 W
+    in 3x160x160 b     4:    454 pass(es) of    2.204 ms =    989.86 ms, 313 samples during pass, mean 314.32 W
+    in 3x112x112 b    16:    275 pass(es) of    3.643 ms =    972.42 ms, 308 samples during pass, mean 323.09 W
+    in   3x64x64 b    32:    381 pass(es) of    2.622 ms =    994.16 ms, 315 samples during pass, mean 343.06 W
+    in 3x112x112 b    32:    135 pass(es) of    7.426 ms =    980.28 ms, 310 samples during pass, mean 317.68 W
+    in 3x288x288 b    32:     21 pass(es) of   47.421 ms =    990.54 ms, 314 samples during pass, mean 322.52 W
+    in   3x64x64 b     1:   1034 pass(es) of    0.967 ms =    990.29 ms, 314 samples during pass, mean 277.17 W
+    125/710 traces, elapsed 14.9 min, about 70 min left
+[network 6/30] vgg11: 25 traces
+    in 3x224x224 b    32:     73 pass(es) of   13.718 ms =    979.89 ms, 311 samples during pass, mean 316.55 W
+    in 3x224x224 b    16:    146 pass(es) of    6.857 ms =    993.76 ms, 315 samples during pass, mean 320.81 W
+    in   3x64x64 b    64:    421 pass(es) of    2.373 ms =    975.38 ms, 309 samples during pass, mean 394.94 W
+    in 3x112x112 b    16:    482 pass(es) of    2.077 ms =    961.54 ms, 305 samples during pass, mean 323.85 W
+    in 3x160x160 b    64:     73 pass(es) of   13.777 ms =    995.11 ms, 315 samples during pass, mean 330.59 W
+    in   3x64x64 b    16:    870 pass(es) of    1.150 ms =    981.36 ms, 310 samples during pass, mean 347.18 W
+    in 3x112x112 b    64:    143 pass(es) of    7.012 ms =    993.66 ms, 314 samples during pass, mean 336.33 W
+    in 3x288x288 b    16:     86 pass(es) of   11.624 ms =    982.37 ms, 311 samples during pass, mean 315.61 W
+    in 3x224x224 b     4:    484 pass(es) of    2.064 ms =    958.31 ms, 304 samples during pass, mean 312.53 W
+    in 3x112x112 b    32:    266 pass(es) of    3.762 ms =    982.28 ms, 311 samples during pass, mean 327.57 W
+    in 3x160x160 b    32:    138 pass(es) of    7.248 ms =    970.52 ms, 308 samples during pass, mean 319.11 W
+    in 3x160x160 b     1:   1028 pass(es) of    0.972 ms =    992.23 ms, 314 samples during pass, mean 296.52 W
+    in 3x288x288 b     1:    748 pass(es) of    1.336 ms =    978.30 ms, 310 samples during pass, mean 296.14 W
+    in 3x160x160 b    16:    275 pass(es) of    3.631 ms =    990.49 ms, 314 samples during pass, mean 326.94 W
+    in 3x288x288 b    64:     24 pass(es) of   42.416 ms =   1029.80 ms, 326 samples during pass, mean 324.71 W
+    in 3x288x288 b     4:    315 pass(es) of    3.177 ms =    995.42 ms, 316 samples during pass, mean 310.57 W
+    in 3x224x224 b     1:    940 pass(es) of    1.064 ms =    986.24 ms, 312 samples during pass, mean 311.05 W
+    in 3x288x288 b    32:     45 pass(es) of   22.413 ms =    990.37 ms, 314 samples during pass, mean 320.42 W
+    in 3x112x112 b     1:   1173 pass(es) of    0.852 ms =    996.15 ms, 315 samples during pass, mean 303.45 W
+    in 3x112x112 b     4:    899 pass(es) of    1.112 ms =    984.55 ms, 312 samples during pass, mean 310.16 W
+    in   3x64x64 b     1:   1266 pass(es) of    0.790 ms =   1002.76 ms, 318 samples during pass, mean 290.5 W
+    in 3x224x224 b    64:     38 pass(es) of   26.165 ms =   1004.52 ms, 318 samples during pass, mean 317.14 W
+    in   3x64x64 b     4:   1092 pass(es) of    0.916 ms =    992.13 ms, 314 samples during pass, mean 300.91 W
+    in   3x64x64 b    32:    585 pass(es) of    1.710 ms =    969.71 ms, 307 samples during pass, mean 343.11 W
+    in 3x160x160 b     4:    704 pass(es) of    1.421 ms =    994.12 ms, 315 samples during pass, mean 311.26 W
+    150/710 traces, elapsed 17.9 min, about 67 min left
+[network 7/30] vgg19_bn: 25 traces
+    in 3x288x288 b     1:    423 pass(es) of    2.362 ms =    988.03 ms, 312 samples during pass, mean 298.5 W
+    in 3x160x160 b     1:    663 pass(es) of    1.508 ms =    984.02 ms, 311 samples during pass, mean 282.7 W
+    in 3x112x112 b    32:    113 pass(es) of    8.835 ms =    959.95 ms, 304 samples during pass, mean 309.22 W
+    in 3x224x224 b    64:     15 pass(es) of   66.699 ms =    993.04 ms, 315 samples during pass, mean 321.59 W
+    in 3x224x224 b    32:     30 pass(es) of   33.726 ms =   1001.06 ms, 317 samples during pass, mean 319.18 W
+    in 3x288x288 b    32:     18 pass(es) of   54.637 ms =    995.46 ms, 315 samples during pass, mean 314.74 W
+    in 3x224x224 b     1:    577 pass(es) of    1.733 ms =    988.45 ms, 313 samples during pass, mean 310.56 W
+    in   3x64x64 b     1:    930 pass(es) of    1.075 ms =    985.41 ms, 312 samples during pass, mean 272.3 W
+    in 3x224x224 b    16:     60 pass(es) of   16.574 ms =    992.95 ms, 314 samples during pass, mean 319.73 W
+    in   3x64x64 b    16:    534 pass(es) of    1.872 ms =    980.81 ms, 311 samples during pass, mean 348.01 W
+    in 3x112x112 b    64:     58 pass(es) of   17.351 ms =    978.78 ms, 310 samples during pass, mean 315.4 W
+    in 3x112x112 b    16:    238 pass(es) of    4.195 ms =    987.30 ms, 313 samples during pass, mean 327.96 W
+    in 3x288x288 b    64:      9 pass(es) of  107.970 ms =    976.89 ms, 310 samples during pass, mean 321.22 W
+    in 3x288x288 b    16:     36 pass(es) of   27.894 ms =   1016.14 ms, 321 samples during pass, mean 310.31 W
+    in   3x64x64 b    64:    195 pass(es) of    5.133 ms =    991.41 ms, 314 samples during pass, mean 371.73 W
+    in 3x112x112 b     4:    557 pass(es) of    1.796 ms =    977.83 ms, 309 samples during pass, mean 306.52 W
+    in 3x160x160 b    16:    118 pass(es) of    8.456 ms =    989.47 ms, 313 samples during pass, mean 321.81 W
+    in   3x64x64 b    32:    313 pass(es) of    3.196 ms =    976.76 ms, 310 samples during pass, mean 324.77 W
+    in 3x288x288 b     4:    135 pass(es) of    7.393 ms =    952.65 ms, 302 samples during pass, mean 301.65 W
+    in 3x160x160 b    64:     30 pass(es) of   33.677 ms =   1021.22 ms, 323 samples during pass, mean 316.55 W
+    in 3x224x224 b     4:    241 pass(es) of    4.154 ms =    983.82 ms, 311 samples during pass, mean 327.11 W
+    in   3x64x64 b     4:    776 pass(es) of    1.288 ms =    982.69 ms, 312 samples during pass, mean 288.72 W
+    in 3x112x112 b     1:    843 pass(es) of    1.186 ms =   1000.72 ms, 317 samples during pass, mean 295.18 W
+    in 3x160x160 b    32:     58 pass(es) of   17.153 ms =    980.03 ms, 311 samples during pass, mean 318.83 W
+    in 3x160x160 b     4:    377 pass(es) of    2.653 ms =    967.07 ms, 306 samples during pass, mean 303.69 W
+    175/710 traces, elapsed 20.9 min, about 64 min left
+[network 8/30] densenet201: 25 traces
+    in   3x64x64 b     4:    189 pass(es) of    5.277 ms =    953.66 ms, 302 samples during pass, mean 103.23 W
+    in 3x160x160 b     4:    193 pass(es) of    5.191 ms =   1015.39 ms, 322 samples during pass, mean 135.01 W
+    in 3x160x160 b    16:    132 pass(es) of    7.581 ms =    982.15 ms, 311 samples during pass, mean 217.01 W
+    in 3x224x224 b    32:     48 pass(es) of   20.744 ms =    979.02 ms, 310 samples during pass, mean 311.93 W
+    in 3x112x112 b    16:    116 pass(es) of    8.590 ms =    957.61 ms, 304 samples during pass, mean 148.17 W
+    in 3x224x224 b    16:     92 pass(es) of   10.851 ms =    954.96 ms, 302 samples during pass, mean 271.87 W
+    in 3x288x288 b    64:     13 pass(es) of   78.977 ms =   1026.30 ms, 325 samples during pass, mean 327.95 W
+    in 3x288x288 b    32:     28 pass(es) of   35.934 ms =   1015.14 ms, 320 samples during pass, mean 319.32 W
+    in 3x112x112 b    32:     97 pass(es) of   10.294 ms =    988.75 ms, 314 samples during pass, mean 191.28 W
+    in   3x64x64 b    16:    143 pass(es) of    7.007 ms =    968.86 ms, 307 samples during pass, mean 124.14 W
+    in   3x64x64 b    64:     91 pass(es) of   11.030 ms =    961.69 ms, 305 samples during pass, mean 172.02 W
+    in 3x288x288 b    16:     61 pass(es) of   16.456 ms =    973.47 ms, 309 samples during pass, mean 310.84 W
+    in 3x112x112 b     4:    182 pass(es) of    5.501 ms =    979.60 ms, 310 samples during pass, mean 116.17 W
+    in 3x288x288 b     1:    180 pass(es) of    5.545 ms =    976.21 ms, 309 samples during pass, mean 118.26 W
+    in 3x160x160 b     1:    188 pass(es) of    5.328 ms =   1033.77 ms, 328 samples during pass, mean 93.64 W
+    in 3x112x112 b    64:     68 pass(es) of   14.706 ms =    983.74 ms, 312 samples during pass, mean 244.71 W
+    in 3x224x224 b     4:    166 pass(es) of    6.032 ms =    974.28 ms, 308 samples during pass, mean 167.89 W
+    in 3x160x160 b    32:     86 pass(es) of   11.667 ms =    972.46 ms, 308 samples during pass, mean 275.6 W
+    in 3x224x224 b     1:    186 pass(es) of    5.368 ms =   1012.24 ms, 321 samples during pass, mean 106.46 W
+    in   3x64x64 b     1:    188 pass(es) of    5.332 ms =   1000.16 ms, 317 samples during pass, mean 86.22 W
+    in 3x112x112 b     1:    190 pass(es) of    5.251 ms =   1018.36 ms, 322 samples during pass, mean 89.43 W
+    in 3x288x288 b     4:    163 pass(es) of    6.134 ms =    989.68 ms, 313 samples during pass, mean 210.39 W
+    in 3x160x160 b    64:     45 pass(es) of   22.235 ms =    992.94 ms, 315 samples during pass, mean 311.98 W
+    in 3x224x224 b    64:     22 pass(es) of   45.604 ms =   1010.92 ms, 320 samples during pass, mean 315.16 W
+    in   3x64x64 b    32:    126 pass(es) of    7.922 ms =    994.80 ms, 315 samples during pass, mean 147.52 W
+    200/710 traces, elapsed 23.9 min, about 61 min left
+[network 9/30] vggnet7_float: 5 traces
+    in   3x32x32 b     4:   3165 pass(es) of    0.316 ms =    990.84 ms, 314 samples during pass, mean 196.85 W
+    in   3x32x32 b    32:    964 pass(es) of    1.038 ms =    968.52 ms, 306 samples during pass, mean 280.9 W
+    in   3x32x32 b     1:   3669 pass(es) of    0.273 ms =   1003.46 ms, 318 samples during pass, mean 138.2 W
+    in   3x32x32 b    16:   1661 pass(es) of    0.602 ms =    987.35 ms, 313 samples during pass, mean 260.87 W
+    in   3x32x32 b    64:    622 pass(es) of    1.606 ms =    971.18 ms, 307 samples during pass, mean 333.86 W
+    205/710 traces, elapsed 24.5 min, about 60 min left
+[network 10/30] mobilenet_v2_x0.75: 25 traces
+    in 3x288x288 b    32:    148 pass(es) of    6.754 ms =    984.53 ms, 312 samples during pass, mean 295.4 W
+    in   3x64x64 b    16:    957 pass(es) of    1.045 ms =   1016.81 ms, 322 samples during pass, mean 111.87 W
+    in 3x224x224 b    16:    574 pass(es) of    1.743 ms =    983.03 ms, 311 samples during pass, mean 288.37 W
+    in 3x112x112 b    32:    878 pass(es) of    1.139 ms =    962.19 ms, 305 samples during pass, mean 248.25 W
+    in 3x112x112 b    16:    947 pass(es) of    1.056 ms =   1012.29 ms, 321 samples during pass, mean 159.93 W
+    in 3x160x160 b    32:    536 pass(es) of    1.866 ms =    984.78 ms, 312 samples during pass, mean 282.18 W
+    in 3x160x160 b    64:    249 pass(es) of    4.012 ms =    976.28 ms, 309 samples during pass, mean 287.36 W
+    in 3x112x112 b     1:    942 pass(es) of    1.061 ms =   1012.74 ms, 321 samples during pass, mean 72.22 W
+    in   3x64x64 b    32:    945 pass(es) of    1.058 ms =   1002.93 ms, 317 samples during pass, mean 150.56 W
+    in 3x224x224 b     4:    912 pass(es) of    1.097 ms =    970.40 ms, 307 samples during pass, mean 146.27 W
+    in   3x64x64 b     1:    924 pass(es) of    1.082 ms =   1005.18 ms, 318 samples during pass, mean 70.67 W
+    in   3x64x64 b     4:    942 pass(es) of    1.061 ms =    998.43 ms, 316 samples during pass, mean 85.09 W
+    in 3x160x160 b     1:    928 pass(es) of    1.078 ms =   1005.53 ms, 318 samples during pass, mean 79.43 W
+    in 3x112x112 b     4:    948 pass(es) of    1.055 ms =    999.61 ms, 316 samples during pass, mean 98.58 W
+    in 3x288x288 b     4:    942 pass(es) of    1.061 ms =    989.46 ms, 313 samples during pass, mean 195.13 W
+    in 3x160x160 b    16:    951 pass(es) of    1.051 ms =   1005.63 ms, 319 samples during pass, mean 234.48 W
+    in 3x288x288 b     1:    943 pass(es) of    1.060 ms =   1012.72 ms, 321 samples during pass, mean 102.52 W
+    in   3x64x64 b    64:    861 pass(es) of    1.162 ms =    987.27 ms, 313 samples during pass, mean 215.49 W
+    in 3x224x224 b    32:    268 pass(es) of    3.728 ms =    978.42 ms, 310 samples during pass, mean 293.26 W
+    in 3x288x288 b    16:    352 pass(es) of    2.837 ms =    998.76 ms, 316 samples during pass, mean 304.27 W
+    in 3x112x112 b    64:    469 pass(es) of    2.132 ms =    987.11 ms, 313 samples during pass, mean 280.93 W
+    in 3x224x224 b    64:    118 pass(es) of    8.451 ms =    985.45 ms, 312 samples during pass, mean 290.38 W
+    in 3x160x160 b     4:    956 pass(es) of    1.046 ms =   1033.15 ms, 327 samples during pass, mean 112.39 W
+    in 3x224x224 b     1:    930 pass(es) of    1.076 ms =   1023.69 ms, 325 samples during pass, mean 91.24 W
+    in 3x288x288 b    64:     71 pass(es) of   14.162 ms =    998.65 ms, 316 samples during pass, mean 298.32 W
+    230/710 traces, elapsed 27.5 min, about 57 min left
+[network 11/30] efficientnet_b1: 25 traces
+    in   3x64x64 b    64:    330 pass(es) of    3.029 ms =    987.86 ms, 313 samples during pass, mean 220.91 W
+    in 3x224x224 b    64:     61 pass(es) of   16.380 ms =    986.12 ms, 312 samples during pass, mean 316.07 W
+    in 3x160x160 b     1:    429 pass(es) of    2.330 ms =   1010.68 ms, 319 samples during pass, mean 90.98 W
+    in 3x112x112 b     4:    427 pass(es) of    2.341 ms =   1015.93 ms, 322 samples during pass, mean 101.43 W
+    in 3x288x288 b     4:    425 pass(es) of    2.354 ms =    999.11 ms, 317 samples during pass, mean 199.36 W
+    in 3x288x288 b     1:    428 pass(es) of    2.336 ms =   1010.80 ms, 320 samples during pass, mean 107.33 W
+    in   3x64x64 b    32:    410 pass(es) of    2.439 ms =    964.34 ms, 305 samples during pass, mean 163.72 W
+    in 3x112x112 b    64:    202 pass(es) of    4.950 ms =    981.73 ms, 311 samples during pass, mean 276.52 W
+    in   3x64x64 b     1:    421 pass(es) of    2.378 ms =   1001.75 ms, 317 samples during pass, mean 77.95 W
+    in 3x224x224 b    16:    281 pass(es) of    3.562 ms =    974.71 ms, 308 samples during pass, mean 305.04 W
+    in 3x288x288 b    32:     77 pass(es) of   13.008 ms =    992.30 ms, 315 samples during pass, mean 322.38 W
+    in 3x224x224 b     1:    430 pass(es) of    2.326 ms =   1036.75 ms, 328 samples during pass, mean 94.58 W
+    in 3x112x112 b    16:    422 pass(es) of    2.371 ms =   1012.63 ms, 321 samples during pass, mean 170.8 W
+    in 3x224x224 b     4:    426 pass(es) of    2.347 ms =   1009.10 ms, 320 samples during pass, mean 153.04 W
+    in 3x160x160 b     4:    428 pass(es) of    2.336 ms =   1009.50 ms, 319 samples during pass, mean 117.63 W
+    in 3x112x112 b    32:    337 pass(es) of    2.972 ms =   1027.85 ms, 325 samples during pass, mean 221.29 W
+    in   3x64x64 b    16:    426 pass(es) of    2.345 ms =    971.81 ms, 308 samples during pass, mean 125.68 W
+    in 3x160x160 b    64:    123 pass(es) of    8.101 ms =    972.21 ms, 308 samples during pass, mean 304.4 W
+    in 3x112x112 b     1:    431 pass(es) of    2.322 ms =   1024.57 ms, 324 samples during pass, mean 85.71 W
+    in 3x288x288 b    64:     35 pass(es) of   28.778 ms =   1007.08 ms, 319 samples during pass, mean 322.48 W
+    in 3x160x160 b    32:    254 pass(es) of    3.935 ms =    981.73 ms, 311 samples during pass, mean 295.52 W
+    in 3x224x224 b    32:    136 pass(es) of    7.356 ms =    975.15 ms, 309 samples during pass, mean 313.88 W
+    in 3x288x288 b    16:    178 pass(es) of    5.609 ms =    997.35 ms, 316 samples during pass, mean 326.56 W
+    in 3x160x160 b    16:    420 pass(es) of    2.380 ms =    994.03 ms, 315 samples during pass, mean 241.51 W
+    in   3x64x64 b     4:    427 pass(es) of    2.341 ms =   1012.13 ms, 320 samples during pass, mean 92.12 W
+    255/710 traces, elapsed 30.4 min, about 54 min left
+[network 12/30] densenet169: 25 traces
+    in 3x112x112 b    16:    162 pass(es) of    6.170 ms =    968.38 ms, 306 samples during pass, mean 148.16 W
+    in 3x288x288 b    64:     17 pass(es) of   60.169 ms =   1028.09 ms, 325 samples during pass, mean 316.94 W
+    in 3x112x112 b     1:    226 pass(es) of    4.426 ms =   1028.71 ms, 326 samples during pass, mean 90.31 W
+    in 3x288x288 b     4:    204 pass(es) of    4.898 ms =    966.55 ms, 306 samples during pass, mean 207.04 W
+    in 3x112x112 b    64:     89 pass(es) of   11.208 ms =    950.34 ms, 301 samples during pass, mean 236.56 W
+    in 3x288x288 b    16:     80 pass(es) of   12.478 ms =    982.17 ms, 312 samples during pass, mean 312.56 W
+    in 3x224x224 b    32:     62 pass(es) of   16.038 ms =    971.63 ms, 308 samples during pass, mean 303.64 W
+    in 3x160x160 b    64:     59 pass(es) of   16.961 ms =    998.33 ms, 316 samples during pass, mean 312.59 W
+    in   3x64x64 b     4:    229 pass(es) of    4.370 ms =   1025.94 ms, 325 samples during pass, mean 95.19 W
+    in 3x112x112 b    32:    127 pass(es) of    7.851 ms =    952.51 ms, 301 samples during pass, mean 188.72 W
+    in 3x224x224 b     4:    219 pass(es) of    4.576 ms =    983.07 ms, 311 samples during pass, mean 170.44 W
+    in 3x288x288 b    32:     36 pass(es) of   27.551 ms =    981.83 ms, 311 samples during pass, mean 323.37 W
+    in 3x160x160 b     4:    230 pass(es) of    4.352 ms =   1015.24 ms, 321 samples during pass, mean 126.4 W
+    in 3x224x224 b     1:    230 pass(es) of    4.342 ms =   1044.28 ms, 331 samples during pass, mean 101.94 W
+    in   3x64x64 b    32:    182 pass(es) of    5.490 ms =    970.78 ms, 307 samples during pass, mean 151.36 W
+    in 3x224x224 b    64:     29 pass(es) of   35.054 ms =   1009.19 ms, 320 samples during pass, mean 318.49 W
+    in 3x160x160 b     1:    235 pass(es) of    4.254 ms =   1064.37 ms, 337 samples during pass, mean 92.71 W
+    in 3x160x160 b    32:    116 pass(es) of    8.657 ms =    994.00 ms, 315 samples during pass, mean 281.42 W
+    in 3x160x160 b    16:    173 pass(es) of    5.795 ms =    972.29 ms, 308 samples during pass, mean 218.14 W
+    in   3x64x64 b     1:    226 pass(es) of    4.417 ms =   1007.11 ms, 319 samples during pass, mean 84.55 W
+    in   3x64x64 b    64:    137 pass(es) of    7.309 ms =    980.23 ms, 310 samples during pass, mean 184.9 W
+    in   3x64x64 b    16:    209 pass(es) of    4.774 ms =   1038.34 ms, 329 samples during pass, mean 119.39 W
+    in 3x288x288 b     1:    223 pass(es) of    4.484 ms =   1026.71 ms, 325 samples during pass, mean 111.49 W
+    in 3x224x224 b    16:    122 pass(es) of    8.194 ms =    970.19 ms, 308 samples during pass, mean 274.91 W
+    in 3x112x112 b     4:    233 pass(es) of    4.288 ms =   1033.37 ms, 328 samples during pass, mean 111.98 W
+    280/710 traces, elapsed 33.4 min, about 51 min left
+[network 13/30] efficientnet_b2: 25 traces
+    in 3x112x112 b     4:    420 pass(es) of    2.383 ms =    995.54 ms, 315 samples during pass, mean 103.92 W
+    in 3x288x288 b    16:    168 pass(es) of    5.953 ms =    990.07 ms, 314 samples during pass, mean 328.07 W
+    in 3x224x224 b     4:    422 pass(es) of    2.369 ms =   1017.99 ms, 323 samples during pass, mean 159.68 W
+    in   3x64x64 b    64:    291 pass(es) of    3.438 ms =    950.82 ms, 301 samples during pass, mean 220.86 W
+    in 3x112x112 b    64:    194 pass(es) of    5.162 ms =    986.10 ms, 313 samples during pass, mean 278.81 W
+    in 3x224x224 b    64:     57 pass(es) of   17.501 ms =    985.52 ms, 312 samples during pass, mean 321.28 W
+    in 3x112x112 b    16:    414 pass(es) of    2.417 ms =    965.60 ms, 306 samples during pass, mean 181.41 W
+    in 3x224x224 b    16:    263 pass(es) of    3.806 ms =    996.87 ms, 316 samples during pass, mean 302.33 W
+    in   3x64x64 b     4:    447 pass(es) of    2.239 ms =   1052.93 ms, 333 samples during pass, mean 94.79 W
+    in 3x112x112 b     1:    435 pass(es) of    2.297 ms =   1018.14 ms, 322 samples during pass, mean 86.86 W
+    in 3x160x160 b     4:    431 pass(es) of    2.319 ms =    994.67 ms, 315 samples during pass, mean 122.13 W
+    in 3x160x160 b    32:    231 pass(es) of    4.321 ms =    971.84 ms, 308 samples during pass, mean 292.45 W
+    in 3x288x288 b    32:     71 pass(es) of   13.987 ms =    971.31 ms, 307 samples during pass, mean 321.6 W
+    in 3x160x160 b     1:    425 pass(es) of    2.353 ms =   1002.41 ms, 317 samples during pass, mean 90.38 W
+    in 3x288x288 b     4:    430 pass(es) of    2.325 ms =   1017.61 ms, 322 samples during pass, mean 207.18 W
+    in 3x224x224 b    32:    127 pass(es) of    7.878 ms =    968.78 ms, 307 samples during pass, mean 314.66 W
+    in 3x288x288 b    64:     33 pass(es) of   30.720 ms =   1020.38 ms, 324 samples during pass, mean 314.17 W
+    in 3x160x160 b    64:    118 pass(es) of    8.441 ms =    984.72 ms, 312 samples during pass, mean 321.21 W
+    in 3x112x112 b    32:    315 pass(es) of    3.171 ms =    968.54 ms, 307 samples during pass, mean 237.69 W
+    in   3x64x64 b     1:    425 pass(es) of    2.355 ms =   1007.22 ms, 319 samples during pass, mean 78.54 W
+    in   3x64x64 b    16:    422 pass(es) of    2.371 ms =   1019.31 ms, 323 samples during pass, mean 124.23 W
+    in 3x288x288 b     1:    445 pass(es) of    2.249 ms =   1066.51 ms, 338 samples during pass, mean 110.5 W
+    in 3x160x160 b    16:    371 pass(es) of    2.699 ms =    955.00 ms, 302 samples during pass, mean 239.87 W
+    in 3x224x224 b     1:    418 pass(es) of    2.391 ms =    993.48 ms, 314 samples during pass, mean 96.82 W
+    in   3x64x64 b    32:    421 pass(es) of    2.377 ms =   1005.76 ms, 319 samples during pass, mean 177.71 W
+    305/710 traces, elapsed 36.4 min, about 48 min left
+[network 14/30] vgg13: 25 traces
+    in 3x112x112 b    16:    366 pass(es) of    2.732 ms =    968.92 ms, 307 samples during pass, mean 330.57 W
+    in 3x288x288 b     4:    220 pass(es) of    4.547 ms =    993.41 ms, 315 samples during pass, mean 315.6 W
+    in 3x112x112 b     1:   1091 pass(es) of    0.916 ms =    987.62 ms, 313 samples during pass, mean 299.24 W
+    in 3x288x288 b    64:     15 pass(es) of   67.986 ms =    998.58 ms, 316 samples during pass, mean 323.56 W
+    in 3x160x160 b    16:    187 pass(es) of    5.342 ms =    988.53 ms, 313 samples during pass, mean 329.14 W
+    in 3x288x288 b    32:     30 pass(es) of   33.767 ms =   1010.04 ms, 320 samples during pass, mean 332.24 W
+    in 3x288x288 b     1:    627 pass(es) of    1.595 ms =    984.24 ms, 312 samples during pass, mean 306.27 W
+    in   3x64x64 b     1:   1187 pass(es) of    0.843 ms =    985.32 ms, 312 samples during pass, mean 284.36 W
+    in   3x64x64 b    64:    304 pass(es) of    3.293 ms =    981.19 ms, 311 samples during pass, mean 385.49 W
+    in 3x112x112 b    64:     92 pass(es) of   10.887 ms =    976.72 ms, 310 samples during pass, mean 325.71 W
+    in 3x112x112 b     4:    784 pass(es) of    1.276 ms =    994.79 ms, 315 samples during pass, mean 313.13 W
+    in   3x64x64 b    32:    484 pass(es) of    2.065 ms =    975.48 ms, 309 samples during pass, mean 353.51 W
+    in   3x64x64 b    16:    735 pass(es) of    1.360 ms =    971.81 ms, 307 samples during pass, mean 343.86 W
+    in 3x112x112 b    32:    185 pass(es) of    5.405 ms =    988.28 ms, 313 samples during pass, mean 332.34 W
+    in 3x224x224 b     4:    377 pass(es) of    2.653 ms =    973.92 ms, 309 samples during pass, mean 335.42 W
+    in 3x288x288 b    16:     57 pass(es) of   17.442 ms =    990.87 ms, 314 samples during pass, mean 316.82 W
+    in 3x160x160 b    32:     92 pass(es) of   10.815 ms =    981.50 ms, 311 samples during pass, mean 327.53 W
+    in 3x160x160 b    64:     47 pass(es) of   21.339 ms =    984.74 ms, 312 samples during pass, mean 328.58 W
+    in 3x224x224 b     1:    816 pass(es) of    1.225 ms =   1000.62 ms, 317 samples during pass, mean 310.79 W
+    in 3x224x224 b    64:     25 pass(es) of   40.282 ms =   1016.97 ms, 322 samples during pass, mean 324.91 W
+    in   3x64x64 b     4:   1030 pass(es) of    0.971 ms =    997.22 ms, 316 samples during pass, mean 306.37 W
+    in 3x224x224 b    32:     48 pass(es) of   20.712 ms =    985.55 ms, 312 samples during pass, mean 327.59 W
+    in 3x160x160 b     4:    556 pass(es) of    1.799 ms =    971.52 ms, 308 samples during pass, mean 309.22 W
+    in 3x160x160 b     1:    938 pass(es) of    1.066 ms =    996.12 ms, 316 samples during pass, mean 302.51 W
+    in 3x224x224 b    16:     94 pass(es) of   10.646 ms =    982.73 ms, 311 samples during pass, mean 320.01 W
+    330/710 traces, elapsed 39.4 min, about 45 min left
+[network 15/30] efficientnet_b0: 25 traces
+    in 3x160x160 b    16:    597 pass(es) of    1.676 ms =    993.09 ms, 314 samples during pass, mean 243.44 W
+    in 3x160x160 b    64:    171 pass(es) of    5.846 ms =    971.89 ms, 308 samples during pass, mean 303.67 W
+    in 3x288x288 b    64:     50 pass(es) of   20.183 ms =   1015.39 ms, 322 samples during pass, mean 312.29 W
+    in 3x160x160 b    32:    359 pass(es) of    2.784 ms =    993.90 ms, 315 samples during pass, mean 301.18 W
+    in 3x224x224 b     1:    608 pass(es) of    1.644 ms =   1003.04 ms, 318 samples during pass, mean 95.64 W
+    in 3x160x160 b     4:    613 pass(es) of    1.633 ms =   1018.12 ms, 322 samples during pass, mean 118.71 W
+    in   3x64x64 b     1:    609 pass(es) of    1.642 ms =   1009.00 ms, 319 samples during pass, mean 79.85 W
+    in   3x64x64 b    32:    609 pass(es) of    1.641 ms =    991.00 ms, 314 samples during pass, mean 168.26 W
+    in 3x112x112 b    16:    598 pass(es) of    1.671 ms =    982.08 ms, 311 samples during pass, mean 178.35 W
+    in 3x288x288 b     4:    602 pass(es) of    1.661 ms =    998.23 ms, 316 samples during pass, mean 197.76 W
+    in 3x224x224 b     4:    611 pass(es) of    1.637 ms =   1009.17 ms, 319 samples during pass, mean 151.52 W
+    in 3x288x288 b    32:    107 pass(es) of    9.329 ms =    988.39 ms, 313 samples during pass, mean 319.84 W
+    in 3x224x224 b    32:    190 pass(es) of    5.265 ms =    978.31 ms, 310 samples during pass, mean 314.78 W
+    in 3x112x112 b     4:    627 pass(es) of    1.596 ms =   1043.17 ms, 330 samples during pass, mean 103.04 W
+    in 3x224x224 b    16:    392 pass(es) of    2.551 ms =    988.73 ms, 314 samples during pass, mean 300.89 W
+    in 3x112x112 b    64:    280 pass(es) of    3.575 ms =    965.90 ms, 306 samples during pass, mean 276.13 W
+    in   3x64x64 b    64:    491 pass(es) of    2.037 ms =    990.86 ms, 314 samples during pass, mean 221.83 W
+    in 3x112x112 b     1:    612 pass(es) of    1.633 ms =    987.37 ms, 312 samples during pass, mean 84.74 W
+    in 3x112x112 b    32:    462 pass(es) of    2.163 ms =    955.42 ms, 303 samples during pass, mean 227.53 W
+    in 3x288x288 b     1:    620 pass(es) of    1.613 ms =   1008.84 ms, 319 samples during pass, mean 107.0 W
+    in   3x64x64 b     4:    612 pass(es) of    1.633 ms =   1007.34 ms, 319 samples during pass, mean 90.05 W
+    in 3x224x224 b    64:     86 pass(es) of   11.667 ms =    991.34 ms, 314 samples during pass, mean 314.27 W
+    in 3x160x160 b     1:    609 pass(es) of    1.642 ms =   1005.86 ms, 317 samples during pass, mean 89.7 W
+    in   3x64x64 b    16:    579 pass(es) of    1.726 ms =    953.32 ms, 302 samples during pass, mean 121.11 W
+    in 3x288x288 b    16:    237 pass(es) of    4.217 ms =    969.39 ms, 307 samples during pass, mean 309.3 W
+    355/710 traces, elapsed 42.3 min, about 42 min left
+[network 16/30] vgg16: 25 traces
+    in 3x112x112 b    32:    154 pass(es) of    6.492 ms =    993.33 ms, 315 samples during pass, mean 328.08 W
+    in 3x288x288 b     1:    512 pass(es) of    1.955 ms =    976.29 ms, 309 samples during pass, mean 298.28 W
+    in 3x288x288 b    32:     24 pass(es) of   41.393 ms =    982.56 ms, 311 samples during pass, mean 327.27 W
+    in 3x224x224 b    64:     20 pass(es) of   48.879 ms =    990.05 ms, 313 samples during pass, mean 320.22 W
+    in 3x160x160 b    16:    152 pass(es) of    6.577 ms =    978.88 ms, 310 samples during pass, mean 321.42 W
+    in 3x112x112 b     1:    957 pass(es) of    1.045 ms =    978.36 ms, 310 samples during pass, mean 293.81 W
+    in   3x64x64 b    16:    652 pass(es) of    1.533 ms =    991.00 ms, 314 samples during pass, mean 356.61 W
+    in   3x64x64 b    64:    253 pass(es) of    3.949 ms =    972.73 ms, 308 samples during pass, mean 377.69 W
+    in   3x64x64 b     1:   1085 pass(es) of    0.922 ms =    997.40 ms, 316 samples during pass, mean 288.21 W
+    in 3x112x112 b     4:    669 pass(es) of    1.496 ms =    985.33 ms, 312 samples during pass, mean 310.58 W
+    in 3x288x288 b    16:     46 pass(es) of   21.559 ms =    971.45 ms, 307 samples during pass, mean 318.85 W
+    in 3x160x160 b     4:    478 pass(es) of    2.094 ms =    996.46 ms, 316 samples during pass, mean 315.21 W
+    in 3x160x160 b    64:     39 pass(es) of   25.429 ms =    985.51 ms, 312 samples during pass, mean 333.95 W
+    in 3x112x112 b    16:    298 pass(es) of    3.350 ms =    966.41 ms, 306 samples during pass, mean 327.74 W
+    in   3x64x64 b     4:    917 pass(es) of    1.091 ms =    996.57 ms, 316 samples during pass, mean 303.56 W
+    in 3x224x224 b     4:    306 pass(es) of    3.263 ms =    972.74 ms, 308 samples during pass, mean 331.01 W
+    in 3x288x288 b    64:     12 pass(es) of   82.000 ms =    966.01 ms, 306 samples during pass, mean 330.6 W
+    in 3x224x224 b    32:     39 pass(es) of   25.666 ms =    976.07 ms, 310 samples during pass, mean 320.62 W
+    in 3x224x224 b     1:    699 pass(es) of    1.430 ms =    994.35 ms, 315 samples during pass, mean 316.39 W
+    in 3x224x224 b    16:     78 pass(es) of   12.883 ms =    984.43 ms, 312 samples during pass, mean 317.98 W
+    in 3x288x288 b     4:    173 pass(es) of    5.789 ms =    963.56 ms, 305 samples during pass, mean 302.09 W
+    in   3x64x64 b    32:    398 pass(es) of    2.512 ms =    984.19 ms, 311 samples during pass, mean 341.2 W
+    in 3x160x160 b    32:     76 pass(es) of   13.209 ms =    977.89 ms, 310 samples during pass, mean 322.72 W
+    in 3x112x112 b    64:     78 pass(es) of   12.761 ms =    990.33 ms, 314 samples during pass, mean 334.57 W
+    in 3x160x160 b     1:    795 pass(es) of    1.258 ms =    983.98 ms, 312 samples during pass, mean 292.0 W
+    380/710 traces, elapsed 45.3 min, about 39 min left
+[network 17/30] efficientnet_b4: 25 traces
+    in 3x160x160 b     4:    305 pass(es) of    3.278 ms =   1003.12 ms, 318 samples during pass, mean 144.06 W
+    in 3x112x112 b    64:    105 pass(es) of    9.560 ms =    984.55 ms, 312 samples during pass, mean 285.51 W
+    in 3x224x224 b    16:    143 pass(es) of    6.971 ms =    965.42 ms, 306 samples during pass, mean 306.14 W
+    in 3x112x112 b     1:    311 pass(es) of    3.219 ms =   1018.13 ms, 323 samples during pass, mean 91.47 W
+    in 3x224x224 b    32:     68 pass(es) of   14.768 ms =    994.59 ms, 315 samples during pass, mean 325.86 W
+    in 3x288x288 b     4:    284 pass(es) of    3.518 ms =    964.53 ms, 305 samples during pass, mean 249.95 W
+    in 3x224x224 b     4:    305 pass(es) of    3.276 ms =    962.55 ms, 305 samples during pass, mean 194.67 W
+    in 3x160x160 b    64:     62 pass(es) of   16.235 ms =   1000.56 ms, 317 samples during pass, mean 321.57 W
+    in 3x224x224 b     1:    311 pass(es) of    3.216 ms =   1009.95 ms, 319 samples during pass, mean 112.2 W
+    in 3x160x160 b     1:    321 pass(es) of    3.118 ms =   1072.73 ms, 340 samples during pass, mean 100.72 W
+    in 3x224x224 b    64:     31 pass(es) of   32.428 ms =    993.78 ms, 315 samples during pass, mean 320.8 W
+    in   3x64x64 b    64:    162 pass(es) of    6.183 ms =    949.62 ms, 301 samples during pass, mean 234.43 W
+    in 3x160x160 b    32:    130 pass(es) of    7.673 ms =    988.12 ms, 313 samples during pass, mean 309.16 W
+    in 3x112x112 b    32:    171 pass(es) of    5.864 ms =    969.61 ms, 307 samples during pass, mean 242.52 W
+    in 3x288x288 b    64:     18 pass(es) of   57.110 ms =   1033.62 ms, 327 samples during pass, mean 314.63 W
+    in   3x64x64 b    32:    269 pass(es) of    3.713 ms =    976.42 ms, 309 samples during pass, mean 210.62 W
+    in   3x64x64 b     1:    305 pass(es) of    3.282 ms =   1034.95 ms, 327 samples during pass, mean 89.17 W
+    in 3x160x160 b    16:    211 pass(es) of    4.745 ms =    956.63 ms, 303 samples during pass, mean 258.51 W
+    in   3x64x64 b     4:    311 pass(es) of    3.213 ms =   1008.19 ms, 320 samples during pass, mean 103.06 W
+    in 3x112x112 b    16:    241 pass(es) of    4.153 ms =    972.59 ms, 308 samples during pass, mean 196.39 W
+    in 3x112x112 b     4:    302 pass(es) of    3.309 ms =    963.26 ms, 305 samples during pass, mean 122.81 W
+    in 3x288x288 b    16:     86 pass(es) of   11.677 ms =    999.88 ms, 317 samples during pass, mean 328.72 W
+    in 3x288x288 b    32:     40 pass(es) of   25.315 ms =   1010.00 ms, 320 samples during pass, mean 332.49 W
+    in   3x64x64 b    16:    311 pass(es) of    3.216 ms =   1019.62 ms, 323 samples during pass, mean 156.28 W
+    in 3x288x288 b     1:    312 pass(es) of    3.206 ms =   1011.88 ms, 321 samples during pass, mean 126.44 W
+    405/710 traces, elapsed 48.3 min, about 36 min left
+[network 18/30] vgg19: 25 traces
+    in 3x224x224 b    16:     67 pass(es) of   14.990 ms =    987.68 ms, 313 samples during pass, mean 320.44 W
+    in 3x288x288 b    64:     11 pass(es) of   95.163 ms =   1035.92 ms, 328 samples during pass, mean 338.2 W
+    in 3x112x112 b     1:    864 pass(es) of    1.157 ms =    985.56 ms, 312 samples during pass, mean 295.92 W
+    in 3x160x160 b    16:    126 pass(es) of    7.961 ms =    956.40 ms, 302 samples during pass, mean 316.31 W
+    in 3x112x112 b    32:    128 pass(es) of    7.795 ms =    976.40 ms, 309 samples during pass, mean 320.08 W
+    in   3x64x64 b     4:    805 pass(es) of    1.243 ms =    977.83 ms, 310 samples during pass, mean 292.24 W
+    in 3x112x112 b    64:     67 pass(es) of   14.983 ms =    995.72 ms, 316 samples during pass, mean 331.94 W
+    in 3x288x288 b     1:    434 pass(es) of    2.304 ms =    972.80 ms, 308 samples during pass, mean 294.47 W
+    in 3x288x288 b    16:     39 pass(es) of   25.609 ms =    971.48 ms, 307 samples during pass, mean 315.61 W
+    in 3x224x224 b    64:     17 pass(es) of   57.857 ms =    982.21 ms, 311 samples during pass, mean 334.06 W
+    in 3x160x160 b     1:    695 pass(es) of    1.439 ms =    985.21 ms, 312 samples during pass, mean 288.84 W
+    in 3x224x224 b     1:    591 pass(es) of    1.693 ms =    968.51 ms, 307 samples during pass, mean 306.09 W
+    in   3x64x64 b    64:    219 pass(es) of    4.557 ms =    976.42 ms, 309 samples during pass, mean 379.93 W
+    in 3x224x224 b    32:     34 pass(es) of   29.611 ms =    994.82 ms, 315 samples during pass, mean 328.94 W
+    in 3x112x112 b    16:    251 pass(es) of    3.989 ms =    966.35 ms, 306 samples during pass, mean 320.67 W
+    in 3x288x288 b     4:    151 pass(es) of    6.626 ms =    988.11 ms, 313 samples during pass, mean 307.89 W
+    in 3x288x288 b    32:     21 pass(es) of   47.839 ms =   1015.89 ms, 322 samples during pass, mean 324.16 W
+    in 3x160x160 b    64:     34 pass(es) of   29.425 ms =   1013.81 ms, 321 samples during pass, mean 326.17 W
+    in 3x224x224 b     4:    261 pass(es) of    3.825 ms =    982.44 ms, 311 samples during pass, mean 328.44 W
+    in   3x64x64 b     1:    965 pass(es) of    1.037 ms =    986.92 ms, 313 samples during pass, mean 278.27 W
+    in   3x64x64 b    16:    574 pass(es) of    1.742 ms =    990.70 ms, 314 samples during pass, mean 359.04 W
+    in   3x64x64 b    32:    330 pass(es) of    3.026 ms =    973.23 ms, 308 samples during pass, mean 324.71 W
+    in 3x160x160 b     4:    389 pass(es) of    2.572 ms =    960.84 ms, 305 samples during pass, mean 299.66 W
+    in 3x112x112 b     4:    588 pass(es) of    1.701 ms =    984.56 ms, 312 samples during pass, mean 313.43 W
+    in 3x160x160 b    32:     64 pass(es) of   15.511 ms =    963.81 ms, 305 samples during pass, mean 320.65 W
+    430/710 traces, elapsed 51.3 min, about 33 min left
+[network 19/30] resnet101: 25 traces
+    in   3x64x64 b     4:    430 pass(es) of    2.328 ms =    988.10 ms, 313 samples during pass, mean 141.44 W
+    in 3x288x288 b    32:     31 pass(es) of   32.345 ms =   1003.43 ms, 317 samples during pass, mean 321.32 W
+    in 3x112x112 b     4:    410 pass(es) of    2.439 ms =    981.60 ms, 311 samples during pass, mean 187.25 W
+    in 3x288x288 b     4:    217 pass(es) of    4.598 ms =    954.27 ms, 303 samples during pass, mean 282.77 W
+    in 3x112x112 b     1:    417 pass(es) of    2.397 ms =   1003.78 ms, 318 samples during pass, mean 128.03 W
+    in   3x64x64 b    16:    258 pass(es) of    3.876 ms =    968.90 ms, 307 samples during pass, mean 176.23 W
+    in   3x64x64 b     1:    416 pass(es) of    2.402 ms =   1013.04 ms, 321 samples during pass, mean 118.59 W
+    in 3x112x112 b    64:     98 pass(es) of   10.158 ms =    980.43 ms, 310 samples during pass, mean 319.48 W
+    in 3x112x112 b    32:    161 pass(es) of    6.207 ms =    965.60 ms, 306 samples during pass, mean 348.68 W
+    in 3x288x288 b    64:     14 pass(es) of   71.796 ms =    988.67 ms, 313 samples during pass, mean 311.32 W
+    in 3x160x160 b     4:    427 pass(es) of    2.340 ms =   1005.78 ms, 319 samples during pass, mean 236.44 W
+    in 3x224x224 b    16:    119 pass(es) of    8.381 ms =    968.92 ms, 306 samples during pass, mean 340.86 W
+    in 3x160x160 b    64:     52 pass(es) of   19.092 ms =    989.24 ms, 313 samples during pass, mean 328.19 W
+    in 3x112x112 b    16:    266 pass(es) of    3.761 ms =    980.79 ms, 311 samples during pass, mean 274.72 W
+    in 3x288x288 b     1:    433 pass(es) of    2.309 ms =   1042.21 ms, 330 samples during pass, mean 204.13 W
+    in 3x160x160 b     1:    419 pass(es) of    2.388 ms =   1004.29 ms, 318 samples during pass, mean 137.33 W
+    in 3x288x288 b    16:     64 pass(es) of   15.624 ms =    981.66 ms, 311 samples during pass, mean 316.99 W
+    in 3x224x224 b     4:    321 pass(es) of    3.116 ms =    961.76 ms, 305 samples during pass, mean 272.47 W
+    in 3x160x160 b    32:    113 pass(es) of    8.858 ms =    988.68 ms, 313 samples during pass, mean 351.36 W
+    in 3x160x160 b    16:    201 pass(es) of    4.969 ms =    969.35 ms, 307 samples during pass, mean 313.73 W
+    in 3x224x224 b    32:     56 pass(es) of   17.887 ms =   1010.87 ms, 321 samples during pass, mean 323.34 W
+    in   3x64x64 b    64:    136 pass(es) of    7.379 ms =    975.17 ms, 308 samples during pass, mean 234.13 W
+    in 3x224x224 b     1:    419 pass(es) of    2.385 ms =   1007.31 ms, 319 samples during pass, mean 168.84 W
+    in 3x224x224 b    64:     26 pass(es) of   38.594 ms =   1014.18 ms, 322 samples during pass, mean 313.71 W
+    in   3x64x64 b    32:    193 pass(es) of    5.179 ms =    998.58 ms, 316 samples during pass, mean 195.04 W
+    455/710 traces, elapsed 54.3 min, about 30 min left
+[network 20/30] efficientnet_b3: 25 traces
+    in 3x288x288 b    32:     53 pass(es) of   18.726 ms =   1001.48 ms, 317 samples during pass, mean 318.08 W
+    in 3x288x288 b     4:    383 pass(es) of    2.610 ms =   1005.26 ms, 318 samples during pass, mean 243.86 W
+    in 3x160x160 b     1:    383 pass(es) of    2.611 ms =   1005.18 ms, 318 samples during pass, mean 92.75 W
+    in 3x160x160 b    32:    172 pass(es) of    5.803 ms =    970.32 ms, 308 samples during pass, mean 297.01 W
+    in 3x288x288 b    64:     24 pass(es) of   42.249 ms =   1008.93 ms, 320 samples during pass, mean 315.15 W
+    in 3x160x160 b    64:     80 pass(es) of   12.534 ms =    977.26 ms, 310 samples during pass, mean 307.44 W
+    in 3x112x112 b     4:    384 pass(es) of    2.604 ms =   1000.31 ms, 316 samples during pass, mean 112.63 W
+    in 3x112x112 b     1:    384 pass(es) of    2.604 ms =   1003.54 ms, 318 samples during pass, mean 86.56 W
+    in 3x112x112 b    16:    351 pass(es) of    2.847 ms =    962.52 ms, 305 samples during pass, mean 198.46 W
+    in 3x160x160 b     4:    385 pass(es) of    2.599 ms =   1014.60 ms, 322 samples during pass, mean 134.31 W
+    in 3x288x288 b    16:    113 pass(es) of    8.867 ms =    991.95 ms, 314 samples during pass, mean 315.66 W
+    in   3x64x64 b     1:    383 pass(es) of    2.612 ms =   1004.68 ms, 318 samples during pass, mean 87.54 W
+    in 3x224x224 b     4:    386 pass(es) of    2.592 ms =   1013.22 ms, 321 samples during pass, mean 174.75 W
+    in   3x64x64 b    32:    345 pass(es) of    2.902 ms =    998.95 ms, 317 samples during pass, mean 191.71 W
+    in 3x288x288 b     1:    382 pass(es) of    2.615 ms =   1003.96 ms, 318 samples during pass, mean 123.45 W
+    in   3x64x64 b     4:    383 pass(es) of    2.609 ms =   1003.58 ms, 318 samples during pass, mean 96.81 W
+    in 3x224x224 b    16:    197 pass(es) of    5.065 ms =    995.68 ms, 315 samples during pass, mean 307.89 W
+    in   3x64x64 b    16:    383 pass(es) of    2.610 ms =   1009.52 ms, 319 samples during pass, mean 143.19 W
+    in 3x224x224 b     1:    381 pass(es) of    2.622 ms =   1008.15 ms, 319 samples during pass, mean 104.61 W
+    in 3x112x112 b    64:    148 pass(es) of    6.751 ms =    990.24 ms, 314 samples during pass, mean 292.94 W
+    in 3x224x224 b    32:     89 pass(es) of   11.257 ms =    985.02 ms, 312 samples during pass, mean 312.52 W
+    in 3x160x160 b    16:    286 pass(es) of    3.493 ms =    951.10 ms, 301 samples during pass, mean 248.92 W
+    in   3x64x64 b    64:    225 pass(es) of    4.446 ms =    980.02 ms, 310 samples during pass, mean 224.62 W
+    in 3x224x224 b    64:     42 pass(es) of   23.915 ms =    994.92 ms, 316 samples during pass, mean 316.74 W
+    in 3x112x112 b    32:    244 pass(es) of    4.100 ms =    959.00 ms, 303 samples during pass, mean 244.68 W
+    480/710 traces, elapsed 57.2 min, about 27 min left
+[network 21/30] resnet34: 25 traces
+    in 3x160x160 b     1:   1143 pass(es) of    0.875 ms =   1024.73 ms, 324 samples during pass, mean 162.5 W
+    in   3x64x64 b    64:    479 pass(es) of    2.089 ms =    951.24 ms, 301 samples during pass, mean 221.74 W
+    in 3x160x160 b    64:    166 pass(es) of    6.034 ms =    984.06 ms, 312 samples during pass, mean 316.65 W
+    in 3x288x288 b     4:    478 pass(es) of    2.092 ms =    958.07 ms, 304 samples during pass, mean 241.43 W
+    in 3x288x288 b    16:    187 pass(es) of    5.333 ms =    991.59 ms, 314 samples during pass, mean 295.75 W
+    in 3x160x160 b     4:   1036 pass(es) of    0.966 ms =    978.82 ms, 310 samples during pass, mean 250.44 W
+    in 3x112x112 b     1:   1129 pass(es) of    0.886 ms =   1014.34 ms, 322 samples during pass, mean 148.41 W
+    in   3x64x64 b     1:   1119 pass(es) of    0.893 ms =    970.63 ms, 307 samples during pass, mean 143.99 W
+    in   3x64x64 b    32:    606 pass(es) of    1.649 ms =    961.81 ms, 305 samples during pass, mean 177.19 W
+    in 3x224x224 b    16:    330 pass(es) of    3.026 ms =   1013.09 ms, 320 samples during pass, mean 302.63 W
+    in 3x160x160 b    16:    492 pass(es) of    2.033 ms =    980.21 ms, 310 samples during pass, mean 274.96 W
+    in 3x112x112 b    16:    624 pass(es) of    1.604 ms =    966.46 ms, 306 samples during pass, mean 249.78 W
+    in 3x224x224 b    64:     80 pass(es) of   12.544 ms =    962.88 ms, 305 samples during pass, mean 313.93 W
+    in 3x224x224 b     1:   1139 pass(es) of    0.878 ms =   1007.70 ms, 320 samples during pass, mean 200.53 W
+    in 3x112x112 b    32:    393 pass(es) of    2.544 ms =    960.71 ms, 305 samples during pass, mean 316.93 W
+    in 3x112x112 b    64:    309 pass(es) of    3.239 ms =    989.81 ms, 313 samples during pass, mean 312.24 W
+    in 3x112x112 b     4:   1009 pass(es) of    0.991 ms =    968.95 ms, 307 samples during pass, mean 198.78 W
+    in 3x160x160 b    32:    305 pass(es) of    3.282 ms =    955.97 ms, 303 samples during pass, mean 301.33 W
+    in 3x288x288 b     1:   1110 pass(es) of    0.901 ms =    987.68 ms, 313 samples during pass, mean 241.93 W
+    in 3x288x288 b    32:     95 pass(es) of   10.522 ms =    970.47 ms, 307 samples during pass, mean 307.45 W
+    in   3x64x64 b    16:   1073 pass(es) of    0.932 ms =    985.44 ms, 312 samples during pass, mean 202.36 W
+    in 3x224x224 b    32:    170 pass(es) of    5.886 ms =    981.49 ms, 310 samples during pass, mean 317.01 W
+    in   3x64x64 b     4:   1188 pass(es) of    0.842 ms =   1062.80 ms, 337 samples during pass, mean 151.97 W
+    in 3x288x288 b    64:     47 pass(es) of   21.398 ms =    978.47 ms, 310 samples during pass, mean 322.48 W
+    in 3x224x224 b     4:    809 pass(es) of    1.235 ms =   1002.06 ms, 318 samples during pass, mean 280.97 W
+    505/710 traces, elapsed 60.2 min, about 24 min left
+[network 22/30] lenet5_float: 5 traces
+    in   1x28x28 b    32:   9612 pass(es) of    0.104 ms =   1013.10 ms, 320 samples during pass, mean 146.31 W
+    in   1x28x28 b    64:   9035 pass(es) of    0.111 ms =    962.98 ms, 305 samples during pass, mean 202.58 W
+    in   1x28x28 b     4:   9987 pass(es) of    0.100 ms =   1001.46 ms, 317 samples during pass, mean 96.43 W
+    in   1x28x28 b     1:  10596 pass(es) of    0.094 ms =   1066.32 ms, 338 samples during pass, mean 84.28 W
+    in   1x28x28 b    16:  10188 pass(es) of    0.098 ms =   1032.27 ms, 327 samples during pass, mean 137.92 W
+    510/710 traces, elapsed 60.8 min, about 24 min left
+[network 23/30] mobilenet_v2_x1: 25 traces
+    in 3x224x224 b    32:    236 pass(es) of    4.234 ms =    978.28 ms, 310 samples during pass, mean 301.11 W
+    in 3x112x112 b    32:    765 pass(es) of    1.307 ms =   1015.07 ms, 321 samples during pass, mean 251.85 W
+    in 3x224x224 b    64:    106 pass(es) of    9.474 ms =    996.43 ms, 315 samples during pass, mean 301.28 W
+    in 3x288x288 b    32:    129 pass(es) of    7.754 ms =    985.24 ms, 313 samples during pass, mean 300.18 W
+    in   3x64x64 b    32:    967 pass(es) of    1.034 ms =    989.28 ms, 314 samples during pass, mean 173.94 W
+    in 3x224x224 b     4:    951 pass(es) of    1.052 ms =    985.44 ms, 312 samples during pass, mean 162.1 W
+    in 3x160x160 b     4:    968 pass(es) of    1.034 ms =   1011.14 ms, 320 samples during pass, mean 120.61 W
+    in 3x224x224 b     1:    979 pass(es) of    1.021 ms =   1042.74 ms, 331 samples during pass, mean 97.53 W
+    in 3x288x288 b     1:    951 pass(es) of    1.052 ms =   1016.31 ms, 322 samples during pass, mean 111.04 W
+    in 3x288x288 b     4:    998 pass(es) of    1.002 ms =   1068.06 ms, 338 samples during pass, mean 214.75 W
+    in   3x64x64 b    16:    969 pass(es) of    1.032 ms =   1017.49 ms, 322 samples during pass, mean 121.72 W
+    in 3x112x112 b     4:    963 pass(es) of    1.038 ms =   1004.79 ms, 318 samples during pass, mean 105.68 W
+    in 3x224x224 b    16:    501 pass(es) of    1.998 ms =    965.91 ms, 306 samples during pass, mean 287.99 W
+    in 3x160x160 b    64:    221 pass(es) of    4.526 ms =    989.43 ms, 313 samples during pass, mean 298.19 W
+    in   3x64x64 b     1:    945 pass(es) of    1.058 ms =   1013.17 ms, 321 samples during pass, mean 70.79 W
+    in 3x160x160 b     1:    951 pass(es) of    1.051 ms =   1014.78 ms, 321 samples during pass, mean 83.06 W
+    in 3x288x288 b    64:     60 pass(es) of   16.604 ms =    992.91 ms, 315 samples during pass, mean 302.96 W
+    in 3x112x112 b    16:    948 pass(es) of    1.055 ms =   1012.87 ms, 320 samples during pass, mean 179.96 W
+    in   3x64x64 b    64:    685 pass(es) of    1.460 ms =    958.95 ms, 303 samples during pass, mean 217.79 W
+    in 3x112x112 b     1:   1002 pass(es) of    0.998 ms =   1071.99 ms, 340 samples during pass, mean 74.67 W
+    in   3x64x64 b     4:    972 pass(es) of    1.029 ms =    999.71 ms, 317 samples during pass, mean 93.05 W
+    in 3x288x288 b    16:    297 pass(es) of    3.365 ms =    965.88 ms, 306 samples during pass, mean 299.57 W
+    in 3x160x160 b    16:    909 pass(es) of    1.100 ms =    991.45 ms, 314 samples during pass, mean 262.91 W
+    in 3x160x160 b    32:    462 pass(es) of    2.163 ms =    978.03 ms, 309 samples during pass, mean 286.34 W
+    in 3x112x112 b    64:    402 pass(es) of    2.487 ms =    997.54 ms, 316 samples during pass, mean 284.82 W
+    535/710 traces, elapsed 63.8 min, about 21 min left
+[network 24/30] mobilenet_v2_x1.4: 25 traces
+    in 3x160x160 b    32:    321 pass(es) of    3.111 ms =    994.76 ms, 315 samples during pass, mean 310.2 W
+    in 3x288x288 b    32:     86 pass(es) of   11.597 ms =    988.94 ms, 313 samples during pass, mean 303.57 W
+    in   3x64x64 b    16:    949 pass(es) of    1.054 ms =   1003.89 ms, 318 samples during pass, mean 147.98 W
+    in 3x112x112 b    64:    276 pass(es) of    3.624 ms =    988.90 ms, 313 samples during pass, mean 293.31 W
+    in 3x224x224 b     4:    968 pass(es) of    1.033 ms =   1014.72 ms, 321 samples during pass, mean 209.45 W
+    in 3x288x288 b    64:     39 pass(es) of   25.750 ms =    998.02 ms, 316 samples during pass, mean 295.41 W
+    in 3x224x224 b    32:    147 pass(es) of    6.815 ms =    981.68 ms, 311 samples during pass, mean 296.01 W
+    in 3x112x112 b    16:    863 pass(es) of    1.159 ms =    985.16 ms, 312 samples during pass, mean 230.23 W
+    in 3x112x112 b     4:    965 pass(es) of    1.036 ms =   1003.31 ms, 318 samples during pass, mean 118.05 W
+    in 3x288x288 b     4:    820 pass(es) of    1.219 ms =    994.86 ms, 315 samples during pass, mean 273.24 W
+    in 3x112x112 b     1:    943 pass(es) of    1.060 ms =   1005.68 ms, 319 samples during pass, mean 86.92 W
+    in 3x288x288 b     1:    941 pass(es) of    1.063 ms =   1016.83 ms, 322 samples during pass, mean 127.3 W
+    in 3x112x112 b    32:    537 pass(es) of    1.862 ms =    988.94 ms, 314 samples during pass, mean 274.4 W
+    in 3x160x160 b     4:    970 pass(es) of    1.031 ms =   1008.73 ms, 320 samples during pass, mean 145.7 W
+    in 3x224x224 b    16:    344 pass(es) of    2.910 ms =    987.71 ms, 313 samples during pass, mean 301.24 W
+    in 3x160x160 b     1:    966 pass(es) of    1.035 ms =   1032.02 ms, 327 samples during pass, mean 94.94 W
+    in 3x224x224 b    64:     69 pass(es) of   14.538 ms =    994.17 ms, 315 samples during pass, mean 296.4 W
+    in 3x288x288 b    16:    187 pass(es) of    5.358 ms =    981.00 ms, 311 samples during pass, mean 301.5 W
+    in   3x64x64 b     1:    948 pass(es) of    1.055 ms =   1004.64 ms, 318 samples during pass, mean 78.72 W
+    in   3x64x64 b    64:    480 pass(es) of    2.083 ms =    965.79 ms, 306 samples during pass, mean 237.68 W
+    in 3x224x224 b     1:    948 pass(es) of    1.054 ms =   1005.67 ms, 318 samples during pass, mean 106.51 W
+    in   3x64x64 b    32:    802 pass(es) of    1.247 ms =    981.73 ms, 311 samples during pass, mean 211.88 W
+    in   3x64x64 b     4:    975 pass(es) of    1.026 ms =   1011.17 ms, 320 samples during pass, mean 100.04 W
+    in 3x160x160 b    64:    136 pass(es) of    7.373 ms =    982.19 ms, 312 samples during pass, mean 299.23 W
+    in 3x160x160 b    16:    614 pass(es) of    1.628 ms =    983.05 ms, 311 samples during pass, mean 281.77 W
+    560/710 traces, elapsed 66.8 min, about 18 min left
+[network 25/30] resnet18: 25 traces
+    in   3x64x64 b    16:   2059 pass(es) of    0.486 ms =   1023.89 ms, 325 samples during pass, mean 191.96 W
+    in   3x64x64 b     4:   2112 pass(es) of    0.474 ms =   1061.46 ms, 337 samples during pass, mean 134.3 W
+    in 3x224x224 b    16:    573 pass(es) of    1.745 ms =    978.46 ms, 310 samples during pass, mean 319.82 W
+    in 3x288x288 b    16:    320 pass(es) of    3.129 ms =    970.32 ms, 308 samples during pass, mean 298.97 W
+    in 3x160x160 b    64:    287 pass(es) of    3.483 ms =    992.51 ms, 314 samples during pass, mean 328.48 W
+    in 3x112x112 b    32:    774 pass(es) of    1.292 ms =    976.90 ms, 309 samples during pass, mean 300.14 W
+    in 3x160x160 b    32:    544 pass(es) of    1.837 ms =    956.93 ms, 303 samples during pass, mean 313.17 W
+    in 3x160x160 b     1:   2008 pass(es) of    0.498 ms =   1005.96 ms, 319 samples during pass, mean 149.96 W
+    in 3x160x160 b     4:   1974 pass(es) of    0.507 ms =    969.32 ms, 307 samples during pass, mean 243.45 W
+    in 3x224x224 b     4:   1519 pass(es) of    0.658 ms =   1013.49 ms, 321 samples during pass, mean 284.6 W
+    in 3x112x112 b     1:   2029 pass(es) of    0.493 ms =   1008.75 ms, 320 samples during pass, mean 136.29 W
+    in 3x112x112 b    16:   1170 pass(es) of    0.855 ms =    962.72 ms, 305 samples during pass, mean 257.03 W
+    in 3x224x224 b     1:   2051 pass(es) of    0.487 ms =   1011.14 ms, 320 samples during pass, mean 183.57 W
+    in 3x224x224 b    32:    288 pass(es) of    3.473 ms =    975.39 ms, 309 samples during pass, mean 321.58 W
+    in   3x64x64 b     1:   2018 pass(es) of    0.496 ms =   1035.61 ms, 328 samples during pass, mean 121.6 W
+    in 3x112x112 b     4:   2049 pass(es) of    0.488 ms =   1020.71 ms, 323 samples during pass, mean 187.97 W
+    in 3x288x288 b    32:    166 pass(es) of    6.024 ms =    977.32 ms, 309 samples during pass, mean 318.08 W
+    in 3x288x288 b    64:     78 pass(es) of   12.771 ms =    974.29 ms, 308 samples during pass, mean 325.38 W
+    in 3x160x160 b    16:    905 pass(es) of    1.105 ms =    994.40 ms, 315 samples during pass, mean 286.32 W
+    in   3x64x64 b    64:    974 pass(es) of    1.026 ms =    971.57 ms, 308 samples during pass, mean 246.01 W
+    in 3x112x112 b    64:    524 pass(es) of    1.907 ms =    942.24 ms, 298 samples during pass, mean 317.7 W
+    in 3x224x224 b    64:    139 pass(es) of    7.170 ms =    981.83 ms, 311 samples during pass, mean 329.01 W
+    in 3x288x288 b     4:    920 pass(es) of    1.087 ms =    962.84 ms, 305 samples during pass, mean 259.1 W
+    in   3x64x64 b    32:   1299 pass(es) of    0.770 ms =    999.18 ms, 316 samples during pass, mean 202.73 W
+    in 3x288x288 b     1:   2097 pass(es) of    0.477 ms =   1045.43 ms, 330 samples during pass, mean 222.53 W
+    585/710 traces, elapsed 69.7 min, about 15 min left
+[network 26/30] vgg11_bn: 25 traces
+    in 3x160x160 b     4:    660 pass(es) of    1.515 ms =    976.58 ms, 309 samples during pass, mean 305.21 W
+    in 3x112x112 b     1:   1142 pass(es) of    0.876 ms =    997.88 ms, 316 samples during pass, mean 298.18 W
+    in 3x224x224 b    16:    126 pass(es) of    7.917 ms =    978.71 ms, 310 samples during pass, mean 307.2 W
+    in 3x224x224 b     1:    900 pass(es) of    1.111 ms =    985.49 ms, 312 samples during pass, mean 298.59 W
+    in 3x160x160 b    64:     63 pass(es) of   15.818 ms =    989.10 ms, 313 samples during pass, mean 321.75 W
+    in   3x64x64 b    32:    558 pass(es) of    1.793 ms =    974.01 ms, 309 samples during pass, mean 341.28 W
+    in 3x288x288 b    32:     39 pass(es) of   25.951 ms =    992.04 ms, 314 samples during pass, mean 313.45 W
+    in 3x160x160 b    16:    246 pass(es) of    4.059 ms =    990.34 ms, 313 samples during pass, mean 321.17 W
+    in 3x160x160 b     1:    986 pass(es) of    1.014 ms =    984.75 ms, 312 samples during pass, mean 287.91 W
+    in 3x112x112 b    64:    121 pass(es) of    8.231 ms =    954.87 ms, 303 samples during pass, mean 330.11 W
+    in 3x224x224 b    64:     33 pass(es) of   30.354 ms =   1002.47 ms, 318 samples during pass, mean 318.6 W
+    in 3x288x288 b    16:     76 pass(es) of   13.225 ms =    992.84 ms, 315 samples during pass, mean 308.77 W
+    in   3x64x64 b     4:   1050 pass(es) of    0.952 ms =    982.48 ms, 311 samples during pass, mean 290.77 W
+    in   3x64x64 b    64:    379 pass(es) of    2.636 ms =    990.10 ms, 313 samples during pass, mean 387.6 W
+    in 3x288x288 b    64:     20 pass(es) of   49.309 ms =    994.56 ms, 315 samples during pass, mean 315.9 W
+    in 3x160x160 b    32:    121 pass(es) of    8.236 ms =    957.92 ms, 304 samples during pass, mean 323.73 W
+    in   3x64x64 b    16:    838 pass(es) of    1.194 ms =    987.57 ms, 313 samples during pass, mean 347.33 W
+    in 3x112x112 b    16:    451 pass(es) of    2.219 ms =    968.95 ms, 307 samples during pass, mean 323.52 W
+    in 3x112x112 b     4:    880 pass(es) of    1.137 ms =    994.91 ms, 315 samples during pass, mean 310.63 W
+    in 3x288x288 b     1:    717 pass(es) of    1.394 ms =    980.29 ms, 311 samples during pass, mean 295.69 W
+    in 3x224x224 b    32:     63 pass(es) of   15.871 ms =    976.50 ms, 309 samples during pass, mean 306.97 W
+    in 3x288x288 b     4:    290 pass(es) of    3.452 ms =    987.47 ms, 313 samples during pass, mean 306.32 W
+    in 3x224x224 b     4:    456 pass(es) of    2.191 ms =    971.70 ms, 308 samples during pass, mean 313.07 W
+    in   3x64x64 b     1:   1235 pass(es) of    0.810 ms =   1007.92 ms, 319 samples during pass, mean 283.48 W
+    in 3x112x112 b    32:    240 pass(es) of    4.170 ms =    984.18 ms, 312 samples during pass, mean 322.12 W
+    610/710 traces, elapsed 72.7 min, about 12 min left
+[network 27/30] mobilenet_v2_x0.5: 25 traces
+    in 3x224x224 b     4:    968 pass(es) of    1.033 ms =   1010.54 ms, 320 samples during pass, mean 124.86 W
+    in   3x64x64 b    32:    973 pass(es) of    1.028 ms =   1014.09 ms, 322 samples during pass, mean 124.23 W
+    in   3x64x64 b    64:    969 pass(es) of    1.032 ms =   1012.47 ms, 320 samples during pass, mean 171.82 W
+    in 3x112x112 b     4:    972 pass(es) of    1.029 ms =   1012.84 ms, 321 samples during pass, mean 93.71 W
+    in 3x112x112 b    16:    963 pass(es) of    1.039 ms =   1008.24 ms, 320 samples during pass, mean 128.71 W
+    in 3x160x160 b    16:    980 pass(es) of    1.020 ms =   1009.66 ms, 320 samples during pass, mean 175.04 W
+    in 3x224x224 b    16:    952 pass(es) of    1.051 ms =    993.31 ms, 314 samples during pass, mean 274.65 W
+    in 3x224x224 b    32:    466 pass(es) of    2.144 ms =    968.44 ms, 306 samples during pass, mean 297.38 W
+    in 3x112x112 b    64:    758 pass(es) of    1.318 ms =   1002.54 ms, 318 samples during pass, mean 270.33 W
+    in 3x160x160 b     4:    975 pass(es) of    1.026 ms =   1013.00 ms, 321 samples during pass, mean 102.05 W
+    in 3x224x224 b    64:    205 pass(es) of    4.878 ms =    983.88 ms, 312 samples during pass, mean 298.93 W
+    in 3x288x288 b    16:    602 pass(es) of    1.662 ms =    954.46 ms, 302 samples during pass, mean 308.19 W
+    in 3x288x288 b     1:    960 pass(es) of    1.042 ms =   1016.27 ms, 322 samples during pass, mean 93.94 W
+    in   3x64x64 b     4:    980 pass(es) of    1.021 ms =   1011.63 ms, 321 samples during pass, mean 73.1 W
+    in 3x112x112 b     1:    959 pass(es) of    1.043 ms =   1002.06 ms, 317 samples during pass, mean 71.26 W
+    in   3x64x64 b    16:    965 pass(es) of    1.036 ms =   1013.20 ms, 321 samples during pass, mean 98.64 W
+    in 3x112x112 b    32:    974 pass(es) of    1.026 ms =   1005.01 ms, 319 samples during pass, mean 196.47 W
+    in 3x160x160 b     1:    953 pass(es) of    1.050 ms =   1018.71 ms, 323 samples during pass, mean 72.65 W
+    in 3x224x224 b     1:    963 pass(es) of    1.039 ms =   1011.04 ms, 321 samples during pass, mean 83.08 W
+    in 3x288x288 b    64:    119 pass(es) of    8.434 ms =    993.40 ms, 315 samples during pass, mean 304.51 W
+    in 3x288x288 b     4:    969 pass(es) of    1.032 ms =   1003.69 ms, 318 samples during pass, mean 155.99 W
+    in 3x160x160 b    32:    891 pass(es) of    1.122 ms =    999.21 ms, 317 samples during pass, mean 275.15 W
+    in 3x160x160 b    64:    434 pass(es) of    2.303 ms =    983.25 ms, 311 samples during pass, mean 288.45 W
+    in   3x64x64 b     1:    983 pass(es) of    1.017 ms =   1028.34 ms, 326 samples during pass, mean 68.78 W
+    in 3x288x288 b    32:    265 pass(es) of    3.772 ms =    992.45 ms, 314 samples during pass, mean 305.8 W
+    635/710 traces, elapsed 75.7 min, about 9 min left
+[network 28/30] densenet121: 25 traces
+    in 3x112x112 b    32:    226 pass(es) of    4.419 ms =    982.91 ms, 311 samples during pass, mean 237.6 W
+    in 3x288x288 b     1:    314 pass(es) of    3.184 ms =   1004.65 ms, 319 samples during pass, mean 118.7 W
+    in 3x224x224 b    32:     80 pass(es) of   12.459 ms =    970.03 ms, 307 samples during pass, mean 317.45 W
+    in 3x160x160 b    16:    271 pass(es) of    3.696 ms =    985.94 ms, 312 samples during pass, mean 254.05 W
+    in 3x288x288 b    16:    101 pass(es) of    9.942 ms =    975.95 ms, 309 samples during pass, mean 321.39 W
+    in 3x224x224 b     4:    342 pass(es) of    2.922 ms =   1054.03 ms, 334 samples during pass, mean 186.0 W
+    in 3x160x160 b     1:    322 pass(es) of    3.110 ms =   1015.31 ms, 321 samples during pass, mean 95.3 W
+    in   3x64x64 b    64:    221 pass(es) of    4.522 ms =    958.10 ms, 304 samples during pass, mean 195.91 W
+    in 3x112x112 b     1:    323 pass(es) of    3.099 ms =   1009.31 ms, 320 samples during pass, mean 88.1 W
+    in 3x224x224 b    16:    176 pass(es) of    5.687 ms =    983.52 ms, 312 samples during pass, mean 315.07 W
+    in   3x64x64 b     4:    322 pass(es) of    3.102 ms =    992.73 ms, 315 samples during pass, mean 94.37 W
+    in 3x224x224 b     1:    315 pass(es) of    3.170 ms =   1005.74 ms, 319 samples during pass, mean 105.04 W
+    in 3x160x160 b    64:     77 pass(es) of   13.037 ms =    998.02 ms, 316 samples during pass, mean 329.01 W
+    in   3x64x64 b    16:    323 pass(es) of    3.099 ms =   1007.29 ms, 319 samples during pass, mean 124.65 W
+    in 3x160x160 b    32:    163 pass(es) of    6.133 ms =    979.68 ms, 310 samples during pass, mean 313.53 W
+    in 3x112x112 b    16:    304 pass(es) of    3.293 ms =    977.54 ms, 309 samples during pass, mean 187.0 W
+    in 3x224x224 b    64:     35 pass(es) of   28.255 ms =    982.71 ms, 311 samples during pass, mean 324.63 W
+    in 3x160x160 b     4:    334 pass(es) of    2.992 ms =   1029.42 ms, 326 samples during pass, mean 130.32 W
+    in 3x112x112 b    64:    148 pass(es) of    6.764 ms =    990.59 ms, 314 samples during pass, mean 298.76 W
+    in 3x288x288 b    32:     44 pass(es) of   22.567 ms =    986.54 ms, 313 samples during pass, mean 329.47 W
+    in   3x64x64 b    32:    301 pass(es) of    3.324 ms =    958.82 ms, 304 samples during pass, mean 156.7 W
+    in 3x288x288 b     4:    304 pass(es) of    3.292 ms =    988.77 ms, 314 samples during pass, mean 226.94 W
+    in 3x288x288 b    64:     20 pass(es) of   50.205 ms =   1008.11 ms, 320 samples during pass, mean 316.78 W
+    in   3x64x64 b     1:    319 pass(es) of    3.131 ms =   1008.41 ms, 319 samples during pass, mean 83.69 W
+    in 3x112x112 b     4:    325 pass(es) of    3.081 ms =   1007.27 ms, 319 samples during pass, mean 113.09 W
+    660/710 traces, elapsed 78.7 min, about 6 min left
+[network 29/30] resnet152: 25 traces
+    in 3x112x112 b    16:    189 pass(es) of    5.299 ms =   1000.14 ms, 317 samples during pass, mean 268.46 W
+    in   3x64x64 b     1:    290 pass(es) of    3.450 ms =   1046.31 ms, 331 samples during pass, mean 116.3 W
+    in 3x224x224 b     1:    281 pass(es) of    3.561 ms =   1018.19 ms, 322 samples during pass, mean 162.09 W
+    in   3x64x64 b    64:     94 pass(es) of   10.674 ms =    979.77 ms, 310 samples during pass, mean 222.53 W
+    in 3x160x160 b     4:    287 pass(es) of    3.489 ms =   1007.39 ms, 320 samples during pass, mean 219.32 W
+    in 3x160x160 b    32:     81 pass(es) of   12.404 ms =    992.87 ms, 315 samples during pass, mean 347.73 W
+    in   3x64x64 b     4:    296 pass(es) of    3.382 ms =   1040.82 ms, 329 samples during pass, mean 135.71 W
+    in 3x288x288 b     4:    156 pass(es) of    6.407 ms =    992.62 ms, 315 samples during pass, mean 281.82 W
+    in 3x112x112 b    32:    111 pass(es) of    9.034 ms =    954.76 ms, 302 samples during pass, mean 347.99 W
+    in 3x224x224 b    64:     18 pass(es) of   54.300 ms =    984.34 ms, 312 samples during pass, mean 319.14 W
+    in 3x224x224 b     4:    224 pass(es) of    4.464 ms =    973.42 ms, 308 samples during pass, mean 266.0 W
+    in 3x160x160 b    16:    146 pass(es) of    6.832 ms =    987.88 ms, 312 samples during pass, mean 317.83 W
+    in 3x160x160 b    64:     38 pass(es) of   26.371 ms =    988.90 ms, 313 samples during pass, mean 342.13 W
+    in 3x112x112 b     4:    271 pass(es) of    3.688 ms =    964.31 ms, 305 samples during pass, mean 178.73 W
+    in 3x288x288 b    16:     47 pass(es) of   21.206 ms =   1002.29 ms, 317 samples during pass, mean 320.07 W
+    in 3x288x288 b    32:     22 pass(es) of   45.294 ms =   1008.15 ms, 319 samples during pass, mean 312.43 W
+    in   3x64x64 b    32:    128 pass(es) of    7.827 ms =    988.46 ms, 313 samples during pass, mean 183.19 W
+    in   3x64x64 b    16:    174 pass(es) of    5.763 ms =    971.60 ms, 308 samples during pass, mean 168.48 W
+    in 3x224x224 b    32:     39 pass(es) of   25.538 ms =    975.59 ms, 309 samples during pass, mean 326.99 W
+    in 3x112x112 b     1:    278 pass(es) of    3.592 ms =   1001.63 ms, 317 samples during pass, mean 126.09 W
+    in 3x160x160 b     1:    285 pass(es) of    3.504 ms =   1029.74 ms, 326 samples during pass, mean 134.47 W
+    in 3x288x288 b     1:    281 pass(es) of    3.558 ms =    992.43 ms, 314 samples during pass, mean 195.25 W
+    in 3x224x224 b    16:     85 pass(es) of   11.707 ms =    973.57 ms, 308 samples during pass, mean 338.89 W
+    in 3x288x288 b    64:     10 pass(es) of  100.083 ms =    992.71 ms, 314 samples during pass, mean 321.83 W
+    in 3x112x112 b    64:     70 pass(es) of   14.357 ms =    985.89 ms, 312 samples during pass, mean 312.8 W
+    685/710 traces, elapsed 81.6 min, about 3 min left
+[network 30/30] densenet161: 25 traces
+    in 3x160x160 b    64:     30 pass(es) of   32.845 ms =    973.37 ms, 308 samples during pass, mean 327.04 W
+    in 3x160x160 b     1:    238 pass(es) of    4.205 ms =    994.63 ms, 315 samples during pass, mean 115.06 W
+    in 3x112x112 b    32:     85 pass(es) of   11.804 ms =    953.31 ms, 302 samples during pass, mean 223.08 W
+    in 3x288x288 b    16:     42 pass(es) of   24.029 ms =   1013.88 ms, 321 samples during pass, mean 326.16 W
+    in 3x224x224 b     1:    237 pass(es) of    4.226 ms =   1017.08 ms, 322 samples during pass, mean 131.45 W
+    in 3x288x288 b     4:    159 pass(es) of    6.306 ms =    991.42 ms, 314 samples during pass, mean 277.23 W
+    in 3x112x112 b    16:    120 pass(es) of    8.304 ms =    957.90 ms, 304 samples during pass, mean 189.21 W
+    in   3x64x64 b    32:    123 pass(es) of    8.135 ms =    945.63 ms, 299 samples during pass, mean 169.07 W
+    in   3x64x64 b     4:    244 pass(es) of    4.093 ms =   1005.41 ms, 319 samples during pass, mean 113.11 W
+    in 3x112x112 b     1:    235 pass(es) of    4.250 ms =   1011.56 ms, 321 samples during pass, mean 103.73 W
+    in 3x224x224 b    32:     33 pass(es) of   30.365 ms =    984.59 ms, 312 samples during pass, mean 313.15 W
+    in 3x112x112 b     4:    204 pass(es) of    4.901 ms =    957.28 ms, 303 samples during pass, mean 136.23 W
+    in 3x224x224 b     4:    174 pass(es) of    5.749 ms =    999.55 ms, 316 samples during pass, mean 222.02 W
+    in 3x288x288 b    32:     20 pass(es) of   51.273 ms =   1034.10 ms, 327 samples during pass, mean 323.16 W
+    in 3x160x160 b     4:    222 pass(es) of    4.507 ms =    948.20 ms, 301 samples during pass, mean 172.91 W
+    in 3x224x224 b    16:     71 pass(es) of   14.085 ms =    987.44 ms, 313 samples during pass, mean 308.14 W
+    in 3x112x112 b    64:     56 pass(es) of   17.932 ms =    982.95 ms, 311 samples during pass, mean 283.02 W
+    in 3x160x160 b    32:     64 pass(es) of   15.671 ms =    973.35 ms, 308 samples during pass, mean 304.5 W
+    in 3x288x288 b    64:      9 pass(es) of  109.385 ms =    978.15 ms, 309 samples during pass, mean 330.49 W
+    in 3x288x288 b     1:    238 pass(es) of    4.195 ms =   1008.07 ms, 320 samples during pass, mean 163.61 W
+    in   3x64x64 b    16:    155 pass(es) of    6.440 ms =    964.78 ms, 306 samples during pass, mean 141.76 W
+    in 3x160x160 b    16:    108 pass(es) of    9.266 ms =    953.32 ms, 302 samples during pass, mean 253.36 W
+    in   3x64x64 b     1:    235 pass(es) of    4.246 ms =    992.06 ms, 314 samples during pass, mean 94.6 W
+    in 3x224x224 b    64:     16 pass(es) of   62.388 ms =   1002.48 ms, 318 samples during pass, mean 328.27 W
+    in   3x64x64 b    64:     89 pass(es) of   11.221 ms =    965.92 ms, 306 samples during pass, mean 208.54 W
+    710/710 traces, elapsed 84.6 min, about 0 min left
+
+done: 710 new traces this session; manifest: pmd_cnn_repeat_out/manifest.csv
